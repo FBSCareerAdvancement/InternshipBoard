@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
-  Last updated: 2026-11-20
-  Jobs in feed: 81
+  Last updated: 2026-11-30
+  Jobs in feed: 63
 -->
 <rss version="2.0">
   <channel>
@@ -10,8 +10,8 @@
     <link>https://batten.uva.edu</link>
     <description>Curated internship listings for UVA Batten Internship Board powered by Graduway</description>
     <language>en-us</language>
-    <pubDate>2026-11-20</pubDate>
-    <lastBuildDate>2026-11-20</lastBuildDate>
+    <pubDate>2026-11-30</pubDate>
+    <lastBuildDate>2026-11-30</lastBuildDate>
     <item>
       <recruiter_job_id>859</recruiter_job_id>
       <company>CNA</company>
@@ -249,30 +249,6 @@ Compensation and how to apply: $32.00 per hour, overtime eligible. Applicants su
       <job_function>Research, Analyst, Quantitative/Data Analysis</job_function>
     </item>
     <item>
-      <recruiter_job_id>BATTEN-GOVAI-DCFELLOW-20261028</recruiter_job_id>
-      <company>GovAI (Centre for the Governance of AI)</company>
-      <logo>https://www.google.com/s2/favicons?domain=governance.ai&amp;sz=128</logo>
-      <website>https://www.governance.ai/post/dc-summer-fellowship-2027</website>
-      <company_website>https://www.governance.ai</company_website>
-      <title>DC Summer Fellowship 2027</title>
-      <description>The DC Summer Fellowship is a three-month, bipartisan opportunity run by GovAI to accelerate or launch careers in American AI governance and policy. Fellows spend June 7 to August 27, 2027 in Washington, DC, deepen their understanding of the field, connect with a network of experts and build their skills while conducting a research project of their choice under expert guidance. The program emphasizes bipartisan engagement, rigorous analysis and practical policy relevance, with a focus on how AI policy is shaped within the US political system. GovAI was founded at Yale University in 2016, now operates independently as a 501(c)(3) think tank, and aims to help decision-makers navigate the transition to a world with advanced AI.
-
-What fellows do: Each fellow is paired with a supervisor from the GovAI team or network. Fellows spend the first two weeks exploring the AI policy landscape, then settle on a research proposal with their supervisors' input. The research could become a report, white paper, journal article, op-ed or blog post aimed at an AI policy audience. Alongside weekly supervisor meetings, fellows join Q&amp;A sessions with AI policy experts, hands-on workshops and seminars, work-in-progress meetings for peer feedback, and social events, and they discuss follow-on career opportunities with GovAI's team and network.
-
-Who should apply: The program welcomes early-career people entering US AI policy and experienced professionals moving into emerging tech policy from adjacent fields, including candidates from government, academia, industry and civil society. It is especially interested in relevant professional or research experience or graduate study in areas such as public policy, political science, engineering, computer science, economics, biosecurity, cybersecurity, China studies and risk management. There are no specific requirements or strict degree requirements, and promising undergraduates are welcome. Reviewers look for quality of work (clear, insightful, even-handed writing and reasoning), relevant expertise, judgment and team fit. Only candidates with the right to work in the U.S. may apply, and GovAI does not sponsor visas.
-
-Stipend and logistics: Fellows receive a $24,500 stipend plus support for travel to DC, weekday lunches and a desk in GovAI's DC office. The role is in person and intended to be full-time. A part-time, pro-rated arrangement may be possible for current DC researchers, government staffers or DC-based professionals, and accommodations may be possible if pay is a barrier.
-
-How to apply: The deadline is 11:59 pm EST on Sunday, November 22, 2026. Round one is a written application and, if selected, a roughly 20-minute automated abstract reasoning assessment. Round two is a paid, remote work test in January. Round three is a remote interview and reference checks in February. Final decisions are expected in March. Some candidates may face background checks and sanctions screening. Questions go to fellowships@governance.ai.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-10-28</post_date>
-      <end_date>2026-11-22</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Analyst, Advocacy</job_function>
-    </item>
-    <item>
       <recruiter_job_id>BATTEN-CDC-EFP-20261028</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
       <logo>https://www.google.com/s2/favicons?domain=cdc.gov&amp;sz=128</logo>
@@ -293,30 +269,6 @@ Key dates: The application opens October 26, 2026 and closes January 7, 2027 at 
       <email></email>
       <industry>Government – Federal</industry>
       <job_function>Research, Analyst, Healthcare Services, Government - Federal</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4486450712</recruiter_job_id>
-      <company>National Partnership for Women &amp; Families</company>
-      <logo>https://www.google.com/s2/favicons?domain=nationalpartnership.org&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4486450712/</website>
-      <company_website>https://www.nationalpartnership.org</company_website>
-      <title>Congressional Relations &amp; Social Impact Intern</title>
-      <description>The National Partnership for Women &amp; Families is a nonprofit, nonpartisan 501(c)(3) organization that fights for equity for all women and families, working on issues such as equal pay, paid leave and affordable health care that includes abortion and reproductive care. It advocates on Capitol Hill and for federal policy change. The organization is seeking a Congressional Relations &amp; Social Impact Intern to advance its health and economic justice priorities in Congress and with the business community. The internship runs January to May, in a hybrid office environment in Washington, DC, and builds the skills needed for advocacy work.
-
-Key responsibilities: Conduct legislative research and tracking, help manage the Congressional tracking platform, and prepare for meetings with members of Congress and the business community. Compile news clips, review Congressional hearing schedules, attend or watch hearings and write summaries. Draft correspondence, corporate meeting and event briefs, and writing for a variety of audiences. Attend briefings and meetings with the Business Working Group for Gender Equity and other events on Capitol Hill.
-
-Qualifications: Strong writing, communication, research and computer skills. The ability to manage multiple tasks, take initiative and work independently. A significant degree of organization. A high level of interest and passion for gender equity and the federal legislative process. The application screener asks whether you are a rising junior or senior in college or above, whether you can reliably commute to the DC office, and how you work independently.
-
-Schedule, location and pay: The pay is $18.40 per hour. Start and end dates are flexible and are confirmed before the first day. Internships are part-time (15 to 25 hours per week) or full-time (26 to 37.5 hours per week), on a consistent pre-set weekly schedule during business hours, Monday to Friday, 9:00 a.m. to 5:30 p.m. ET; a reduced schedule may be considered for academic commitments. Interns must be in the DC/DMV area and able to commute to the Washington, DC office: full-time interns work in the office at least four times per month and part-time interns at least two times per month. The internship is not fully remote. Interns generally use their own computer when working remotely. The organization has about 50 staff and requires COVID-19 vaccination for employees, with exemptions for medical or religious reasons.
-
-How to apply: Submit your application, resume and cover letter by November 20, 2026 at 11:59 p.m. Eastern Time.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-10-28</post_date>
-      <end_date>2026-11-20</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Civic &amp; Social Organization</industry>
-      <job_function>Legislative, Advocacy, Research</job_function>
     </item>
     <item>
       <recruiter_job_id>26-CLD-13035827-SV</recruiter_job_id>
@@ -501,224 +453,6 @@ Deadlines: The Early Decision deadline is January 9, 2027 at 11:59 p.m. EST, wit
       <job_function>Research, Education, Advocacy</job_function>
     </item>
     <item>
-      <recruiter_job_id>11602795</recruiter_job_id>
-      <company>Council for Advancement and Support of Education (CASE)</company>
-      <logo>https://www.google.com/s2/favicons?domain=case.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11602795?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.case.org</company_website>
-      <title>CASE Advancement Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The CASE Advancement Internship is an eight-week, full-time summer program that introduces students to careers in educational advancement. Interns work at a host college, university or independent school and gain hands-on experience in four areas: fundraising and development, alumni relations, advancement services, and communications and marketing. Students build practical experience and connections with professionals at their host institution and with the CASE members who lead the program, and they connect with students from across the U.S., Europe and Canada who share an interest in advancement. Listing the internship on a resume can help students stand out when pursuing a first advancement role.
-
-Compensation and format: Interns receive a $5,000 stipend or an hourly wage. In-person and remote opportunities are both available.
-
-Eligibility: The internship is open to undergraduate and graduate students, and the posting also mentions May 2026 graduates (which may be out of date for the summer 2027 program, so please check the application page). International students may apply; if selected, they must provide an I-20 with CPT or OPT authorization before the internship begins, and recent policy changes may require CPT-eligible internships to be an explicit curricular requirement of the student's degree program, so students should confirm eligibility with their institution before applying.
-
-How to apply: Use the external application link on the original posting. Questions go to Thais Andrade at tandrade@case.org. The posting does not state an application deadline or the host institutions. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Multiple Locations (host institutions, in-person or remote)</location>
-      <email></email>
-      <industry>Education Management</industry>
-      <job_function>Fundraising &amp; Development, Community Engagement, Marketing, Media, Communications, &amp; PR</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11670194</recruiter_job_id>
-      <company>VVC/WAVE (Aging Well with Virginia Villages)</company>
-      <logo>https://www.google.com/s2/favicons?domain=vcu.edu&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11670194?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.vcu.edu</company_website>
-      <title>Research Intern, Aging Well with Virginia Villages</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Aging Well with Virginia Villages project is offering a paid research internship in applied social gerontology focused on the Village model. Villages are community-based organizations that help older adults stay engaged in their communities and access services, supports and social opportunities as they age. The project works with established Villages and with planning groups exploring new Village organizations in Virginia. The intern contributes to two areas of research and evaluation: cleaning and analyzing longitudinal survey data from 11 Virginia Villages, including Year 1 and Year 2 comparisons, and building longitudinal case studies of groups in a program that supports the creation of new Villages, by helping the Program Manager and Intern Supervisor analyze meeting observations, transcripts, interviews and documents.
-
-Responsibilities may include: Preparing, cleaning, coding and documenting survey data collected through Qualtrics. Building data dictionaries. Running descriptive and multivariate statistical analyses. Comparing Year 1 and Year 2 results and identifying patterns of stability and change. Creating tables, figures, Excel dashboards and other visualizations for research and non-research audiences. Helping interpret findings and prepare brief summaries. Organizing longitudinal information about Village planning groups, documenting changes in readiness, fit, leadership and partnerships over time, and building standardized case profiles and a cross-case analysis. Running targeted literature searches and helping with briefs, presentations and reports. Products may include a cleaned longitudinal dataset, a Year 1 to Year 2 analysis, case profiles, a cross-case matrix and a research brief.
-
-Required qualifications: Enrollment in an advanced undergraduate or master's program in Virginia in gerontology, sociology, social work, public health, psychology, public policy, population health, statistics, data science, data analytics or a related field. Completed coursework in research methods and statistics, experience with quantitative data, strong Excel skills, and access to and experience with Qualtrics and a statistical package such as SPSS, Stata, SAS or R. The ability to clean data and run basic analyses independently, with attention to data quality, confidentiality and research ethics, and to explain findings to different audiences. Availability of about 10 hours per week from January 1 to August 31, 2027. Preferred: graduate-level methods training, multivariate and longitudinal analysis, dashboards, qualitative or mixed methods, program evaluation or case study experience, and interest in aging in community.
-
-Terms: This is an independent contractor position, so the contractor is responsible for taxes, equipment and business expenses; approved project expenses are reimbursed. The posting does not state a pay amount, a location or an application deadline.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location></location>
-      <email></email>
-      <industry>Research</industry>
-      <job_function>Research, Quantitative/Data Analysis, Analyst, Social Services</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11914338</recruiter_job_id>
-      <company>Office of Congressman French Hill (AR-02)</company>
-      <logo>https://www.google.com/s2/favicons?domain=hill.house.gov&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11914338?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.hill.house.gov</company_website>
-      <title>Spring 2027 Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-Congressman French Hill (AR-02) has internship positions for the Spring 2027 term in both his Washington, DC and Little Rock, Arkansas offices. Interns work in a fast-paced environment, gaining exposure to the legislative process and the U.S. Congress while helping central Arkansans.
-
-Responsibilities: Answer constituent phone calls, assist staff with administrative tasks, conduct legislative research and help with correspondence.
-
-What the office looks for: A positive attitude, a strong work ethic and excellent written and oral communication skills. Detail-oriented self-starters who take and listen to direction and can work independently and on a team. A working knowledge of current events and policy topics and a willingness to help with daily office tasks. Arkansas ties are strongly preferred.
-
-Eligibility and terms: The internships are open to college and graduate students and recent graduates. The office offers paid and unpaid internships depending on availability. Questions can go to the office at (202) 225-2506. The posting does not state an application deadline or how to apply. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC or Little Rock, AR</location>
-      <email></email>
-      <industry>Legislative Office</industry>
-      <job_function>Legislative, Administrative, Research, Community Engagement</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11800224</recruiter_job_id>
-      <company>FDD Action</company>
-      <logo>https://www.google.com/s2/favicons?domain=fdd.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11800224?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.fdd.org</company_website>
-      <title>FDD Action Policy Spring 2027 Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-FDD Action is a 501(c)(4) advocacy organization that works with policymakers to advance a robust U.S. foreign policy that strengthens national security, counters adversaries and supports allies. It gives Congress actionable insights and legislative solutions, including through the NDAA and appropriations processes, to counter China, Russia, Iran and other threats, with expertise that ranges from sanctions and counterterrorism to arms sales, combating antisemitism and foreign influence in education. FDD Action is seeking full-time and part-time policy interns to work at the intersection of research, strategy and legislative action on real congressional projects, in areas such as sanctions and export controls, defense policy and countering foreign malign influence. Interns get mentorship and career guidance through sessions with issue-area experts and staff, and alumni have gone on to congressional offices, think tanks and executive-branch agencies. Prior Hill experience is a plus but not required.
-
-Responsibilities: Conduct legislative research on national security issues. Track and analyze policy developments in the NDAA and appropriations processes. Monitor, summarize and analyze executive and legislative branch actions. Attend, cover and summarize congressional hearings and national security events. Provide research support to staff. Prepare briefing materials and background documents for congressional meetings.
-
-Eligibility: A GPA of at least 3.2 on a 4.0 scale. Coursework in a relevant field such as international relations, security studies, history, communications, journalism, international economics, political science, computer science or another STEM field. Knowledge of Microsoft Office, including Word, and basic Excel skills. A commitment of at least 22 hours per week. Eligibility to work in the United States.
-
-How to apply: Submit a resume or CV, a cover letter, a writing sample of no more than 3 pages and an unofficial transcript through www.fdd.org. In the cover letter, say which FDD Action projects and issue areas resonate with you, where you found the internship, your availability for the semester, and which concentrations you want to be considered for: Europe and U.S. Cyber Policy; Middle East and U.S. Defense Policy; or Indo-Pacific, Latin America, and U.S. Financial Power. If you also apply for the advocacy internship, say which is your primary preference. FDD Action offers stipends, subject to eligibility requirements, and can help students seeking academic credit. Applications are considered on a rolling basis, early applications are recommended, and incomplete applications are not considered. The posting does not state a location or a closing date.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Public Policy</industry>
-      <job_function>Legislative, Research, Advocacy, Analyst</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11799798</recruiter_job_id>
-      <company>Foundation for Defense of Democracies (FDD)</company>
-      <logo>https://www.google.com/s2/favicons?domain=fdd.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11799798?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.fdd.org</company_website>
-      <title>FDD Middle East Research Program Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Foundation for Defense of Democracies (FDD) is a Washington, DC-based nonpartisan 501(c)(3) research institute focused on national security and foreign policy. It conducts in-depth research, produces timely analyses, identifies illicit activities and provides policy options to strengthen U.S. national security and reduce threats from adversaries. FDD does not accept donations from any foreign government. FDD's internship program includes a twice-monthly speaker series with senior staff in a small-group setting, close collaboration with FDD scholars and experts, and help for students seeking academic credit. FDD offers stipends, subject to eligibility requirements, and both hybrid and remote internship options. 
-
-The Middle East Research Program: The program is seeking full-time and part-time interns who work closely with Dr. David Adesnik, FDD's Vice President of Research, and the team on research about Israel, Iran, Syria and Lebanon. Projects tend to focus on regional developments, politics, international relations, economic relations and national security. Applicants with an interest in the Middle East and foreign policy are strongly encouraged to apply, and interns can say in their cover letter if a particular region interests them. The research department wants interns with research experience and strong writing skills; research ability in Persian (Farsi), Arabic or Hebrew is a big plus but not required.
-
-Eligibility: A GPA of at least 3.2 on a 4.0 scale. Coursework in a relevant field such as international relations, security studies, history, communications, journalism, international economics, political science, computer science or another STEM field. Knowledge of Microsoft Office, including Word, and basic Excel skills. A commitment of at least 22 hours per week. Eligibility to work in the United States.
-
-How to apply: Submit a resume or CV, a cover letter, a writing sample of no more than 3 pages and an unofficial transcript through www.fdd.org. In the cover letter, explain which FDD projects and issue areas resonate with you and why, say where you found the internship, give your availability for the semester, and name the department or departments you want to be considered for. You may reuse a cover letter across positions, but submit a separate application for each position. Applications are considered on a rolling basis, early applications are recommended, and incomplete applications are not considered. The posting does not state a start date or a closing date.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Analyst, Advocacy</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11800099</recruiter_job_id>
-      <company>Foundation for Defense of Democracies (FDD)</company>
-      <logo>https://www.google.com/s2/favicons?domain=fdd.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11800099?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.fdd.org</company_website>
-      <title>FDD China Research Program Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Foundation for Defense of Democracies (FDD) is a Washington, DC-based nonpartisan 501(c)(3) research institute focused on national security and foreign policy. It conducts in-depth research, produces timely analyses, identifies illicit activities and provides policy options to strengthen U.S. national security and reduce threats from adversaries. FDD does not accept donations from any foreign government. FDD's internship program includes a twice-monthly speaker series with senior staff in a small-group setting, close collaboration with FDD scholars and experts, and help for students seeking academic credit. FDD offers stipends, subject to eligibility requirements, and both hybrid and remote internship options. 
-
-The China Research Program: The program is seeking a part-time or full-time intern to work closely with FDD Senior Fellow Craig Singleton and the research team, analyzing Chinese primary sources and perspectives on the Chinese Communist Party's approach to military, economic and diplomatic competition. Research tasks include primary source data collection, literature reviews and analysis of China's competitive orientation toward the United States and its allies and partners. Applicants with an interest in China, East Asia and the intersection of national security and economic affairs are strongly encouraged to apply. The program wants interns with empirical research experience, strong writing and/or data analysis expertise; Mandarin research ability is a plus but not required.
-
-Eligibility: A GPA of at least 3.2 on a 4.0 scale. Coursework in a relevant field such as international relations, security studies, history, communications, journalism, international economics, political science, computer science or another STEM field. Knowledge of Microsoft Office, including Word, and basic Excel skills. A commitment of at least 22 hours per week. Eligibility to work in the United States.
-
-How to apply: Submit a resume or CV, a cover letter, a writing sample of no more than 3 pages and an unofficial transcript through www.fdd.org. In the cover letter, explain which FDD projects and issue areas resonate with you and why, say where you found the internship, give your availability for the semester, and name the department or departments you want to be considered for. You may reuse a cover letter across positions, but submit a separate application for each position. Applications are considered on a rolling basis, early applications are recommended, and incomplete applications are not considered. The posting does not state a start date or a closing date.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Analyst, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11799751</recruiter_job_id>
-      <company>Foundation for Defense of Democracies (FDD)</company>
-      <logo>https://www.google.com/s2/favicons?domain=fdd.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11799751?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.fdd.org</company_website>
-      <title>FDD Russia Research Program Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Foundation for Defense of Democracies (FDD) is a Washington, DC-based nonpartisan 501(c)(3) research institute focused on national security and foreign policy. It conducts in-depth research, produces timely analyses, identifies illicit activities and provides policy options to strengthen U.S. national security and reduce threats from adversaries. FDD does not accept donations from any foreign government. FDD's internship program includes a twice-monthly speaker series with senior staff in a small-group setting, close collaboration with FDD scholars and experts, and help for students seeking academic credit. FDD offers stipends, subject to eligibility requirements, and both hybrid and remote internship options. 
-
-The Russia Research Program: The program is seeking full-time and part-time interns to work closely with Dr. Ivana Stradner, research fellow and advisor to FDD's Barish Center for Media Integrity, and John Hardie, deputy director of FDD's Russia Program, on projects about Russia's information operations, cybersecurity, international organizations, the Russian military, Russia's war in Ukraine and Western economic warfare with Russia. Applicants with an interest in Russia and foreign policy are strongly encouraged to apply. The program wants interns with research experience and strong writing skills; research ability in Russian or Ukrainian is a plus but not required.
-
-Eligibility: A GPA of at least 3.2 on a 4.0 scale. Coursework in a relevant field such as international relations, security studies, history, communications, journalism, international economics, political science, computer science or another STEM field. Knowledge of Microsoft Office, including Word, and basic Excel skills. A commitment of at least 22 hours per week. Eligibility to work in the United States.
-
-How to apply: Submit a resume or CV, a cover letter, a writing sample of no more than 3 pages and an unofficial transcript through www.fdd.org. In the cover letter, explain which FDD projects and issue areas resonate with you and why, say where you found the internship, give your availability for the semester, and name the department or departments you want to be considered for. You may reuse a cover letter across positions, but submit a separate application for each position. Applications are considered on a rolling basis, early applications are recommended, and incomplete applications are not considered. The posting does not state a start date or a closing date.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Analyst</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11872856</recruiter_job_id>
-      <company>GovAI (Centre for the Governance of AI)</company>
-      <logo>https://www.google.com/s2/favicons?domain=governance.ai&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11872856?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.governance.ai</company_website>
-      <title>Seasonal Fellowship, Research Track (London, Summer 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-GovAI's Seasonal Fellowships are three-month opportunities designed to accelerate or launch careers in AI governance and policy. Fellows on the Research Track conduct a research project of their choice, join expert Q&amp;As and a seminar series that build a broad understanding of the field, and connect with other researchers and practitioners. The track suits candidates interested in AI governance roles where producing or using research or policy analysis is a main duty, and it welcomes early-career people as well as experienced researchers and policy professionals from adjacent fields. GovAI was founded to help decision-makers navigate the transition to a world with advanced AI, and its alumni have gone on to roles in government (US, UK, EU), leading AI companies, think tanks and universities.
-
-What fellows do: Each fellow is paired with a supervisor from GovAI's team or network. Fellows spend the first two weeks exploring the AI governance landscape, then settle on a research proposal with their supervisors' input. The research could become a report, white paper, journal article, op-ed or blog post for an AI governance audience. Fellows also join weekly seminars, skills workshops, work-in-progress meetings for peer feedback and social events, and discuss follow-on career opportunities with GovAI's team and network.
-
-Who should apply: There are no specific requirements, though the strongest candidates typically have relevant graduate study or research or professional experience in policy or related areas, such as public policy, political science, computer science, economics, biosecurity, cybersecurity, China studies or risk management. There are no strict degree requirements. Reviewers look for quality of work (clear, insightful, even-handed research and writing), relevant expertise, judgment and team fit.
-
-Salary, duration and location: Fellows join for three months between June 7 and August 27, 2027 at GovAI's London, UK office. The salary is £14,000, plus support for travel to London, weekday lunches and a desk in the office. The role is intended to be full-time and in person, with some remote working possible for fellows with caring responsibilities. GovAI can sponsor temporary work visas, and fellows needing a visa must stay in their country of application for some time while it is processed. Senior professionals can email fellowships@governance.ai about accommodations.
-
-How to apply: Round one is a written application and, if selected, a roughly 20-minute automated abstract reasoning assessment. Round two is a paid, remote work test in January. Round three is a remote interview and reference checks in February. Final decisions are expected in March. The posting does not state an application deadline.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>London, UK</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Analyst, Advocacy</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11806729</recruiter_job_id>
-      <company>U.S. Department of Energy (DOE), Office of Energy Dominance Financing</company>
-      <logo>https://www.google.com/s2/favicons?domain=energy.gov&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11806729?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.energy.gov</company_website>
-      <title>Student Trainee Management and Program Analyst (Office of Energy Dominance Financing)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The U.S. Department of Energy's Power Up program offers early-career opportunities for upcoming professionals who want to start a federal career. This internship is in the Office of Energy Dominance Financing (EDF) in Washington, DC, and is full-time and onsite. Participants are paired with an on-the-job mentor whose guidance is tailored to their path, whether a technical specialty or an administrative or professional role, and who helps them build confidence, professional skills and the ability to thrive in a structured, mission-driven environment.
-
-About EDF: The office supports energy and manufacturing initiatives that advance U.S. energy security, affordability, grid reliability and national competitiveness, working with private-sector partners, other federal agencies and stakeholders to finance projects that strengthen the energy foundation and support emerging technologies. Interns can take part in research, analysis and program support, gaining exposure to federal energy finance, public-private partnerships and cross-agency collaboration, including large-scale loan evaluations for innovative energy projects and experience in financial modeling, due diligence and credit risk analysis.
-
-Focus areas: Energy generation and grid reliability projects. Innovative energy technology initiatives. Manufacturing and advanced transportation projects. Tribal energy investment and partnership projects. CO2 transportation and infrastructure projects. Energy solutions that support U.S. leadership in artificial intelligence and other emerging technologies.
-
-The posting does not state qualifications, pay, dates or an application deadline. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Government – Federal</industry>
-      <job_function>Analyst, Finance, Project Management, Government - Federal</job_function>
-    </item>
-    <item>
       <recruiter_job_id>11490047</recruiter_job_id>
       <company>American Institute for Economic Research (AIER)</company>
       <logo>https://www.google.com/s2/favicons?domain=aier.org&amp;sz=128</logo>
@@ -739,160 +473,6 @@ The posting does not state detailed eligibility requirements or the application 
       <email></email>
       <industry>Think Tanks</industry>
       <job_function>Research, Education</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11679658</recruiter_job_id>
-      <company>State Charter Schools Commission of Georgia (SCSC)</company>
-      <logo>https://www.google.com/s2/favicons?domain=scsc.georgia.gov&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11679658?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.scsc.georgia.gov</company_website>
-      <title>Finance Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The State Charter Schools Commission of Georgia (SCSC) is looking for Finance interns who are currently enrolled in undergraduate (junior or senior years preferred) or graduate programs in accounting, finance, economics, business administration, public administration, public policy or a related field and who want to learn about governmental finance, education finance, and charter school authorization and oversight. Interns gain insight into Georgia state government, governmental budgeting and financial operations, charter school finance, and the financial oversight responsibilities of charter school authorization, and they take part in agency meetings with internal and external stakeholders.
-
-Duties: Conduct financial research and data analysis. Attend and assist with agency meetings and trainings. Assist with the review of financial reports and other financial documentation. Support financial monitoring, reporting and compliance activities. Prepare spreadsheets, financial summaries and internal documents. Assist with special projects and Finance Division operations.
-
-What the agency looks for: Superior academic performance, excellent analytical, organizational and research skills, strong attention to detail, effective written and verbal communication, proficiency with Microsoft Excel and PowerPoint, and a willingness to support the agency in various capacities.
-
-Pay and how to apply: Interns are paid $18 per hour and work 18 to 28 hours per week. Email a resume or CV, a transcript (official or unofficial) and a cover letter explaining your interest to naquita.smith@scsc.georgia.gov. References may be required, applications missing any document will not be reviewed, and interviews are held on a rolling basis. The posting refers to a deadline but does not state a date, and it does not state a location.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location></location>
-      <email>naquita.smith@scsc.georgia.gov</email>
-      <industry>Government – State/Local</industry>
-      <job_function>Finance, Accounting, Analyst, Government - State/Local</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11893801</recruiter_job_id>
-      <company>Cornerstone Government Affairs</company>
-      <logo>https://www.google.com/s2/favicons?domain=cglobbying.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11893801?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.cglobbying.com</company_website>
-      <title>Policy Internship Program</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-Cornerstone Government Affairs, founded in 2002, is a bipartisan, employee-owned consulting firm specializing in federal and state government relations, public affairs and strategic communications, political consulting, grant consulting and business advisory services, with more than 250 professionals in offices coast to coast. Its Policy Intern Program gives selected candidates first-hand experience in the fast-paced government relations and consulting environment in Washington, DC, with a variety of learning experiences and an inside look at government relations strategy. The firm has accommodated students from second-year undergraduates to second-year law students and master's graduates, and it aims to prepare interns for entry-level policy positions and a deeper understanding of the institutions that govern the country. The program emphasizes effective communication, policy analysis, and research and writing, and the right candidate is passionate about research and writing and can work within tight deadlines.
-
-Schedule and pay: Preference goes to candidates who can commit to a full-time schedule of 35 to 40 hours per week, and part-time interns work 25 to 35 hours per week. Cornerstone pays interns $18.40 per hour, paid biweekly and subject to required taxes, and works with students who want academic credit. The posting is for Washington, DC and does not state a start date, an end date or an application deadline. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Government Relations</industry>
-      <job_function>Legislative, Research, Lobbying, Advocacy</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11893820</recruiter_job_id>
-      <company>Cornerstone Government Affairs</company>
-      <logo>https://www.google.com/s2/favicons?domain=cglobbying.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11893820?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.cglobbying.com</company_website>
-      <title>Public Affairs Internship Program</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-Cornerstone Government Affairs, founded in 2002, is a bipartisan, employee-owned consulting firm specializing in federal and state government relations, public affairs and strategic communications, political consulting, grant consulting and business advisory services, with more than 250 professionals in offices coast to coast. Its Public Affairs Intern Program lets students and graduates become part of the firm's public affairs team in Washington, DC, with experience drafting and executing full public affairs campaigns, pitching reporters, creating content, and writing and editing social media posts, press releases and more. The ideal candidate has a vested interest in public affairs, excellent written and oral communication skills, adaptability and a willingness to share new ideas, and is passionate about strategic communications, research and writing and able to work within tight deadlines.
-
-Schedule and pay: Preference goes to candidates who can commit to a full-time schedule of 35 to 40 hours per week, and part-time interns work 25 to 35 hours per week. Cornerstone pays interns $18.40 per hour, paid biweekly and subject to required taxes, and works with students who want academic credit. The posting is for Washington, DC and does not state a start date, an end date or an application deadline. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Public Relations and Communications</industry>
-      <job_function>Media, Communications, &amp; PR, Marketing, Research</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11895116</recruiter_job_id>
-      <company>Center on Budget and Policy Priorities (CBPP)</company>
-      <logo>https://www.google.com/s2/favicons?domain=cbpp.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11895116?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.cbpp.org</company_website>
-      <title>Government Affairs Intern</title>
-      <description>The Center on Budget and Policy Priorities (CBPP) is a strategic policy institute that informs and shapes public policies to reduce poverty, promote equity and build opportunity. It is known for rigorous research and analysis, evidence-based policy ideas and strategies, and its ability to blend timely analysis with effective communications that policymakers and the media can use. CBPP focuses on improving the lives of people with low or moderate incomes, including how policies affect Black, Indigenous and other people of color, immigrants, people with disabilities and LGBTQ+ people. The Government Affairs Intern supports the Government Affairs team, mainly by tracking legislation that affects budget and tax policies and economic security programs.
-
-Responsibilities: Track legislation and amendments moving through Congress. Attend congressional hearings and markups and other policy events and summarize the debates. Monitor statements from policymakers and experts. Maintain vote, policy-stance and target grids. Prepare meeting, briefing and presentation materials. Respond to questions and requests for information from partner organizations and individuals. Maintain a SharePoint database of congressional staff and coalition contacts.
-
-Qualifications: Strong research, writing and communications skills, problem-solving ability and the ability to juggle deadlines. An understanding of and passion for CBPP's policy areas and an interest in low-income issues, plus a desire to learn about the legislative process and advocacy coalitions. Comfort with Excel, PowerPoint and Word. An undergraduate student or recent graduate with coursework or a major in public policy, government, political science or a related field. A commitment to CBPP's mission and to advancing racial equity.
-
-Pay: Undergraduates receive $18.00 per hour, students with a bachelor's degree $19.00, graduate students $20.00, students with a master's or law degree $21.00, and doctoral students $20.00 to $22.00 depending on progress, coursework and research. Interns should be available 40 hours per week.
-
-Dates and schedule: The internship runs January 12 to May 7, 2027 (the posting also uses the words summer, spring and fall for the term, so please confirm the term on the CBPP site). Interns should be available during core Eastern Time business hours and may flex schedules for time zones and classes. The internship is remote for interns in the U.S., and interns in the Washington, DC area work a hybrid schedule with at least two days per week in person at the DC office. International students may apply but must have U.S. work authorization and a Social Security number by the start date, and CBPP does not sponsor visas. The application deadline is November 22, 2026 at 11:59 p.m. ET. Submit only through CBPP's online system; applications by mail or email are not accepted. Learn more at www.cbpp.org/internships, or email internship@cbpp.org for process questions after reading the site. Required materials are a cover letter that discusses what draws you to CBPP's mission and the Government Affairs team's work, a resume and transcripts.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-22</end_date>
-      <location>Washington, DC (or remote in the U.S.)</location>
-      <email></email>
-      <industry>Public Policy</industry>
-      <job_function>Legislative, Advocacy, Research, Analyst</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11895199</recruiter_job_id>
-      <company>Center on Budget and Policy Priorities (CBPP)</company>
-      <logo>https://www.google.com/s2/favicons?domain=cbpp.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11895199?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.cbpp.org</company_website>
-      <title>Health Policy Intern</title>
-      <description>The Center on Budget and Policy Priorities (CBPP) is a strategic policy institute that informs and shapes public policies to reduce poverty, promote equity and build opportunity. It is known for rigorous research and analysis, evidence-based policy ideas and strategies, and its ability to blend timely analysis with effective communications that policymakers and the media can use. CBPP focuses on improving the lives of people with low or moderate incomes, including how policies affect Black, Indigenous and other people of color, immigrants, people with disabilities and LGBTQ+ people. The Health Policy team works on the Affordable Care Act (ACA), Medicaid, the Children's Health Insurance Program (CHIP) and other health issues that affect low- and moderate-income families. The Health Policy Intern assists in research, qualitative and quantitative analysis, data collection and management, and strategic problem solving, with the goal of understanding how administrative policies and legislative proposals affect families and federal and state budgets.
-
-Qualifications: A demonstrated interest in health care policy and general familiarity with the ACA, Medicaid and CHIP. Basic quantitative and analytic skills and the ability to synthesize large amounts of data. Experience turning policy into public products through writing or graphics is preferred, as is basic familiarity with U.S. health insurance infrastructure. Current undergraduate or graduate/PhD students or recent graduates with coursework in health care policy, social statistics or research methods. A commitment to CBPP's mission and to advancing racial equity.
-
-Pay: Undergraduates receive $18.40 per hour, students with a bachelor's degree $19.00, graduate students $20.00, students with a master's or law degree $21.00, and doctoral students $20.00 to $22.00. Interns should be available 30 to 40 hours per week.
-
-Dates and schedule: The internship runs January 12 to May 7, 2027 (the posting also uses the words summer, spring and fall for the term, so please confirm the term on the CBPP site). Interns should be available during core Eastern Time business hours and may flex schedules for time zones and classes. The internship is remote for interns in the U.S., and interns in the Washington, DC area work a hybrid schedule with at least two days per week in person at the DC office. International students may apply but must have U.S. work authorization and a Social Security number by the start date, and CBPP does not sponsor visas. The application deadline is November 22, 2026 at 11:59 p.m. ET. Submit only through CBPP's online system; applications by mail or email are not accepted. Learn more at www.cbpp.org/internships, or email internship@cbpp.org for process questions after reading the site. Required materials are a cover letter that discusses what draws you to CBPP's mission and the Health Policy team's work, a resume and transcripts.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-22</end_date>
-      <location>Washington, DC (or remote in the U.S.)</location>
-      <email></email>
-      <industry>Public Policy</industry>
-      <job_function>Research, Healthcare Services, Analyst, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11895162</recruiter_job_id>
-      <company>Center on Budget and Policy Priorities (CBPP)</company>
-      <logo>https://www.google.com/s2/favicons?domain=cbpp.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11895162?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.cbpp.org</company_website>
-      <title>State Fiscal Policy Intern</title>
-      <description>The Center on Budget and Policy Priorities (CBPP) is a strategic policy institute that informs and shapes public policies to reduce poverty, promote equity and build opportunity. It is known for rigorous research and analysis, evidence-based policy ideas and strategies, and its ability to blend timely analysis with effective communications that policymakers and the media can use. CBPP focuses on improving the lives of people with low or moderate incomes, including how policies affect Black, Indigenous and other people of color, immigrants, people with disabilities and LGBTQ+ people. The State Fiscal Policy (SFP) team researches state tax and budget developments and how they affect low-income families, with areas that include state budget and tax reform, taxes and state economies, anti-poverty programs, criminal justice, higher education, K-12 education and immigration. SFP also supports the State Priorities Partnership, a nationwide network of state-level policy organizations. Interns work closely with state policy analysts and may track state budget and tax developments, summarize research, analyze government and other datasets in Excel, draft policy memos and attend briefings, and they often contribute to public papers, blogs and presentations and can take a significant role in a research project.
-
-Qualifications: Experience in policy analysis, data analysis, issue advocacy or public finance, and a strong interest in CBPP's mission and state tax and budget issues. Quantitative skills and Excel experience (Stata or R is a plus), strong writing skills, and experience coordinating events is a plus. Preference for recent graduates or graduate students with a major or coursework in public policy, public administration, public health, political science or a related field. A commitment to CBPP's mission and to advancing racial equity.
-
-Pay: Undergraduates receive $18.00 per hour, students with a bachelor's degree $19.00, graduate students $20.00, students with a master's or law degree $21.00, and doctoral students $20.00 to $22.00. Interns should be available 30 to 40 hours per week.
-
-Dates and schedule: The internship runs January 12 to May 7, 2027 (the posting also uses the words summer, spring and fall for the term, so please confirm the term on the CBPP site). Interns should be available during core Eastern Time business hours and may flex schedules for time zones and classes. The internship is remote for interns in the U.S., and interns in the Washington, DC area work a hybrid schedule with at least two days per week in person at the DC office. International students may apply but must have U.S. work authorization and a Social Security number by the start date, and CBPP does not sponsor visas. The application deadline is November 22, 2026 at 11:59 p.m. ET. Submit only through CBPP's online system; applications by mail or email are not accepted. Learn more at www.cbpp.org/internships, or email internship@cbpp.org for process questions after reading the site. Required materials are a cover letter that answers what draws you to CBPP's mission and to state and local tax and budget issues and which state tax and budget topics excite you, a resume, and a policy writing sample of no more than three pages.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-22</end_date>
-      <location>Washington, DC (or remote in the U.S.)</location>
-      <email></email>
-      <industry>Public Policy</industry>
-      <job_function>Research, Analyst, Quantitative/Data Analysis, Government - State/Local</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11864960</recruiter_job_id>
-      <company>Virginia Economic Development Partnership (VEDP), International Trade</company>
-      <logo>https://www.google.com/s2/favicons?domain=vedp.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11864960?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.vedp.org</company_website>
-      <title>Virginia Global Business Internship Program (VGBIP), Summer 2027</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Virginia Global Business Internship Program (VGBIP), supported by the International Trade division of the Virginia Economic Development Partnership, offers multiple paid global business internships at host companies throughout Virginia for Summer 2027. It suits students interested in international business, economics, global markets and business development, with coursework or skills in marketing, digital design and web development, foreign languages, supply chain, logistics and export readiness, international market research and content strategy, and business and product development. Tasks, qualifications and locations vary widely by role, and in-person, hybrid and remote opportunities are available. Students can apply to one or several roles.
-
-Compensation and program: Interns are paid a total of $6,800 for a 10-week, full-time internship ($17 per hour) and take part in weekly virtual educational workshops during work hours on global business topics, professional skills and networking.
-
-How to apply: Applicants must submit their information through the external website linked in the original posting, where they create a profile to see the available roles; information submitted through Handshake is not considered. This is the first wave of recruitment, and more roles will be posted on December 4 and in late January or early February. The posting does not state an application deadline.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Multiple Locations (Virginia)</location>
-      <email></email>
-      <industry>Government – State/Local</industry>
-      <job_function>Business Development, Marketing, Operations, Research</job_function>
     </item>
     <item>
       <recruiter_job_id>11894901</recruiter_job_id>
@@ -917,126 +497,6 @@ Pay and how to apply: The pay is $18.40 per hour, and the internship is intended
       <email></email>
       <industry>Civic &amp; Social Organization</industry>
       <job_function>Advocacy, Legislative, Research, Administrative</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11874402</recruiter_job_id>
-      <company>Federal Reserve Board</company>
-      <logo>https://www.google.com/s2/favicons?domain=federalreserve.gov&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11874402?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.federalreserve.gov</company_website>
-      <title>U.S. Currency Education Program (CEP) Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Federal Reserve Board's internship program gives undergraduate and graduate students paid work experience for careers in areas such as economics, finance and accounting, information systems and data analysis. Interns receive a syllabus or research project plan, a supervisor or mentor, regular manager check-ins and access to training programs and events. This posting is for the Board's U.S. Currency Education Program (CEP), which educates a global public on the design and security features of Federal Reserve notes by managing uscurrency.gov, producing print and digital resources, offering counterfeit trainings, maintaining two mobile apps, engaging domestic and international stakeholders and running digital communications through social media and newsletters.
-
-What the intern does: Field public inquiries, monitor media trackers, analyze product data, conduct research that supports CEP outreach, and take part in public-facing communications projects. The intern may also lead team meetings, attend skills workshops and, at the end of the internship, create and present on a topic of their choosing, usually an improvement project for CEP staff.
-
-Qualifications: The minimum education level is sophomore. Suggested majors include communications, public relations, marketing, finance, economics, administration, web, applications or a related field. Required skills are research methods, data analysis, Microsoft Office, social media marketing or data visualization tools, editing and proofreading, communications and SharePoint.
-
-Requirements and logistics: U.S. citizenship is required. Applicants must be current students graduating in August 2027 or later, with proof of enrollment, and must be available 40 hours per week for 10 to 12 weeks in summer 2027, on site daily at the Board's downtown Washington, DC offices. Pay is commensurate with credit hours, and interns get LinkedIn Learning, professional development and networking, on-site dining and fitness center, and public transit benefits. Upload a resume and an unofficial transcript with the application. The posting does not state an application deadline.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Government – Federal</industry>
-      <job_function>Media, Communications, &amp; PR, Marketing, Research, Analyst</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11390118</recruiter_job_id>
-      <company>Depository Trust &amp; Clearing Corporation (DTCC)</company>
-      <logo>https://www.google.com/s2/favicons?domain=dtcc.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11390118?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.dtcc.com</company_website>
-      <title>Government Relations Intern [2027 Internship Program]</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-As a Government Relations Intern on DTCC's Government Relations team, you support the department's work with internal business lines, lawmakers, regulators and trade associations on legislative and regulatory policy issues affecting DTCC and the financial services industry. You gain practical exposure to policy research, legislative analysis, stakeholder engagement, written communications and DTCC Political Action Committee (PAC) activities, while learning how financial markets operate behind the scenes. The role is part of DTCC's 10-week Summer Internship Program, which includes orientation, training, mentorship, mid-point and final feedback, networking and development experiences that help students explore full-time career paths.
-
-Key responsibilities: Monitor and flag news, legislation, hearings, regulatory developments and industry events affecting financial services. Watch and summarize congressional and state legislative hearings and industry events on topics such as financial regulation, financial technology, market structure, data privacy, cybersecurity and market resiliency. Support PAC activities by preparing written political updates, assisting with PAC Board presentations and helping prepare for meetings with Members of Congress. Research and analyze proposed legislation for its potential impact on DTCC, and help prepare subject matter experts for congressional meetings through research and briefing memos. Attend internal and external stakeholder meetings, capture notes and follow-ups, and support communications.
-
-Qualifications: Currently pursuing a bachelor's degree in political science, history, constitutional law, economics, business, English literature or a related field, with an expected graduation date of Spring 2028 and a minimum GPA of 3.2. Authorization to work permanently in the United States without current or future sponsorship. Preferred: coursework, projects or experience in politics, public policy, financial markets, financial regulation or financial services; strong interest in those areas; and proficiency in Microsoft Outlook, Word, PowerPoint and Excel. Law students with an interest in legal research and writing on legislative or regulatory proposals are also welcome.
-
-Logistics: Competitive hourly compensation (the posting does not state a rate). Hybrid work model, with three days in the office and two days remote, based on team schedule. The posting does not state an office location or an application deadline.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location></location>
-      <email></email>
-      <industry>Financial Services</industry>
-      <job_function>Legislative, Research, Analyst, Lobbying</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11848536</recruiter_job_id>
-      <company>Capstone</company>
-      <logo>https://www.google.com/s2/favicons?domain=capstonedc.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11848536</website>
-      <company_website>https://www.capstonedc.com</company_website>
-      <title>Summer PATHWAY Internship Program</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-Capstone is a policy analysis and regulatory due diligence firm in Washington, DC that advises institutional investors and corporations on how changes in state, federal and international policy will affect investments. Its Summer PATHWAY Internship Program is a 10-week rotational program that helps students gain experience across sectors. Interns are paired with research teams and do work that is sent to clients, with support from senior analysts and mentors.
-
-What interns do: Analyze policies and regulations. Interpret company financial data, including 10-Ks and 10-Qs. Create investment ideas and pitch them to clients. Write research notes. Interview stakeholders. The program runs June 7 through August 6 (the posting does not state the year, presumably 2027) in the Washington, DC office. Interns work on site Monday to Thursday and remotely on Fridays.
-
-Who can apply: Current undergraduate sophomores, juniors and graduate students with high academic achievement. Students from any major are considered but must show a demonstrated interest in policy and investments. Applicants must be eligible to work in the United States without employer sponsorship.
-
-The posting does not state a pay rate or an application deadline; it says applications are reviewed on a rolling basis. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Consulting - Private</industry>
-      <job_function>Research, Analyst, Finance, Consulting</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11679471</recruiter_job_id>
-      <company>Applied Research Laboratory for Intelligence and Security (ARLIS), University of Maryland</company>
-      <logo>https://www.google.com/s2/favicons?domain=arlis.umd.edu&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11679471</website>
-      <company_website>https://www.arlis.umd.edu</company_website>
-      <title>ARLIS RISC Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Applied Research Laboratory for Intelligence and Security (ARLIS) at the University of Maryland offers a 10-week, paid summer research internship (40 hours per week) called RISC. Interns apply behavioral and social sciences to national security problems and brief their findings to Department of Defense and Intelligence Community leadership. Relevant fields include psychology, political science, international relations, public policy, sociology, criminology, communications and anthropology. The program offers clearance sponsorship and a direct pipeline to DoD and Intelligence Community careers.
-
-Format and location: The internship is mostly virtual, with a mandatory in-person final week in College Park, Maryland, and travel is supported.
-
-Eligibility: U.S. citizens only. Applicants must be enrolled undergraduate or graduate students as of Fall 2026, and rising juniors, seniors and early graduate students are encouraged to apply.
-
-How to apply: Apply on the ARLIS website at arlis.umd.edu/apply-risc, not through Handshake. Applications are reviewed on a rolling basis. The posting does not state a pay amount, the year of the program or a closing date. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Remote (mandatory in-person final week in College Park, MD)</location>
-      <email></email>
-      <industry>Research</industry>
-      <job_function>Research, Analyst, Government - Federal, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11695597</recruiter_job_id>
-      <company>Allegheny County Department of Human Services (DHS)</company>
-      <logo>https://www.google.com/s2/favicons?domain=alleghenycounty.us&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11695597</website>
-      <company_website>https://www.alleghenycounty.us</company_website>
-      <title>Strategy &amp; Planning Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/24/2026.
-
-The Allegheny County Department of Human Services (DHS) in Pittsburgh, Pennsylvania is hiring a part-time Strategy &amp; Planning Intern in its Office of Strategy &amp; Planning.
-
-Responsibilities: Conduct policy and program research. Complete literature reviews. Carry out comparative analysis across jurisdictions. Synthesize findings into briefs and presentations. Respond to research requests from the office's planning analysts.
-
-Qualifications: Currently pursuing a bachelor's or master's degree in public policy, public administration, political science, the social sciences, economics or a related field.
-
-The posting does not state the hours, the pay or stipend, the dates or an application deadline. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-24</end_date>
-      <location>Pittsburgh, PA</location>
-      <email></email>
-      <industry>Government – State/Local</industry>
-      <job_function>Research, Analyst, Social Services, Government - State/Local</job_function>
     </item>
     <item>
       <recruiter_job_id>BATTEN-RANGEL-SEP-20261110</recruiter_job_id>
@@ -1081,28 +541,6 @@ Compensation and how to apply: The pay is $17.50 per hour. The application deadl
       <email>comms@calkinpa.com</email>
       <industry>Government Relations</industry>
       <job_function>Legislative, Research, Advocacy, Lobbying</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11803298</recruiter_job_id>
-      <company>Children's Funding Project</company>
-      <logo>https://www.google.com/s2/favicons?domain=childrensfundingproject.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11803298?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.childrensfundingproject.org</company_website>
-      <title>Policy &amp; Events Intern</title>
-      <description>Children's Funding Project is a nonprofit social impact organization that helps communities and states expand equitable opportunities for children and youth through strategic public financing. Through hands-on technical assistance and a collection of resources, it helps advocates, policymakers, public agencies and funders identify and align existing funding, generate new revenue, and administer funds in ways that maximize impact. This fully remote internship (work from anywhere in the contiguous United States) supports the organization's mission to advance voter-approved children's funds (VACFs). The intern is supervised by the Vice President, Strategy &amp; Advocacy and receives technical direction from the Policy Associate, Voter-Approved Children's Funds.
-
-Key responsibilities: The intern's primary focus is supporting and coordinating the biennial Children's Funding Institute (CFI), a three-day intensive training for communities working to win a ballot campaign that creates a VACF. Duties include supporting internal meeting agendas, scheduling and note-taking; assisting with external communications with faculty, attendees, special guests and vendors; supporting registration, virtual elements of the event and the event app; and helping prepare printed materials, signage and supplies. The intern will travel to New Orleans to provide on-site support the week of June 21-25, 2027. The intern will also build a comprehensive understanding of existing and prospective VACFs nationwide, work with the VP to develop in-depth knowledge of a policy area covered at CFI (culminating in participation in a CFI session), and connect with funders, national advocacy and policy organizations, local elected officials, intermediaries, organizers and advocates in the child and youth field.
-
-Qualifications: Current undergraduate or graduate student, or recent graduate, with coursework in a relevant area (e.g., public policy, education, political science) and/or early career experience in a related field (child/youth policy, community organizing or campaign coordination, direct service with children and youth). Basic proficiency with Microsoft Office and/or Google Suite; excellent organizational, time management and project management skills; clear written and verbal communication; a team-oriented attitude and ability to work independently in a remote environment; commitment to diversity, equity, inclusion and justice. Experience with or desire to learn about child and youth financing policies, local ballot measure processes and event planning is a plus. Must be legally eligible to work in the U.S.; the organization cannot sponsor visas.
-
-Logistics: Approximately 6 months (ideally mid-January through June 2027), averaging 15-20 hours per week with occasional additional hours. Compensation is $20 per hour. Travel and lodging for CFI in New Orleans are covered. Application deadline is November 20, 2026. A cover letter is required (address what attracts you to the mission and the perspective you would bring); candidates invited to interview may be asked for a writing sample. Apply through the original posting.</description>
-      <employment_type>Internship/Fellowship, Remote</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-11-20</end_date>
-      <location>Remote</location>
-      <email></email>
-      <industry>Nonprofit Organization Management</industry>
-      <job_function>Advocacy, Research, Project Management, Community Engagement</job_function>
     </item>
     <item>
       <recruiter_job_id>11916660</recruiter_job_id>
@@ -1243,28 +681,6 @@ Logistics: Full-time. Salary is $50,460 - $100,315 per year (GS 7-9; varies by l
       <email></email>
       <industry>Government – Federal</industry>
       <job_function>Government - Federal, Analyst, Project Management, Energy/Environment</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>S/CPR-PTH-2027-0001</recruiter_job_id>
-      <company>U.S. Department of State, Office of the Chief of Protocol</company>
-      <logo>https://www.google.com/s2/favicons?domain=state.gov&amp;sz=128</logo>
-      <website>https://intern.usajobs.gov/job/892460000</website>
-      <company_website>https://www.state.gov</company_website>
-      <title>Pathways Intern (Student Trainee), Office of the Chief of Protocol</title>
-      <description>The Office of the Chief of Protocol (S/CPR) advises the President, Vice President and Secretary of State on diplomatic and official protocol. The office plans and runs official ceremonies, visits and events for senior U.S. government leaders, manages the accreditation of foreign diplomats, operates Blair House, and handles diplomatic gifts and customs. As a Pathways intern, you will provide protocol, administrative and technical support to S/CPR staff and help coordinate and carry out high-profile ceremonies, visits and events that follow U.S. protocol standards.
-
-Key responsibilities: Assist with supply, facilities and procurement requests; help prepare itineraries, briefing materials and correspondence for official visits while maintaining tracking records and coordinating logistics with internal and external contacts; help staff prepare for major events and official travel through planning, logistics and scheduling; collect and organize data and prepare clear written materials and presentations; build working relationships across offices; and complete classroom and on-the-job training.
-
-Conditions: 0399 Administration and Office Support Student Trainee, GS-07, Excepted Service; a non-temporary excepted appointment expected to last more than one year. Secret clearance, drug test and national security background check required. Telework eligible as determined by agency policy. Travel up to 25%. Four vacancies, Washington, DC.
-
-Logistics: Full-time (8:15am-5:00pm). Salary $57,736 - $75,059 per year. The announcement is open November 16-20, 2026, or until 50 applications are received, whichever comes first, so it may close sooner. Apply through the USAJOBS announcement.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-11-20</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Government – Federal</industry>
-      <job_function>Government - Federal, Administrative, Operations, Project Management, Support</job_function>
     </item>
     <item>
       <recruiter_job_id>26-13057222</recruiter_job_id>
@@ -1671,30 +1087,6 @@ Logistics: Washington, DC; virtual or onsite appointments are available. Summer 
       <job_function>Finance, Analyst, Energy/Environment, Research, Government - Federal</job_function>
     </item>
     <item>
-      <recruiter_job_id>11950230</recruiter_job_id>
-      <company>Center for Science in the Public Interest (CSPI)</company>
-      <logo>https://www.google.com/s2/favicons?domain=cspinet.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11950230?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.cspinet.org</company_website>
-      <title>Engagement and Capacity Building Intern (Spring 2027)</title>
-      <description>The Center for Science in the Public Interest (CSPI) is one of the nation's leading public health advocacy organizations, with a 50-year record of fighting for science in the public interest and improving the food environment. Its national policy successes include the Nutrition Labeling and Education Act, the Healthy, Hunger-Free Kids Act, the Food Safety Modernization Act and the Food Allergen Labeling and Consumer Protection Act. CSPI's paid internship program offers students (undergraduate, graduate, law and medical; postgraduates are also considered) structured experience in the policy-making process and the role science plays.
-
-About this internship: CSPI's grantmaking and partner engagement builds the power and capacity of community-based and BIPOC- and LGBTQ+-led organizations to advocate for community-prioritized policies and transform the food system. The Resource Hub supports partners through trainings, policy toolkits, webinars and discussions. Co-managed by Senior Engagement and Capacity Building Associates Asia Carter and Bethany Williams, the intern will lead a mixed-methods analysis of Resource Hub event, partner and network engagement data to identify trends, assess successful practices and develop sustainable evaluation processes.
-
-Key responsibilities: Conduct quantitative and qualitative analysis of Resource Hub data; analyze event topics, timing, formats, registration, attendance and post-event feedback; evaluate partner and network engagement trends over time; identify practices associated with successful engagement and knowledge sharing; assess how the Hub helps partners elevate local policy issues and share advocacy strategies; develop recommendations to strengthen programming and outreach; and contribute to sustainable evaluation tools such as master datasets, coding frameworks and data documentation.
-
-Qualifications: Demonstrated interest in nutrition, food systems, public policy and advocacy, public health, health equity and/or community engagement; experience with quantitative data cleaning and analysis and/or qualitative coding and thematic analysis; commitment to advancing racial equity and working in diverse communities; ability to work independently in a remote environment; proficiency with Microsoft Word and PowerPoint. There is no minimum educational requirement, and candidates from non-traditional paths are encouraged to apply.
-
-Logistics: Part-time, 10 hours per week for 10 weeks, $18.40 per hour. Ideal start is late January/early February 2027. Remote within the U.S., with the option to work from CSPI's DC office. Apply through CSPI's Paylocity system (screening questions and resume only). The deadline is November 20, 2026, though applications are considered on a rolling basis.</description>
-      <employment_type>Internship/Fellowship, Remote</employment_type>
-      <post_date>2026-11-18</post_date>
-      <end_date>2026-11-20</end_date>
-      <location>Remote</location>
-      <email></email>
-      <industry>Nonprofit Organization Management</industry>
-      <job_function>Research, Quantitative/Data Analysis, Analyst, Community Engagement, Advocacy</job_function>
-    </item>
-    <item>
       <recruiter_job_id>4491767787</recruiter_job_id>
       <company>The Aspen Institute</company>
       <logo>https://www.google.com/s2/favicons?domain=aspeninstitute.org&amp;sz=128</logo>
@@ -1841,52 +1233,6 @@ Logistics: Part-time, 24 - 30 hours per week, in person at Metrea's Washington, 
       <job_function>Research, Legislative, Government - Federal, Analyst, Administrative</job_function>
     </item>
     <item>
-      <recruiter_job_id>4466585078</recruiter_job_id>
-      <company>HDR</company>
-      <logo>https://www.google.com/s2/favicons?domain=hdrinc.com&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4466585078/</website>
-      <company_website>https://www.hdrinc.com</company_website>
-      <title>Funding/Financing Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 11/20/2026.
-
-HDR is an employee-owned engineering, architecture and consulting firm with service lines including water, power, transportation, waste, industrial and building engineering. HDR is seeking a Funding/Financing Intern for its Washington, DC office to develop skills in funding evaluation, grant strategy, strategic planning, project delivery analysis and financial planning. The work typically supports funding, financing and project delivery strategy assignments, including federal infrastructure grant applications.
-
-Key responsibilities: Assist in developing financial plans and models; help identify projects competitive for discretionary state and federal grant funding; research and evaluate funding sources and financing strategies for transportation and water infrastructure projects; support analysis of financial, economic and statistical data; conduct research analyses, collecting and processing data; support solutions to economic, financial and policy issues affecting infrastructure; coordinate with internal and external project teams for data collection and technical analysis; and research and write reports and technical documents.
-
-Required qualifications: Currently enrolled in an undergraduate or graduate program; attention to detail; strong problem-solving and communication skills; basic Microsoft Office skills; and commitment to HDR's employee-owned culture. Preferred: bachelor's degree in planning, economics, public finance, business or a related field; interest in budgets, capital improvement planning or financial analysis for transportation agencies, ports, railroads, utilities, MPOs or governments; strong Excel, Word and PowerPoint; two years completed toward a degree with a 3.0+ GPA; local candidates preferred; ability to support client interaction.
-
-Logistics: Full-time temporary position in HDR's Washington, DC office; pay is $21 - $25 per hour. Dates were not stated. The listing was posted November 6, 2026. Apply through the LinkedIn posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-20</post_date>
-      <end_date>2026-11-20</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Management Consulting</industry>
-      <job_function>Finance, Analyst, Consulting, Quantitative/Data Analysis, Research</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4492532949</recruiter_job_id>
-      <company>AstraZeneca</company>
-      <logo>https://www.google.com/s2/favicons?domain=astrazeneca.com&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4492532949/</website>
-      <company_website>https://www.astrazeneca.com</company_website>
-      <title>Summer 2027 Policy &amp; Government Affairs Intern (Washington, DC)</title>
-      <description>AstraZeneca is a global biopharmaceutical company. This 12-week internship, based at its Washington, DC site from May 24, 2027 to August 13, 2027, supports the company's federal advocacy, policy analysis and stakeholder engagement efforts and gives interns direct exposure to the federal legislative and political process and the intersection of healthcare policy and corporate advocacy.
-
-Key responsibilities: Support federal advocacy, policy analysis and stakeholder engagement efforts; assist with tracking healthcare legislation, attending congressional hearings and researching key biopharmaceutical policy issues; gain hands-on experience supporting the company's Political Action Committee (PAC) operations; and draft internal policy communications.
-
-Who should apply: Rising juniors and seniors studying Political Science, Public (Health) Policy, Public (Health) Administration, Public Affairs, Political Communications or a related field, with an expected graduation date after August 2027. Required skills and experience: policy analysis and writing (researching complex legislative or regulatory issues and synthesizing them into clear briefs, memos and talking points); strategic communications and digital media (crafting content for digital platforms and social media and tailoring messaging to diverse policy and stakeholder audiences); data analysis and tracking (organizing, interpreting and visualizing data to support legislative tracking, PAC reporting and policy research); excellent verbal and written communication with internal leaders, coalition partners and external stakeholders; the ability to work in a fast-paced, team-oriented environment while managing multiple projects and deadlines; and strong command of the Microsoft 365 suite alongside practical experience using generative AI tools for research, drafting and project workflows.
-
-Eligibility and logistics: U.S. work authorization is required at the time of application, and the role will not grant CPT support. Interns must report onsite to the Washington, DC site three days per week; no relocation assistance is provided. Compensation is $31 - $32.50 per hour. The listing was posted November 18, 2026 and closes December 20, 2026. Apply through the LinkedIn posting.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-20</post_date>
-      <end_date>2026-12-20</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Biotechnology</industry>
-      <job_function>Advocacy, Legislative, Lobbying, Research, Government - Federal, Media, Communications, &amp; PR</job_function>
-    </item>
-    <item>
       <recruiter_job_id>8950751002</recruiter_job_id>
       <company>Southern Poverty Law Center</company>
       <logo>https://www.google.com/s2/favicons?domain=splcenter.org&amp;sz=128</logo>
@@ -1907,6 +1253,248 @@ Logistics: Interns are expected to begin June 7, 2027, with a minimum commitment
       <email></email>
       <industry>Nonprofit Organization Management</industry>
       <job_function>Advocacy, Legislative, Research, Analyst, Government - Federal, Legal</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4493265175</recruiter_job_id>
+      <company>Pheasants Forever and Quail Forever</company>
+      <logo>https://www.google.com/s2/favicons?domain=pheasantsforever.org&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4493265175/</website>
+      <company_website>https://www.pheasantsforever.org</company_website>
+      <title>Government Affairs Intern (Spring 2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/14/2026.
+
+Pheasants Forever and Quail Forever make up the nation's largest nonprofit organization dedicated to upland habitat conservation: a community of more than 500,000 hunters and conservationists working through habitat improvement, public access, education and advocacy, with 754 local chapters that decide how 100 percent of their locally raised funds are spent. Its Government Affairs team advances pragmatic, bipartisan policy solutions that support wildlife, strengthen rural communities and improve hunting access. The organization seeks a Government Affairs Intern for January through May 2027, ideal for a college, post-college or graduate student in government affairs, public policy, law, environmental studies, natural resources, agriculture or a related field.
+
+Policy and legislative research: Track and analyze federal and state legislation on wildlife habitat, agricultural conservation, public lands management and hunting regulations (issues include the federal farm bill, state agency conservation funding and policy frameworks tied to nonprofit fundraising); prepare policy briefs, backgrounders, hearing summaries and internal memos.
+
+Advocacy and communications: Draft blog posts, social media copy, talking points and press releases; help create action alerts, fact sheets and materials for lawmakers, conservation partners, staff and volunteers; help keep messaging consistent with the mission.
+
+Grassroots engagement and collaboration: Support coordination with volunteers and chapter leaders on advocacy campaigns; manage communication lists, outreach tools and volunteer participation tracking; work with conservation, development and communications staff; support the annual Washington, DC fly-in scheduled for May 2027 (scheduling, meetings with lawmakers, materials and logistics); and join internal strategy calls and partner meetings.
+
+Qualifications: Passion for the organization's mission and appreciation of conservation, hunting and the outdoors; coursework or experience in public policy, government affairs, law, environmental/natural resources management, agriculture or related fields; strong research, writing and analytical skills; proficiency in PowerPoint, Excel, Word, SharePoint and Teams; comfort working with volunteers and grassroots networks; self-motivated and organized in a remote environment; commitment to bipartisan, science-based conservation policy.
+
+Logistics: Remote (Washington, DC region preferred, with occasional in-person opportunities if nearby). Part-time, averaging 10-20 hours per week (flexible with academic commitments). Pay is up to $20 per hour depending on experience. Anticipated start January/February 2027. To apply, combine a cover letter, resume and three references into one Word or PDF file and upload it through the careers page at pheasantsforever.org/about-us/careers. Questions: Andrew Schmidt, PF/QF Director of Government Affairs, aschmidt@pheasantsforever.org.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-14</end_date>
+      <location>Remote</location>
+      <email></email>
+      <industry>Renewables &amp; Environment</industry>
+      <job_function>Advocacy, Government - Federal, Government - State/Local, Research, Energy/Environment, Community Engagement</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4485660564</recruiter_job_id>
+      <company>Antares Nuclear</company>
+      <logo>https://www.google.com/s2/favicons?domain=antares.com&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4485660564/</website>
+      <company_website>https://www.antares.com</company_website>
+      <title>Government Affairs Intern (Summer 2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/14/2026.
+
+Antares is building mass-producible, inherently safe, deployable fission microreactors for use on land, underwater and in space, with a mission to make clean energy abundant &quot;from Earth to the Asteroid Belt.&quot; The company reports more than $600M raised in venture capital and hundreds of millions of dollars on contract with the military services, NASA and the Department of Energy. The Government Affairs Intern supports government affairs, communications, international business development and commercial business development from Antares's downtown Washington, DC office, near Capitol Hill, federal agencies, embassies and think tanks.
+
+Government affairs: Monitor congressional activity, legislation, appropriations, defense authorization and executive branch initiatives relevant to advanced nuclear energy and microreactors; research policy developments at the Pentagon, Department of Energy, State, Commerce, NASA and other agencies; help prepare briefing materials, talking points, policy memoranda and presentations; and track engagement with congressional offices, agencies and the military services.
+
+Communications: Support strategic communications; draft and edit executive talking points, briefings, presentation content and website copy; monitor media and industry developments; translate complex technical and policy issues for policymakers, customers, partners and the public; and help plan communications for milestones, announcements and events.
+
+International and commercial business development: Research international markets and prospective customers; assess country-level opportunities by energy demand, security priorities, regulation and financing; support engagement with U.S. embassies, the State Department and the Foreign Commercial Service; prepare country profiles and market assessments; identify commercial customers (data centers, critical infrastructure, industrial and remote power); and maintain pipelines, stakeholder databases and opportunity trackers.
+
+Qualifications: Currently pursuing an undergraduate or graduate degree in public policy, international relations, political science, economics, business, engineering, energy policy or a related field; strong research, analytical and written communication skills; demonstrated interest in national security, energy, emerging technologies or international affairs; ability to synthesize complex information into concise briefings; strong organization; and proficiency in PowerPoint, Word and Excel. Preferred: experience with congressional offices, agencies, think tanks, campaigns, consulting or business development, and foreign language or international experience. Applicants must meet ITAR requirements (U.S. citizen or national, lawful permanent resident, refugee, asylee, or eligible to obtain required authorizations).
+
+Logistics: Summer 2027 cohorts run May 17 - August 13 and June 14 - September 10. Interns work onsite five days per week; remote and hybrid arrangements are not considered. A relocation and housing stipend is provided if eligible. Pay was not stated. Apply through the LinkedIn posting.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-14</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Energy</industry>
+      <job_function>Government - Federal, Legislative, Research, Business Development, Media, Communications, &amp; PR</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4485622442</recruiter_job_id>
+      <company>Tria Federal</company>
+      <logo>https://www.google.com/s2/favicons?domain=triafed.com&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4485622442/</website>
+      <company_website>https://www.triafed.com</company_website>
+      <title>Summer 2027 Intern, VA Community Care Congressional and Policy Analysis</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/14/2026.
+
+Tria Federal delivers digital services and technology solutions supporting the health and safety of veterans, service members and civilians, and strongly encourages veterans, transitioning service members and military spouses to apply. Its 2027 Summer Internship Program is a full-time, hands-on experience with exposure to senior executives, professional development and networking. The intern's work centers on the VA Community Care program.
+
+Key responsibilities: Deliver comprehensive reports with recommendations on Congressional and Administrative impacts on the VA Community Care program; analyze data from Congressional meetings and proposals, identify impacts to VA Community Care and develop information presentations for Tria's VA contractors; create a presentation summarizing findings for senior leadership; assist in developing strategic initiatives, reports and presentations; plan and execute one key project under a senior team member; benchmark industry practices to inform client strategies; and create and maintain process documentation.
+
+Program elements: Weekly team meetings with senior leadership, a mid-term networking lunch with executives, collaboration with HR, Finance and Business Development, a dedicated mentor, workshops on leadership and communication, mock interviews and resume sessions, training on project-management and data-visualization tools (e.g., Excel, Jira, Asana, Power BI, Tableau) and introductions to Lean and Six Sigma, plus weekly check-ins, a midpoint evaluation and a final review with a recommendation letter for outstanding interns.
+
+Qualifications: Strong analytical and problem-solving skills; excellent written and verbal communication; ability to work in teams and independently; proficiency in Microsoft Word, Excel and PowerPoint; current enrollment in an undergraduate or graduate program in business administration, operations management, data analytics or a related field. Prior internship or coursework in operations or business strategy is preferred but not required.
+
+Logistics: Full-time summer 2027 internship. The posting did not state dates, pay or work location. Apply through the LinkedIn posting.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-14</end_date>
+      <location></location>
+      <email></email>
+      <industry>Information Technology and Services</industry>
+      <job_function>Research, Analyst, Government - Federal, Project Management, Quantitative/Data Analysis</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4492974397</recruiter_job_id>
+      <company>Systems Planning and Analysis, Inc. (SPA)</company>
+      <logo>https://www.google.com/s2/favicons?domain=spa.com&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4492974397/</website>
+      <company_website>https://www.spa.com</company_website>
+      <title>Policy Intern, Strategic Systems Analysis Group</title>
+      <description>Systems Planning and Analysis, Inc. (SPA) delivers technical solutions to complex national security issues, with more than 50 years of experience supporting government customers. Its Strategic Division supports high-reliability organizations including Navy Strategic Systems Programs (SSP), the Air Force Nuclear Weapons Center and the Department of Energy. The Strategic Systems Analysis Group (SSAG) provides organizations within the Department of War with objective assessments and recommendations that integrate technical, operational, programmatic, policy and business analysis, focusing on the undersea community including Navy SSP.
+
+Responsibilities: The policy intern supports efforts within SSAG on national security topics for the defense nuclear enterprise and Navy customers. Interns work on complex analytical studies; develop papers that analyze or recommend positions on issues; build presentation materials for policy execution; and research, analyze and synthesize Navy and national strategic documents, research and development and acquisition programs into policy recommendations. Tasks include decomposing complex issues into simplified problem statements, drafting white papers to support decision analysis, and assisting with briefings, memos and other contract deliverables.
+
+Required qualifications: U.S. citizenship and the ability to obtain and maintain a DoD Secret clearance; working toward a bachelor's or master's degree in history, political science, government, international relations or a related field; strong written and oral communication and the ability to synthesize data; proficiency in Word, PowerPoint and Excel; ability to report to the designated work location in Alexandria, VA, up to full time, depending on customer needs. Desired: an active Secret clearance, knowledge of the nuclear enterprise, knowledge of Presidential budget planning and execution, strong customer service skills and a proactive interest in new challenges.
+
+Logistics: Pay range is $23.00 - $33.00 per hour (Virginia pay transparency). Applications are reviewed until November 30, 2026; interviews conclude by December 13, 2026; and offers are extended by December 20, 2026. Internship dates were not stated. Apply through the LinkedIn posting.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-11-30</end_date>
+      <location>Alexandria, VA</location>
+      <email></email>
+      <industry>Defense &amp; Space</industry>
+      <job_function>Research, Analyst, Government - Federal, Consulting</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>R-264633</recruiter_job_id>
+      <company>AstraZeneca</company>
+      <logo>https://www.google.com/s2/favicons?domain=astrazeneca.com&amp;sz=128</logo>
+      <website>https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Washington---DC/US-Policy---Political-Affairs-Intern_R-264633</website>
+      <company_website>https://www.astrazeneca.com</company_website>
+      <title>US Policy &amp; Political Affairs Intern</title>
+      <description>AstraZeneca is a global biopharmaceutical company. This 12-week internship, based at its Washington, DC site from May 24, 2027 to August 13, 2027, supports the company's federal advocacy, policy analysis and stakeholder engagement efforts and gives interns direct exposure to the federal legislative and political process and the intersection of healthcare policy and corporate advocacy.
+
+Key responsibilities: Support federal advocacy, policy analysis and stakeholder engagement efforts; assist with tracking healthcare legislation, attending congressional hearings and researching key biopharmaceutical policy issues; gain hands-on experience supporting the company's Political Action Committee (PAC) operations; and draft internal policy communications.
+
+Who should apply: Rising juniors and seniors studying Political Science, Public (Health) Policy, Public (Health) Administration, Public Affairs, Political Communications or a related field, with an expected graduation date after August 2027. Required skills and experience: policy analysis and writing (researching complex legislative or regulatory issues and synthesizing them into clear briefs, memos and talking points); strategic communications and digital media (crafting content for digital platforms and social media and tailoring messaging to diverse audiences); data analysis and tracking (organizing, interpreting and visualizing data to support legislative tracking, PAC reporting and policy research); excellent verbal and written communication with internal leaders, coalition partners and external stakeholders; the ability to work in a fast-paced, team-oriented environment while managing multiple projects and deadlines; and strong command of the Microsoft 365 suite alongside practical experience using generative AI tools for research, drafting and project workflows.
+
+Eligibility and logistics: U.S. work authorization is required at the time of application, and the role will not grant CPT support. Interns must report onsite to the Washington, DC site three days per week; no relocation assistance is provided. Compensation is $31 - $32.50 per hour. The listing was posted November 18, 2026 and closes December 20, 2026. Apply through AstraZeneca's careers site.</description>
+      <employment_type>Internship/Fellowship, Hybrid</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-20</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Biotechnology</industry>
+      <job_function>Advocacy, Legislative, Lobbying, Research, Government - Federal, Media, Communications, &amp; PR</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>CDT-709478</recruiter_job_id>
+      <company>Center for Democracy &amp; Technology (CDT)</company>
+      <logo>https://www.google.com/s2/favicons?domain=cdt.org&amp;sz=128</logo>
+      <website>https://cdt.org/careers/#op-709478-2027-communications-development-or-state-engagement-internships-undergraduate--graduate-students</website>
+      <company_website>https://cdt.org</company_website>
+      <title>2027 Communications, Development, or State Engagement Internships (Undergraduate &amp; Graduate Students)</title>
+      <description>The Center for Democracy &amp; Technology (CDT) is a leading nonpartisan, nonprofit tech policy think tank working at the intersection of technology, civil rights and civil liberties, on issues including AI governance, consumer privacy, online expression, digital surveillance, civic technology and elections &amp; democracy. It is accepting applications from currently enrolled graduate and undergraduate students for summer 2027. This single listing covers three distinct internships; applicants specify which they want (or any combination) in their cover letter.
+
+Communications: Works across the organization to develop, produce and distribute CDT's work through the press, social media, email, podcasts and the web. Typical tasks include editing CDT reports, drafting social media copy and supporting strategic communications. Strong candidates have superb writing skills, a passion for exploring new topics, a creative can-do approach and an interest in media, journalism and policy communication.
+
+Development &amp; External Affairs (DEAL): Handles fundraising, donor relations, grants management and stakeholder engagement, and runs two major events each year (Spring Fling and Tech Prom) that bring together more than 1,000 tech policy leaders. Tasks include researching development prospects, supporting grant applications, staffing events and supporting fundraising for a 50+ person organization. Strong candidates are interested in engaging external stakeholders (tech companies, nonprofit and academic leaders, funders) and in nonprofit management and operations.
+
+State Engagement: Advances CDT's mission at the state level by tracking legislation, joining coalition calls and engaging state officials and coalition partners across privacy, surveillance, free expression, elections, government technology, AI governance and competition. Tasks include supporting CDT's state legislation tracking system, researching state policy approaches and drafting analysis of policy trends. Strong candidates are interested in tech policy and state-level advocacy and can work both independently and in a team.
+
+General qualifications: Strong organizational and project management skills, the ability to work independently, and genuine curiosity and motivation to work at the intersection of technology, policy, civil rights and civil liberties.
+
+Logistics: Full-time, 10-week summer 2027 internship in Washington, DC, usually beginning after Memorial Day. Remote participation can be accommodated, but in-person participation at CDT's DC office is encouraged. Interns not funded from another source (such as a school stipend or fellowship) receive a $7,500 stipend over the 10 weeks. International applicants authorized to work in the U.S. (for example on F-1 practical training) are considered; CDT cannot sponsor employment visas. Applications are accepted on a rolling basis (opened November 2, 2026) and close January 18, 2027; review typically takes 4-12 weeks, interviews begin in January 2027 and offers are made between March and May. To apply, submit a resume and a cover letter that explains your interest and answers the writing prompt. Questions: internapps@cdt.org.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2027-01-18</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Media, Communications, &amp; PR, Fundraising &amp; Development, Advocacy, Government - State/Local, Research</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>CDT-709474</recruiter_job_id>
+      <company>Center for Democracy &amp; Technology (CDT)</company>
+      <logo>https://www.google.com/s2/favicons?domain=cdt.org&amp;sz=128</logo>
+      <website>https://cdt.org/careers/#op-709474-2027-legal-policy-research-or-technologist-internships-graduate-students</website>
+      <company_website>https://cdt.org</company_website>
+      <title>2027 Legal, Policy, Research, or Technologist Internships (Graduate Students)</title>
+      <description>The Center for Democracy &amp; Technology (CDT) is a leading nonpartisan, nonprofit tech policy think tank. Its summer 2027 graduate internships are open to students currently enrolled in MA/MPP, JD, PhD or dual-degree programs (undergraduates should apply to CDT's Communications, Development or State Engagement internships). Interns work closely with CDT policy experts, researchers, technologists and lawyers on civil rights, civil liberties and international human rights issues related to technology policy, conducting research, producing independent writing, attending events, joining strategy meetings and meeting outside stakeholders as appropriate.
+
+Teams interns may work with: the AI Governance Lab (AI auditing, safety evaluation and accountability standards); Equity in Civic Technology (responsible government use of data and technology); Elections &amp; Democracy (election security, AI's impact on elections, and voter information); Free Expression (First Amendment, Section 230 and an open internet); Privacy &amp; Data (consumer privacy, civil rights and algorithmic bias, health privacy, surveillance pricing and privacy legislation); Research (empirical research and computational audits of AI systems); and Security &amp; Surveillance (government surveillance, FISA reform, immigrant surveillance and encryption).
+
+Work and placement: Depending on skills and background, projects can include qualitative and quantitative research, legal research and analysis, and research and writing on technical and policy issues. PhD students are generally placed in policy or research roles, law students in legal or policy roles, technologists in technical and policy roles and policy students in policy roles.
+
+Successful candidates typically have: Experience with legal or academic research tools; excellent writing for technical, policy and lay audiences; the ability to work independently; genuine curiosity about technology, policy, civil rights and civil liberties; and an understanding of how technology, policy and law may have disparate impacts based on race, gender, disability, income, immigration status or other characteristics. The cover letter should answer one of two prompts (a technology policy problem you want to work on, or a time you advocated for a technology policy or issue).
+
+Logistics: Full-time, 10-week summer 2027 internship in Washington, DC, usually beginning after Memorial Day. Remote participation can be accommodated, but in-person participation at CDT's DC office is encouraged. Interns not funded from another source (such as a school stipend or fellowship) receive a $7,500 stipend over the 10 weeks. International applicants authorized to work in the U.S. (for example on F-1 practical training) are considered; CDT cannot sponsor employment visas. Applications are accepted on a rolling basis (opened November 2, 2026) and close January 18, 2027; review typically takes 4-12 weeks, interviews begin in January 2027 and offers are made between March and May. To apply, submit a resume and a cover letter that explains your interest and answers the writing prompt. Questions: internapps@cdt.org.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2027-01-18</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Research, Legal, Advocacy, Quantitative/Data Analysis, Information Technology</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-LAWAI-20261130</recruiter_job_id>
+      <company>Institute for Law &amp; AI (LawAI)</company>
+      <logo>https://www.google.com/s2/favicons?domain=law-ai.org&amp;sz=128</logo>
+      <website>https://law-ai.org/srf-lf/</website>
+      <company_website>https://law-ai.org</company_website>
+      <title>Summer Research Fellowship (Legal Frontiers)</title>
+      <description>The Institute for Law &amp; AI (LawAI) is an independent think tank that researches and advises on the legal challenges posed by artificial intelligence, advising governments, international organizations, public institutions and private actors. Its Summer Research Fellowship (Legal Frontiers) is a paid program for law students, professionals and academics to work at the leading edge of AI, law and policy. Current research focuses on Law-Following AI and on Automated Governance and the Rule of Law, and the team welcomes novel methodological or interdisciplinary approaches (such as originalism, empirical legal studies, law and economics, legal history and comparative legal studies). Past fellows have gone on to roles at the U.S. Department of Commerce, the European AI Office, the UK AI Security Institute, leading AI companies, academia and think tanks.
+
+What fellows do: Work with an assigned mentor to develop and carry out a project tailored to their experience and goals, from an extended project such as a report or law review article to contributions across ongoing research and advisory projects. The program combines research mentorship with career planning, Q&amp;A sessions with leading experts and networking.
+
+Eligibility: Most successful applicants have a strong legal background and a deep understanding of the law and public policy of the United States, European Union or United Kingdom, but exceptional candidates from computer science, public policy, economics, history, philosophy or psychology are welcome if they can articulate how their research can shape law and policy for advanced AI. Past fellows include graduate law students (LLM or JD), PhD candidates, postdocs, final-year undergraduate law students, professionals changing careers and law professors. Fellows must commit full-time from June 14 to August 20, 2027 and attend a Convening Week in Washington, DC (June 21-25).
+
+Benefits and logistics: Remote-first, 10 weeks, with opportunities to participate in person in Cambridge, UK or Washington, DC. Weekly subsidy of $1,800 for U.S.-based fellows (£1,000 for EU/UK-based fellows), with higher subsidies possible for exceptional candidates. Eligible travel is covered for the DC Convening Week and the 2027 Workshop on Law-Following AI in Cambridge, UK. Application: submit the form (about 20 minutes) by 11:59 pm ET on January 29, 2027, then an asynchronous exploratory interview, a research interview and a decision by the end of March. Questions: programs@law-ai.org.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2027-01-29</end_date>
+      <location>Remote</location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Research, Legal, Analyst, Advocacy</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>j1922</recruiter_job_id>
+      <company>Partners for Public Good</company>
+      <logo>https://www.google.com/s2/favicons?domain=partnersforpublicgood.org&amp;sz=128</logo>
+      <website>https://governmentworks.pub/jobs/j1922/</website>
+      <company_website>https://www.partnersforpublicgood.org</company_website>
+      <title>Communications Intern, Digital &amp; Content</title>
+      <description>Partners for Public Good is a nonpartisan team that embeds with state and local governments to strengthen procurement, staffing, budgeting and technology, and runs the Procurement Excellence Network. This paid, six-month, part-time communications internship helps launch and grow new channels (Facebook, YouTube and Substack), drafts and adapts social posts, articles and newsletter content, and tracks performance. The intern finishes with published work and launched projects to show for it.
+
+Who they want: A strong writer and editor with digital fluency and a clear interest in nonprofit or public-sector communications. No specific degree is required, and a writing sample is needed.
+
+Logistics: Remote (U.S.); applicants need access to a major U.S. airport for travel. Part-time at 20 hours per week for six months, with a desired start of January 4, 2027. Pay is $20 per hour. Applications are reviewed on a rolling basis and close December 4, 2026 at close of business ET.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-04</end_date>
+      <location>Remote</location>
+      <email></email>
+      <industry>Nonprofit Organization Management</industry>
+      <job_function>Media, Communications, &amp; PR, Marketing, Government - State/Local</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>j1392</recruiter_job_id>
+      <company>Institute for Youth in Policy</company>
+      <logo>https://www.google.com/s2/favicons?domain=youthinpolicy.org&amp;sz=128</logo>
+      <website>https://governmentworks.pub/jobs/j1392/</website>
+      <company_website>https://www.youthinpolicy.org</company_website>
+      <title>Public Policy Fellowship (Winter 2027 Cohort)</title>
+      <description>The Institute for Youth in Policy is a youth-led nonprofit that runs policy research and fellowships for young people interested in policy. Its Public Policy Fellowship is a two-month online program of weekly sessions, speaker events, a policy brief and an individual capstone project on public-policy topics.
+
+Eligibility: U.S. high school and undergraduate students ages 13 to 23 only; graduates and international applicants are not eligible, and participants must be in U.S. time zones. The listing reports an acceptance rate of 5 to 8 percent.
+
+Logistics: Remote, about 4 to 6 hours per week. There are four cohorts in 2027; this listing is for the winter cohort, January 16 - March 20, 2027. The application deadline is December 23, 2026 at 11:59 PM PT. Pay was not stated.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-23</end_date>
+      <location>Remote</location>
+      <email></email>
+      <industry>Nonprofit Organization Management</industry>
+      <job_function>Research, Education, Advocacy</job_function>
     </item>
   </channel>
 </rss>

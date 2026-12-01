@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
-  Last updated: 2026-11-30
-  Jobs in feed: 63
+  Last updated: 2026-12-01
+  Jobs in feed: 57
 -->
 <rss version="2.0">
   <channel>
@@ -10,30 +10,8 @@
     <link>https://batten.uva.edu</link>
     <description>Curated internship listings for UVA Batten Internship Board powered by Graduway</description>
     <language>en-us</language>
-    <pubDate>2026-11-30</pubDate>
-    <lastBuildDate>2026-11-30</lastBuildDate>
-    <item>
-      <recruiter_job_id>859</recruiter_job_id>
-      <company>CNA</company>
-      <logo>https://www.google.com/s2/favicons?domain=cna.org&amp;sz=128</logo>
-      <website>https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7195</website>
-      <company_website>https://www.cna.org</company_website>
-      <title>Research Intern (Summer 2027)</title>
-      <description>CNA is hiring a Research Intern for Summer 2027 at its Arlington, Virginia location. Interns are embedded in real study teams and either take on a self-contained research project or support multiple ongoing studies, applying rigorous analysis to real-world defense and security challenges. The role offers hands-on experience, mentorship, and networking opportunities in a collaborative, mission-driven environment.
-
-Key responsibilities: Assist in defining and structuring analytical problems. Develop sound analytical techniques. Carry out analyses to logical conclusions. Communicate results both in writing and orally. Collaborate with expert researchers and analysts on complex national security issues. Contribute to projects that inform defense policy and operations. Present findings and insights to internal teams and potentially external stakeholders. Perform other duties as assigned.
-
-Qualifications: A bachelor's degree in the physical sciences, engineering, operations research, mathematics, statistics, economics, international relations, or a related discipline. Applicants must be enrolled in a graduate program (master's or PhD) and have a strong interest in policy research, national defense, or security studies. Undergraduate research experience, including literature searches, analyses, and report writing, is required, and graduate-level coursework and experience are preferred. Required skills include experience with database manipulation and Microsoft Office (Word, Excel, PowerPoint), good interpersonal and oral and written communication, critical thinking, and organizational skills. Applicants must be able to obtain and maintain a security clearance, and U.S. citizenship is required.
-
-Application and logistics: Apply by November 30, 2026. Preference is given to candidates who upload a resume, a cover letter describing their experience and why they want to intern with CNA, and transcripts (unofficial copies are accepted). The position is eligible for telecommuting or hybrid work at the supervisor's discretion, and interns may be required to work at CNA headquarters or other locations. All applicants are subject to a background investigation.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-10-26</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Arlington, VA</location>
-      <email></email>
-      <industry>Research</industry>
-      <job_function>Research, Analyst, Quantitative/Data Analysis</job_function>
-    </item>
+    <pubDate>2026-12-01</pubDate>
+    <lastBuildDate>2026-12-01</lastBuildDate>
     <item>
       <recruiter_job_id>BATTEN-CDC-20261026</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
@@ -317,116 +295,6 @@ How to apply: The application deadline is December 1, 2026, and applications are
       <job_function>Legal, Case Management, Community Engagement, Administrative</job_function>
     </item>
     <item>
-      <recruiter_job_id>REQ-000361</recruiter_job_id>
-      <company>John D. and Catherine T. MacArthur Foundation</company>
-      <logo>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/assets/logo</logo>
-      <website>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/job/Equity-Office-Intern---Summer-2027_REQ-000361?lor=34&amp;utm_source=mass_mailer&amp;utm_medium=email&amp;utm_content=2108888&amp;utm_campaign=uni_targeted_emails</website>
-      <company_website>https://www.macfound.org</company_website>
-      <title>Equity Office Intern - Summer 2027</title>
-      <description>The John D. and Catherine T. MacArthur Foundation is one of the nation's largest independent foundations, supporting creative people, effective institutions and influential networks building a more just, verdant and peaceful world. It works on advancing global climate solutions, local justice reform in the U.S., revitalizing local news, expanding who creates, uses and benefits from artificial intelligence, and strengthening the well-being of Native communities, and it runs the MacArthur Fellows Program and the 100&amp;Change competition. This internship reports to the DEI Manager in the Equity Office. The Equity Office serves the Foundation as a place of truth, accountability, repair and healing, working to embed diversity, equity and inclusion across all departments and programs. This internship combines learning and knowledge-sharing: the intern explores the Just Imperative and the Equity Office's work across the Foundation to date, assesses current needs and emerging trends, and collaborates with the Equity Team to recommend programs and design opportunities that help staff advance this work in line with the Foundation's values.
-
-Responsibilities may include: Review the purpose, plan and summary of the Foundation's Equal Justice Initiative experience for staff and create an improvement process for future trips. Connect with the Ombuds resource to identify and create lunch-and-learn opportunities. Take part in an Affinity Group Leadership Circle meeting for leadership experience and event planning support. Take part in the Just Imperative Committee to plan and support a programming experience for staff. Create and support department projects and values-driven initiatives.
-
-Qualifications: Undergraduate coursework in social work, social justice, social policy, organizational psychology, culture change or a related field, or equivalent experience, is strongly preferred. A commitment to diversity, equity and inclusion and to improving workplace systems. Experience with, or demonstrated understanding of, cross-cultural work, with sensitivity to historically under-resourced and marginalized communities. Proficiency with AI and enthusiasm for developing and applying AI tools in existing work environments.
-
-Logistics and how to apply: The internship runs June 8 to August 11, 2027 and is based in Chicago, Illinois, on a hybrid schedule with designated in-office and virtual days. Interns must live in the Chicagoland area for the program, and housing assistance for non-local students may be available and is discussed during interviews. Pay is a paid internship starting at $22.00 per hour. Students must be returning to school to be eligible. The application deadline is Monday, November 30, 2026 at 11:59 PM CST. Submit a cover letter and resume through the MacArthur Foundation website (www.macfound.org/jobs). The Foundation does not hold preliminary conversations with applicants outside its standard interview process.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Chicago, IL</location>
-      <email></email>
-      <industry>Foundations</industry>
-      <job_function>Community Engagement, Human Resources, Project Management, Research</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>REQ-000362</recruiter_job_id>
-      <company>John D. and Catherine T. MacArthur Foundation</company>
-      <logo>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/assets/logo</logo>
-      <website>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/job/Evaluation---Learning-Intern---Summer-2027_REQ-000362?lor=34&amp;utm_source=mass_mailer&amp;utm_medium=email&amp;utm_content=2108888&amp;utm_campaign=uni_targeted_emails</website>
-      <company_website>https://www.macfound.org</company_website>
-      <title>Evaluation &amp; Learning Intern - Summer 2027</title>
-      <description>The John D. and Catherine T. MacArthur Foundation is one of the nation's largest independent foundations, supporting creative people, effective institutions and influential networks building a more just, verdant and peaceful world. It works on advancing global climate solutions, local justice reform in the U.S., revitalizing local news, expanding who creates, uses and benefits from artificial intelligence, and strengthening the well-being of Native communities, and it runs the MacArthur Fellows Program and the 100&amp;Change competition. This internship reports to the Senior Evaluation Officer. The Evaluation and Learning department handles measurement, evaluation and learning for the institution and its grantmaking programs: it conducts evaluations, often with long-standing partners; supports strategy design; analyzes data on outcomes, landscapes, networks and ecosystems; and does data analysis and visualization of quantitative, qualitative and spatial data. The intern will contribute to projects to gain practical experience in evaluation and learning and will get wide exposure to evaluation tools across sectors including climate change, impact investing, news and journalism, and technology and AI. The intern may also shadow staff members and contribute to smaller projects that support their professional development.
-
-Responsibilities may include: Conduct bespoke research projects using AI, or support the design and facilitation of emergent learning exercises. Practice hands-on evaluative and learning tools. Create and give presentations, meet with internal and external partners, and practice project management. Attend Evaluation and Learning team meetings and relevant Foundation events.
-
-Qualifications: A student in an undergraduate or graduate program, possibly in nonprofit management, social sciences, public health or public policy. An interest in evaluation, learning, research, and data analysis and visualization. Coursework involving research, qualitative or quantitative data collection or data analysis is strongly desired but not necessary. Strong writing and communication skills.
-
-Logistics and how to apply: The internship runs June 8 to August 11, 2027 and is based in Chicago, Illinois, on a hybrid schedule with designated in-office and virtual days. Interns must live in the Chicagoland area for the program, and housing assistance for non-local students may be available and is discussed during interviews. Pay is a paid internship starting at $22.00 per hour. Students must be returning to school to be eligible. The application deadline is Monday, November 30, 2026 at 11:59 PM CST. Submit a cover letter and resume through the MacArthur Foundation website (www.macfound.org/jobs). The Foundation does not hold preliminary conversations with applicants outside its standard interview process.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Chicago, IL</location>
-      <email></email>
-      <industry>Foundations</industry>
-      <job_function>Research, Analyst, Quantitative/Data Analysis, Project Management</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>REQ-000364</recruiter_job_id>
-      <company>John D. and Catherine T. MacArthur Foundation</company>
-      <logo>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/assets/logo</logo>
-      <website>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/job/Financial-Planning---Analysis-Intern---Summer-2027_REQ-000364?lor=34&amp;utm_source=mass_mailer&amp;utm_medium=email&amp;utm_content=2108888&amp;utm_campaign=uni_targeted_emails</website>
-      <company_website>https://www.macfound.org</company_website>
-      <title>Financial Planning &amp; Analysis Intern - Summer 2027</title>
-      <description>The John D. and Catherine T. MacArthur Foundation is one of the nation's largest independent foundations, supporting creative people, effective institutions and influential networks building a more just, verdant and peaceful world. It works on advancing global climate solutions, local justice reform in the U.S., revitalizing local news, expanding who creates, uses and benefits from artificial intelligence, and strengthening the well-being of Native communities, and it runs the MacArthur Fellows Program and the 100&amp;Change competition. This internship reports to the Senior Financial Analyst, FP&amp;A. The Financial Planning &amp; Analysis (FP&amp;A) intern supports the FP&amp;A function with project work in financial reporting, analytics, operations and special projects. The intern helps with the annual budget cycle and monthly forecast process and with data and trend analysis of Foundation spending, and gains skills and experience in private foundation financial operations, reporting and analysis.
-
-Responsibilities may include: Explore key performance indicators, financial scorecards, dashboards and other visual representations of financial performance. Help build automated interactive financial models and scenario planning. Help automate month-end close reporting tools to streamline reconciliation and variance analysis. Use AI software to improve FP&amp;A processes with Microsoft products. Analyze trends in expenses, headcount and other metrics and summarize findings for leadership. Research finance-related grantmaking operations, such as grant payment processes, operating expense reporting and multi-year payout reporting. Help review annual budget submissions and prepare internal reports that summarize variance analyses by cost center. Help with ad hoc analysis requests from department heads. Other duties as assigned.
-
-Qualifications: Currently enrolled in an undergraduate program in the junior year. A major in finance, accounting or data analytics is preferred. Strong Excel skills (pivot tables, formulas, ideally Power Query or macros). Experience with Power BI or other data visualization software is a plus. Detail-oriented and comfortable working with large datasets. Intellectual curiosity, including a willingness to ask why a number moved and not just report that it did. Strong analytical, critical thinking, organizational, data management, presentation and writing skills.
-
-Logistics and how to apply: The internship runs June 8 to August 11, 2027 and is based in Chicago, Illinois, on a hybrid schedule with designated in-office and virtual days. Interns must live in the Chicagoland area for the program, and housing assistance for non-local students may be available and is discussed during interviews. Pay is a paid internship starting at $22.00 per hour. Students must be returning to school to be eligible. The application deadline is Monday, November 30, 2026 at 11:59 PM CST. Submit a cover letter and resume through the MacArthur Foundation website (www.macfound.org/jobs). The Foundation does not hold preliminary conversations with applicants outside its standard interview process.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Chicago, IL</location>
-      <email></email>
-      <industry>Foundations</industry>
-      <job_function>Finance, Accounting, Analyst, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>REQ-000366</recruiter_job_id>
-      <company>John D. and Catherine T. MacArthur Foundation</company>
-      <logo>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/assets/logo</logo>
-      <website>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/job/Chicago-Office/Impact-Investments-Intern---Summer-2027_REQ-000366?q=intern&amp;lor=34&amp;utm_source=mass_mailer&amp;utm_medium=email&amp;utm_content=2108888&amp;utm_campaign=uni_targeted_emails</website>
-      <company_website>https://www.macfound.org</company_website>
-      <title>Impact Investments Intern - Summer 2027</title>
-      <description>The John D. and Catherine T. MacArthur Foundation is one of the nation's largest independent foundations, supporting creative people, effective institutions and influential networks building a more just, verdant and peaceful world. It works on advancing global climate solutions, local justice reform in the U.S., revitalizing local news, expanding who creates, uses and benefits from artificial intelligence, and strengthening the well-being of Native communities, and it runs the MacArthur Fellows Program and the 100&amp;Change competition. This internship reports to the Portfolio Manager, Impact Investments. For over 40 years the Impact Investments team has built the field of impact investing and provided catalytic capital to expand opportunity and improve quality of life among marginalized communities. Its portfolio takes the form of loans, equity, guarantees and other instruments that enable social and environmental outcomes that would not otherwise be possible, unlock additional investment, pioneer new products or services, build market infrastructure and spur useful policy change, and the team also makes field-building grants. The intern serves as an active team member in regular meetings on strategy, due diligence, execution and portfolio management, with exposure to managing the Foundation's capital dedicated to impact investments and to supporting the field more broadly.
-
-Responsibilities may include: Contribute to new investing under consideration, including landscape or market assessments, developing an approach for outreach and solicitation of interest in investment capital, and building the pipeline of prospective investments. Contribute to portfolio management and pipeline development, with exposure to, but not direct engagement in, due diligence. Work on special projects set by emerging priorities. Advance the team's strategy and existing projects and take part in professional development. Attend networking meetings inside and outside the Foundation focused on targeted sectors.
-
-Qualifications: Currently pursuing a graduate degree in business, finance, economics, public policy or a related discipline. An intention to pursue a career in impact investing or a related field. An excellent academic record. Outstanding quantitative, financial and analytical skills. Excellent judgment and interpersonal skills. Demonstrated interest or experience in impact investing and in assessing social, environmental and economic impact. Intellectual curiosity, broad interests and a solid grasp of the Foundation's work. The ability to collaborate and to work independently, prioritize and meet deadlines. Excellent written, oral and visual communication. Proficiency in Microsoft Office, including advanced Excel and PowerPoint.
-
-Logistics and how to apply: The internship runs June 8 to August 11, 2027 and is based in Chicago, Illinois, on a hybrid schedule with designated in-office and virtual days. Interns must live in the Chicagoland area for the program, and housing assistance for non-local students may be available and is discussed during interviews. Pay is a paid internship starting at $27.00 per hour. Students must be returning to school to be eligible. The application deadline is Monday, November 30, 2026 at 11:59 PM CST. Submit a cover letter and resume through the MacArthur Foundation website (www.macfound.org/jobs). The Foundation does not hold preliminary conversations with applicants outside its standard interview process.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Chicago, IL</location>
-      <email></email>
-      <industry>Foundations</industry>
-      <job_function>Finance, Analyst, Research, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>REQ-000373</recruiter_job_id>
-      <company>John D. and Catherine T. MacArthur Foundation</company>
-      <logo>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/assets/logo</logo>
-      <website>https://macfound.wd1.myworkdayjobs.com/en-US/MAC_FOUND_EXT_CAREERS/job/Chicago-Office/President-s-Office-Intern---Summer-2027_REQ-000373?q=intern&amp;lor=34&amp;utm_source=mass_mailer&amp;utm_medium=email&amp;utm_content=2108888&amp;utm_campaign=uni_targeted_emails</website>
-      <company_website>https://www.macfound.org</company_website>
-      <title>President's Office Intern - Summer 2027</title>
-      <description>The John D. and Catherine T. MacArthur Foundation is one of the nation's largest independent foundations, supporting creative people, effective institutions and influential networks building a more just, verdant and peaceful world. It works on advancing global climate solutions, local justice reform in the U.S., revitalizing local news, expanding who creates, uses and benefits from artificial intelligence, and strengthening the well-being of Native communities, and it runs the MacArthur Fellows Program and the 100&amp;Change competition. This internship reports to the Managing Director, Programs and the President's Office. The Office of the President supports the President in achieving his aims for the Foundation: it manages his schedule, travel and speaking engagements, supports his leadership inside the Foundation and across the sector, works with and supports the Board of Directors and prepares for Board meetings, and carries out President-directed grantmaking. The summer intern takes part in a diverse set of activities and projects.
-
-Responsibilities may include: Support events management for the Foundation and the President's Office. Help with background research and meetings related to key grantmaking initiatives. Handle specific tasks tied to the President's activities, Board meetings and grantmaking. Step in and step up across office tasks, special circumstances and micro-projects.
-
-Qualifications: Currently enrolled in an undergraduate program. A high level of organization and professionalism. Strong verbal communication skills. The ability to manage multiple projects at once. Strong independent research skills, including source identification, literature review and summarization. Strong writing skills.
-
-Logistics and how to apply: The internship runs June 8 to August 11, 2027 and is based in Chicago, Illinois, on a hybrid schedule with designated in-office and virtual days. Interns must live in the Chicagoland area for the program, and housing assistance for non-local students may be available and is discussed during interviews. Pay is a paid internship starting at $22.00 per hour. Students must be returning to school to be eligible. The application deadline is Monday, November 30, 2026 at 11:59 PM CST. Submit a cover letter and resume through the MacArthur Foundation website (www.macfound.org/jobs). The Foundation does not hold preliminary conversations with applicants outside its standard interview process.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Chicago, IL</location>
-      <email></email>
-      <industry>Foundations</industry>
-      <job_function>Administrative, Research, Project Management</job_function>
-    </item>
-    <item>
       <recruiter_job_id>11580623</recruiter_job_id>
       <company>Hudson Institute</company>
       <logo>https://www.google.com/s2/favicons?domain=hudson.org&amp;sz=128</logo>
@@ -475,30 +343,6 @@ The posting does not state detailed eligibility requirements or the application 
       <job_function>Research, Education</job_function>
     </item>
     <item>
-      <recruiter_job_id>11894901</recruiter_job_id>
-      <company>Americans for the Arts</company>
-      <logo>https://www.google.com/s2/favicons?domain=artsusa.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11894901?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.artsusa.org</company_website>
-      <title>Government Affairs Intern (Spring 2027)</title>
-      <description>Americans for the Arts is the nation's leading arts advocacy organization, mobilizing advocates, producing research and securing bipartisan wins that protect funding and expand arts access nationwide. The Government Affairs team advances the interests of arts and arts education at the federal, state and local levels through education and advocacy with elected officials, decision makers, state and local arts agencies, arts organizations and artists. The Government Affairs Intern reports to the Public Policy Manager and works with the team on arts and culture advocacy and policy.
-
-Key responsibilities: Contribute to the Fiscal Year 2028 federal appropriations process by preparing materials for the arts and culture field and educating it about formal appropriations requests. Help prepare materials and plan Congressional visits, which might include a Washington, DC-based Legislative Fly-In. Use data and research to write briefs, Member of Congress profiles and other team documents, and accompany the team to congressional offices to lobby on arts issues. Engage with State and District Captains. Support partnership and policy initiatives, update team resource documents, research policy impacts, support webinars and provide administrative and research support.
-
-Experience that matters most: A commitment to the mission, to diversity, equity, inclusion and accessibility, and a passion for arts, public policy and nonprofit advocacy. A desire to understand arts advocacy, the legislative process and how nonprofits work. Strong written and oral communication and research and policy writing. Attention to detail, adaptability, ownership and self-direction, and eagerness to ask questions. Candidates are encouraged to apply even if they lack some of these.
-
-Eligibility and schedule: Open to high school graduates, current college students, mid-career professionals and people changing careers. Applicants must be eligible to work in and live in the U.S., be in the Washington, DC area, be available Monday to Friday, 9:00 a.m. to 5:30 p.m. ET (37.5 hours a week), and commit to the full 12-week program, which runs from mid-January to early April, with some flexibility. Interns are strongly encouraged to work from the DC office at least two days (15 hours) a week and receive a laptop.
-
-Pay and how to apply: The pay is $18.40 per hour, and the internship is intended for educational benefit, with school credit supported. The application portal closes November 30, 2026 at 3:00 pm ET; use the application link on the original posting.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-10</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Civic &amp; Social Organization</industry>
-      <job_function>Advocacy, Legislative, Research, Administrative</job_function>
-    </item>
-    <item>
       <recruiter_job_id>BATTEN-RANGEL-SEP-20261110</recruiter_job_id>
       <company>Charles B. Rangel International Affairs Program (Howard University)</company>
       <logo>https://rangelprogram.org/wp-content/uploads/2021/07/Rangel-Logo-Transparent-2.png</logo>
@@ -521,26 +365,6 @@ Dates and how to apply: The 2027 program runs June 7 to July 17, 2027. The appli
       <email></email>
       <industry>Higher Education</industry>
       <job_function>Education, Research, Government - Federal</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>BATTEN-CALKIN-PAINTERN-20261111</recruiter_job_id>
-      <company>Calkin Public Affairs (CPA)</company>
-      <logo>https://www.google.com/s2/favicons?domain=calkinpa.com&amp;sz=128</logo>
-      <website>https://www.publicpolicyamerica.com/p/65-policy-jobs-as-dc-changes-hands-apple-stripe-google-spacex-more</website>
-      <company_website>https://www.calkinpa.com</company_website>
-      <title>Public Affairs Intern</title>
-      <description>Calkin Public Affairs (CPA) is hiring a Public Affairs Intern for an in-person internship in Sacramento, California. No experience is required.
-
-Focus areas: Legislative and regulatory research. Policy briefings. Political and stakeholder monitoring. Client communications and advocacy campaigns.
-
-Compensation and how to apply: The pay is $17.50 per hour. The application deadline is November 30, 2026. Apply by emailing comms@calkinpa.com. This listing is based on a short summary from a policy jobs newsletter, so it does not include hours, dates or a full list of duties and qualifications. For full position details, please contact Calkin Public Affairs directly.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-11</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Sacramento, CA</location>
-      <email>comms@calkinpa.com</email>
-      <industry>Government Relations</industry>
-      <job_function>Legislative, Research, Advocacy, Lobbying</job_function>
     </item>
     <item>
       <recruiter_job_id>11916660</recruiter_job_id>
@@ -1337,28 +1161,6 @@ Logistics: Full-time summer 2027 internship. The posting did not state dates, pa
       <job_function>Research, Analyst, Government - Federal, Project Management, Quantitative/Data Analysis</job_function>
     </item>
     <item>
-      <recruiter_job_id>4492974397</recruiter_job_id>
-      <company>Systems Planning and Analysis, Inc. (SPA)</company>
-      <logo>https://www.google.com/s2/favicons?domain=spa.com&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4492974397/</website>
-      <company_website>https://www.spa.com</company_website>
-      <title>Policy Intern, Strategic Systems Analysis Group</title>
-      <description>Systems Planning and Analysis, Inc. (SPA) delivers technical solutions to complex national security issues, with more than 50 years of experience supporting government customers. Its Strategic Division supports high-reliability organizations including Navy Strategic Systems Programs (SSP), the Air Force Nuclear Weapons Center and the Department of Energy. The Strategic Systems Analysis Group (SSAG) provides organizations within the Department of War with objective assessments and recommendations that integrate technical, operational, programmatic, policy and business analysis, focusing on the undersea community including Navy SSP.
-
-Responsibilities: The policy intern supports efforts within SSAG on national security topics for the defense nuclear enterprise and Navy customers. Interns work on complex analytical studies; develop papers that analyze or recommend positions on issues; build presentation materials for policy execution; and research, analyze and synthesize Navy and national strategic documents, research and development and acquisition programs into policy recommendations. Tasks include decomposing complex issues into simplified problem statements, drafting white papers to support decision analysis, and assisting with briefings, memos and other contract deliverables.
-
-Required qualifications: U.S. citizenship and the ability to obtain and maintain a DoD Secret clearance; working toward a bachelor's or master's degree in history, political science, government, international relations or a related field; strong written and oral communication and the ability to synthesize data; proficiency in Word, PowerPoint and Excel; ability to report to the designated work location in Alexandria, VA, up to full time, depending on customer needs. Desired: an active Secret clearance, knowledge of the nuclear enterprise, knowledge of Presidential budget planning and execution, strong customer service skills and a proactive interest in new challenges.
-
-Logistics: Pay range is $23.00 - $33.00 per hour (Virginia pay transparency). Applications are reviewed until November 30, 2026; interviews conclude by December 13, 2026; and offers are extended by December 20, 2026. Internship dates were not stated. Apply through the LinkedIn posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-30</post_date>
-      <end_date>2026-11-30</end_date>
-      <location>Alexandria, VA</location>
-      <email></email>
-      <industry>Defense &amp; Space</industry>
-      <job_function>Research, Analyst, Government - Federal, Consulting</job_function>
-    </item>
-    <item>
       <recruiter_job_id>R-264633</recruiter_job_id>
       <company>AstraZeneca</company>
       <logo>https://www.google.com/s2/favicons?domain=astrazeneca.com&amp;sz=128</logo>
@@ -1495,6 +1297,82 @@ For full position details and to apply, please visit the original posting.</desc
       <email></email>
       <industry>Nonprofit Organization Management</industry>
       <job_function>Research, Education, Advocacy</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4476255031</recruiter_job_id>
+      <company>Thompson Coburn LLP</company>
+      <logo>https://www.google.com/s2/favicons?domain=thompsoncoburn.com&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4476255031/</website>
+      <company_website>https://www.thompsoncoburn.com</company_website>
+      <title>Lobbying &amp; Policy Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/14/2026.
+
+Thompson Coburn LLP's bipartisan federal lobbying and government affairs practice in Washington, DC is hiring a paid Lobbying &amp; Policy Intern. The intern works under the direction of the Legislative Director.
+
+Key responsibilities: Monitor Congress and track legislative activity; draft write-ups of hearings and markups; conduct research using Bloomberg Government and Congress.gov; and prepare correspondence.
+
+Qualifications: Excellent research and writing skills. Capitol Hill or government relations experience is preferred.
+
+Logistics: In person in Washington, DC. Paid at $20 per hour, about 30 hours per week for about 12 weeks. This is a spring internship; exact dates were not stated (roughly January through May).
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-14</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Law Practice</industry>
+      <job_function>Lobbying, Legislative, Research, Government - Federal, Legal</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-CLF-20261130</recruiter_job_id>
+      <company>Conservation Law Foundation (CLF)</company>
+      <logo>https://www.google.com/s2/favicons?domain=clf.org&amp;sz=128</logo>
+      <website>https://secure6.saashr.com/ta/6181430.careers</website>
+      <company_website>https://www.clf.org</company_website>
+      <title>Clean Air &amp; Water Intern (Summer)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/14/2026.
+
+The Conservation Law Foundation (CLF) is hiring a Clean Air &amp; Water Intern in Boston, MA to support environmental litigation. Interns do research, writing and administrative tasks, including paralegal-type work on CLF litigation.
+
+Preferred background: A law-focused major, or environmental policy or science.
+
+Logistics: In person in Boston, MA, for about 8-10 weeks over the summer. This is an externally funded summer internship, or an externship for academic credit, so it may not be paid by CLF; confirm funding and credit options with CLF.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-14</end_date>
+      <location>Boston, MA</location>
+      <email></email>
+      <industry>Renewables &amp; Environment</industry>
+      <job_function>Legal, Research, Energy/Environment, Advocacy, Administrative</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>5T0RT24OTZ</recruiter_job_id>
+      <company>Scholars Strategy Network</company>
+      <logo>https://www.google.com/s2/favicons?domain=scholars.org&amp;sz=128</logo>
+      <website>https://scholarsstrategynetwork.applytojob.com/apply/5T0RT24OTZ/</website>
+      <company_website>https://scholars.org</company_website>
+      <title>Policy Intern/Fellow</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/14/2026.
+
+Scholars Strategy Network (SSN) connects scholars with policymakers. The Policy Intern/Fellow supports the policy team in that work.
+
+Key responsibilities: Legislative tracking; outreach coordination; policy translation (turning research into policy-relevant material); and Salesforce data management.
+
+Qualifications: An advanced undergraduate or graduate student is preferred.
+
+Logistics: Part-time, 10-20 hours per week, paid $16 - $18 per hour, ending May 2027 (start date not stated). Remote, with optional in-person participation in Boston.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-11-30</post_date>
+      <end_date>2026-12-14</end_date>
+      <location>Remote</location>
+      <email></email>
+      <industry>Public Policy</industry>
+      <job_function>Research, Legislative, Advocacy, Community Engagement, Administrative</job_function>
     </item>
   </channel>
 </rss>

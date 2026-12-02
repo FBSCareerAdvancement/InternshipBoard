@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
-  Last updated: 2026-12-01
-  Jobs in feed: 57
+  Last updated: 2026-12-02
+  Jobs in feed: 64
 -->
 <rss version="2.0">
   <channel>
@@ -10,8 +10,8 @@
     <link>https://batten.uva.edu</link>
     <description>Curated internship listings for UVA Batten Internship Board powered by Graduway</description>
     <language>en-us</language>
-    <pubDate>2026-12-01</pubDate>
-    <lastBuildDate>2026-12-01</lastBuildDate>
+    <pubDate>2026-12-02</pubDate>
+    <lastBuildDate>2026-12-02</lastBuildDate>
     <item>
       <recruiter_job_id>BATTEN-CDC-20261026</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
@@ -131,30 +131,6 @@ How to apply: The application deadline is December 18, 2026 at 11:59 PM ET. Do n
       <job_function>Legislative, Community Engagement, Administrative</job_function>
     </item>
     <item>
-      <recruiter_job_id>11731570</recruiter_job_id>
-      <company>ACMER Foundation (American Committee for Middle East Rights Foundation)</company>
-      <logo>https://www.google.com/s2/favicons?domain=acmer.us&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11731570?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://acmer.us</company_website>
-      <title>Leadership Development Program (LDP) Summer 2027 Internship</title>
-      <description>The American Committee for Middle East Rights (ACMER) Foundation Leadership Development Program (LDP) Summer 2027 Internship is a paid internship for undergraduate students and young professionals interested in foreign policy and human rights issues. Interns are placed in congressional offices to gain direct insight into the policymaking processes that drive U.S. foreign policy, and they take part in a mandatory professional development and networking program. ACMER strongly encourages applications from people of Middle Eastern and North African (MENA) descent and from anyone with a demonstrated interest in MENA-related foreign policy, human rights and national security. The program welcomes applicants from all backgrounds.
-
-Program objectives: Promote MENA-American representation in legislative and advocacy processes and encourage engagement with MENA-related issues. Provide substantive, hands-on experience in congressional offices. Strengthen leadership skills and professional networks through structured programming and networking events.
-
-Eligibility: U.S. citizenship is required. Candidates should ideally be pursuing degrees in international affairs, political science, law or a related field, with a minimum GPA of 3.0 on a 4.0 scale. Preference may be given to applicants who live in or attend school within the districts of participating congressional offices.
-
-Program details: The program runs May to August 2027, with exact dates flexible, and full-time schedules are prioritized. The stipend is $5,000 paid by ACMER Foundation, and need-based additional financial assistance may be available. The program is in Washington, DC, interns arrange their own housing and must live in DC for the whole program, and virtual options are not available.
-
-How to apply: Submit four short-answer questions, a PDF resume of two pages at most, a list of two to three references and an unofficial transcript through the application form. Applications are reviewed on a rolling basis with a priority deadline of December 1, 2026 at 11:59 PM PT, and the application stays open after that date. Apply only through the application form, not LinkedIn or other job sites. An information session is on November 17 from 5 to 6 PM ET on Zoom. Interviews begin in December, host placement interviews continue through the fall, and a virtual orientation is held in the spring.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-10-28</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Human Rights</industry>
-      <job_function>Legislative, Advocacy, Community Engagement</job_function>
-    </item>
-    <item>
       <recruiter_job_id>11597599</recruiter_job_id>
       <company>Office of National Drug Control Policy (ONDCP), Executive Office of the President</company>
       <logo>https://www.google.com/s2/favicons?domain=whitehouse.gov&amp;sz=128</logo>
@@ -203,30 +179,6 @@ How to apply: Apply through the link on IDA's careers page, then email a persona
       <job_function>Research, Analyst, Quantitative/Data Analysis</job_function>
     </item>
     <item>
-      <recruiter_job_id>BATTEN-RAND-SUMMERASSOC-20261028</recruiter_job_id>
-      <company>RAND Corporation</company>
-      <logo>https://www.google.com/s2/favicons?domain=rand.org&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4481166154/</website>
-      <company_website>https://www.rand.org</company_website>
-      <title>Summer Associate Program (Summer 2027)</title>
-      <description>RAND is a nonprofit, nonpartisan research organization focused on improving policy and decision making through high-quality research and objective analysis. Its Summer Associate Program introduces outstanding graduate students across the social, behavioral, policy and technical sciences to RAND, which researches a wide range of domestic and international social policy issues and national security problems. Summer Associates typically work for 12 weeks (60 work days) and are paid bi-weekly. They conduct research that can be completed during the assignment and present the results to the RAND community in a 15 to 30 minute briefing at the end, are closely mentored by one or two established RAND researchers, are encouraged to network beyond their mentorship team, and are invited to seminars within and outside RAND.
-
-Work model and location: The summer 2027 program is hybrid, with in-person work at one of RAND's four U.S. offices (Santa Monica, CA; Washington, DC; Pittsburgh, PA; and Boston, MA) with remote flexibility, or fully remote from where you live. Office placement depends on the availability of in-person mentorship. Students must live in the U.S. throughout the assignment, excluding U.S. territories. International students who will live in the U.S. in summer 2027 are eligible.
-
-Who is eligible: The program is designed for full-time doctoral students who have completed at least two years of graduate work and are within two years of finishing their doctorate. Master's students are eligible only in Engineering, Computer or Information Science, and Operations Research, and must graduate in December 2027 or later. The program does not hire high school students, undergraduates or postdoctoral fellows, and graduate students who will graduate before the summer are not eligible.
-
-Qualifications: A keen interest in applied, policy-oriented research. Excellent analytic skills and proven ability in quantitative or qualitative research methods. Clear communication in English, verbal and written. The ability to work on a multidisciplinary team and a commitment to RAND's core values of quality and objectivity. Proof of the legal right to work in the U.S. on hire. U.S. citizenship is not required except for project work that needs it, and many national security and defense projects require eligibility for a U.S. security clearance. RAND seeks training in political science and history, engineering, computer and data science, international relations and security studies, biology and life sciences, industrial-organizational psychology, operations research, economics, health policy and public health, and education policy; positions are not available in every discipline or research area, and RAND does not know in advance which projects will need summer associates.
-
-Compensation and how to apply: $32.00 per hour, overtime eligible. Applicants submit a resume or CV and a cover letter, answer three short questions online (substantive interests and experience, skills and methods, and why RAND and how the experience fits their career), and give contact details for two people who may later write recommendation letters, typically requested in late January or early February. Submit only one application. All applications are due by December 1, 2026. Interviews begin in late January and continue into February and March, and offers are typically extended in late March.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-10-28</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Multiple Locations (Santa Monica, CA; Washington, DC; Pittsburgh, PA; Boston, MA; or remote)</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Analyst, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
       <recruiter_job_id>BATTEN-CDC-EFP-20261028</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
       <logo>https://www.google.com/s2/favicons?domain=cdc.gov&amp;sz=128</logo>
@@ -269,30 +221,6 @@ Eligibility and terms: Applicants must be U.S. citizens or U.S. nationals studyi
       <email></email>
       <industry>Government – Federal</industry>
       <job_function>Research, Analyst, Human Resources, Government - Federal</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>BATTEN-RFJ-RECORDSEAL-20261028</recruiter_job_id>
-      <company>Rising for Justice (RFJ)</company>
-      <logo>https://www.google.com/s2/favicons?domain=risingforjustice.org&amp;sz=128</logo>
-      <website>https://www.risingforjustice.org/wp-content/uploads/2026/10/Spring-2027-Criminal-Record-Sealing-Program-Undergraduate-Internship-Posting.pdf</website>
-      <company_website>https://www.risingforjustice.org</company_website>
-      <title>Criminal Record Sealing Program Undergraduate Internship – Spring 2027</title>
-      <description>Rising for Justice (RFJ), formerly known as D.C. Law Students in Court, was created in 1969 and is the oldest clinical legal education program in the District of Columbia. It operates as a public interest legal services provider and clinical education program, with a mission to bring together students and experienced advocates to achieve justice for all. RFJ is seeking dedicated undergraduate interns for its Criminal Record Sealing Program for Spring 2027. The program is one of the few in Washington, DC offering free attorney representation to people who want to seal their criminal records; RFJ represents clients directly and partners with pro bono attorneys to guide DC residents through the complex record-clearing process. Interns work directly on client cases in a legal nonprofit environment. The office is at 901 4th Street NW in Washington, DC.
-
-Typical assignments: Assist with intake for the Criminal Record Sealing Program. Conduct investigations and interview clients and witnesses. Manage and update case management files. Assist with law clinics, community resource fairs and fundraising events. Develop content for marketing and outreach efforts. Respond to telephone and email inquiries. Provide additional office support as needed.
-
-What RFJ looks for: Interns who are committed to RFJ's mission and the Criminal Record Sealing Program. Strong organizational and communication skills and a demonstrated commitment to client service are required. RFJ values equal justice and diversity and keeps a welcoming, collaborative workplace that encourages an open exchange of ideas and respect for all viewpoints.
-
-Compensation and logistics: This is an unpaid internship that offers hands-on experience working directly with clients and exposure to legal practice. The posting does not state hours, dates or the work mode.
-
-How to apply: The application deadline is December 1, 2026, and applications are reviewed on a rolling basis. Email a cover letter, resume and writing sample to expungement@risingforjustice.org with the subject line &quot;Undergraduate Internship Application – [Your Name].&quot;</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-10-28</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email>expungement@risingforjustice.org</email>
-      <industry>Legal Services</industry>
-      <job_function>Legal, Case Management, Community Engagement, Administrative</job_function>
     </item>
     <item>
       <recruiter_job_id>11580623</recruiter_job_id>
@@ -365,80 +293,6 @@ Dates and how to apply: The 2027 program runs June 7 to July 17, 2027. The appli
       <email></email>
       <industry>Higher Education</industry>
       <job_function>Education, Research, Government - Federal</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11916660</recruiter_job_id>
-      <company>Vizient</company>
-      <logo>https://www.google.com/s2/favicons?domain=vizient.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11916660?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.vizient.com</company_website>
-      <title>Public Policy &amp; Government Relations Intern (Summer 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-Vizient's Office of Public Policy and Government Relations in Washington, DC serves as an advocate and liaison on policy and legislative issues affecting the diverse healthcare organizations Vizient serves. The bipartisan team regularly examines emerging legislative and regulatory issues, conducts research on healthcare policy and coordinates appropriate responses. Vizient's intern program has offered college undergraduate, graduate and doctoral students practical experience since 2000; this is a full-time, paid, 10-week program with a supervisor/mentor, formal training and opportunities to interact with senior leaders, plus a community service project.
-
-Key responsibilities: Serve as a partner to the Public Policy &amp; Government Relations team; assist staff in developing and executing legislative and regulatory advocacy strategies and research key policy priorities; represent Vizient at Congressional hearings and briefings hosted by partner organizations, think tanks, federal agencies and academic institutions, and attend meetings with government officials; support advocacy communications collateral and other policy communications, including grassroots engagement; help develop educational materials and draft regulatory summaries and comment letters; and take part in health sector advocacy group meetings. Other duties may include administrative office support, updating public policy web pages, preparing policy memos and PowerPoint slides, and supporting political engagement and reporting.
-
-What you'll learn: Exposure to senior leadership on advocacy strategy and research; cross-functional networking; contact with government officials and healthcare partner organizations; skill development in advocacy strategy, government relations, policy research and analysis, writing, communications and project management; personalized strengths coaching; and an intern-led community impact project.
-
-Qualifications: Enrolled in a four-year accredited college or university in favorable academic standing; must have completed sophomore year before the internship starts or recently completed a degree. Knowledge of or demonstrated interest in politics and/or policy, including the legislative and regulatory process (interest in health policy preferred); demonstrated ability to conduct policy, legislative, regulatory or healthcare research and analysis; strong written communication (policy memos, summaries, briefing materials); strong interpersonal and project coordination skills. Prior experience with government, advocacy or policy organizations, or healthcare organizations is preferred but not required.
-
-Logistics: Program runs June 1 - August 6, 2027. Pay is $25 per hour. Based in Vizient's Washington, DC office, in the office Monday-Thursday with Fridays work from home. Apply through the original posting (the same role is also listed on LinkedIn).</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Government Relations</industry>
-      <job_function>Advocacy, Lobbying, Legislative, Research, Analyst</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11893477</recruiter_job_id>
-      <company>Smithsonian Institution</company>
-      <logo>https://www.google.com/s2/favicons?domain=si.edu&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11893477?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.si.edu</company_website>
-      <title>Summer Program Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-This internship places a student with the Smithsonian's summer youth programs on the National Mall in Washington, DC. The Summer Program Intern supports and coordinates Smithsonian Summer Camp, Smithsonian Sleepovers and Discovery Theater programs, working with campers, assisting Youth Teacher Assistants and engaging in program planning and logistics while exploring arts administration, museum education and event production. The role is supervised by Brigitte Blachère, Program Manager, and offers professional development in cultural education and event management.
-
-Key responsibilities: Assist with all aspects of the daily running of summer youth and family programs, including working with campers (K-9th grade) and orchestrating the Youth Teacher Assistant (YTA) program (ages 15+); handle logistics for all programming, including internal paperwork and external communication with registrants; procure and organize program materials; oversee Before and After Camp and the lunch hour; research and create social media content (time permitting); ensure materials are ready for each sleepover (some crafting may be needed); attend all sleepovers, which include evening and weekend hours; and maintain clear communication at all levels.
-
-Qualifications: Experience or strong interest in working with children and/or in program administration in a museum or classroom setting; background or strong interest in program management, education and/or special events planning is required; ability to work quickly with attention to detail, independently and on a team; self-motivation; familiarity with Microsoft Word and Excel; strong computer and communication skills; and the ability to interact professionally with many types of people, including children, parents, instructors and peers.
-
-Logistics: Location is the S. Dillon Ripley Center, Smithsonian Institution, Washington, DC. Summer 2027 (June 1 - August 20), 40+ hours per week for one full summer. Pre/post-camp weeks (June 1-18 and August 16-20) run 10am-4pm; June 21 - August 13 shifts are eight hours starting as early as 7:00am and ending as late as 6pm (Before and After Camp begin 7:30am and 4:30pm); sleepovers run 5:00pm-midnight on Fridays and Saturdays, with a Saturday morning YTA orientation. Compensation is a $7,700 stipend; housing is not provided. Apply through the original posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Nonprofit Organization Management</industry>
-      <job_function>Education, Operations, Administrative, Community Engagement</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11453202</recruiter_job_id>
-      <company>The Heritage Foundation</company>
-      <logo>https://www.google.com/s2/favicons?domain=heritage.org&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11453202?utm_source=web&amp;utm_campaign=job_share&amp;utm_medium=copy_link&amp;utm_content=stu-copy_link-job_page</website>
-      <company_website>https://www.heritage.org</company_website>
-      <title>Summer 2027 Internship</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-The Heritage Foundation will hire over 50 interns to serve alongside its staff in person in Washington, DC for Summer 2027. The posting does not describe specific duties or departments; it describes program terms and eligibility only. Applicants should review the original posting and Heritage's Young Leaders Program materials for details on placement.
-
-Program terms: All interns are paid $18.50 per hour. The semester runs May 10 - August 6, 2027. Summer interns are required to work full time (40 hours per week); standard hours are 9:00 a.m. - 5:30 p.m., Monday through Friday. Work is in person in Washington, DC.
-
-Eligibility: Applicants will preferably be a college junior or above by credit hours, but students with fewer credit hours are welcome to apply. Recent college graduates, master's students and law students are encouraged to apply. International students authorized to be employed in the United States are eligible. Applicants must be high school graduates.
-
-How to apply: Hiring is on a rolling basis; apply now for immediate consideration. Submit the online application, unofficial transcripts and two professional references through the original posting. Questions can be sent to youngleadersprogram@heritage.org. For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Think Tanks</industry>
-      <job_function>Research, Advocacy, Student Employment</job_function>
     </item>
     <item>
       <recruiter_job_id>11946783</recruiter_job_id>
@@ -573,178 +427,6 @@ Logistics: Full-time paid summer internship that may be extended through Septemb
       <job_function>Government - Federal, Accounting, Analyst, Research</job_function>
     </item>
     <item>
-      <recruiter_job_id>BATTEN-ARGUMENT-FELLOW-20261117</recruiter_job_id>
-      <company>The Argument</company>
-      <logo>https://www.google.com/s2/favicons?domain=theargumentmag.com&amp;sz=128</logo>
-      <website>https://www.theargumentmag.com/p/become-a-fellow-at-the-argument-ad9</website>
-      <company_website>https://www.theargumentmag.com</company_website>
-      <title>Fellow (January–December 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-The Argument Magazine is hiring an early-career writer for a one-year, in-person fellowship in Washington, DC, running January through December 2027. Fellows produce published work, co-author the magazine's Sunday newsletter, contribute multimedia content and receive editorial mentorship. Focus areas include abundance and economic policy, gender, families and culture, technology and society, and polling and political analysis.
-
-Qualifications: The fellowship is aimed at early-career writers with 1-2 years of professional or academic experience. Newsroom experience is not required.
-
-Compensation: $50,000 per year plus healthcare coverage support.
-
-How to apply: Applications are reviewed on a rolling basis. Email jobs@theargumentmag.com with a resume, cover letter, writing samples, references, and two pieces of content you valued but disagreed with.
-
-For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email>jobs@theargumentmag.com</email>
-      <industry>Online Media</industry>
-      <job_function>Media, Communications, &amp; PR, Research, Analyst</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4490530933</recruiter_job_id>
-      <company>NASTAD</company>
-      <logo>https://www.google.com/s2/favicons?domain=nastad.org&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4490530933/</website>
-      <company_website>https://www.nastad.org</company_website>
-      <title>Policy &amp; Legislative Affairs Intern (Spring 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-NASTAD is seeking a part-time Policy &amp; Legislative Affairs Intern for January through May 2027. The intern supports the organization's federal appropriations and authorization advocacy on HIV and hepatitis.
-
-Key responsibilities: Track legislation, write advocacy materials, attend Capitol Hill hearings, and coordinate scheduling for Hill visits.
-
-Qualifications: Currently in the process of receiving a bachelor's or master's degree in political science, public policy, health, or a related field.
-
-Logistics: Part-time, about 20 hours per week, January-May 2027. Based in Washington, DC or remote (Eastern Time hours). Pay is $20 per hour. Apply through the LinkedIn posting.
-
-For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC or Remote (ET hours)</location>
-      <email></email>
-      <industry>Nonprofit Organization Management</industry>
-      <job_function>Advocacy, Legislative, Healthcare Services, Research</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>142425</recruiter_job_id>
-      <company>Constellation Energy</company>
-      <logo>https://www.google.com/s2/favicons?domain=constellationenergy.com&amp;sz=128</logo>
-      <website>https://jobs.constellationenergy.com/careers-home/jobs/142425</website>
-      <company_website>https://www.constellationenergy.com</company_website>
-      <title>Summer 2027 Intern, Chief of Staff – External Affairs &amp; Growth</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-Constellation Energy is hiring a Summer 2027 intern to support the Chief of Staff for External Affairs &amp; Growth. The intern assists with policy and business research, executive briefing preparation and project coordination on energy, regulatory, legislative and political issues.
-
-Qualifications: Currently enrolled in an undergraduate or graduate degree program. Rising junior or senior undergraduates or master's students are preferred, with a preference for public policy, economics, political science or energy focus. The company does not offer visa sponsorship for this role.
-
-Logistics: 10 weeks, June 7 - August 13, 2027. Salary is not listed and no work location was stated in the information provided. Apply on the Constellation careers site.
-
-For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location></location>
-      <email></email>
-      <industry>Energy</industry>
-      <job_function>Energy/Environment, Research, Analyst, Project Management</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4481934797</recruiter_job_id>
-      <company>American Bankers Association (ABA)</company>
-      <logo>https://www.google.com/s2/favicons?domain=aba.com&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4481934797/</website>
-      <company_website>https://www.aba.com</company_website>
-      <title>Congressional Relations Intern (Summer 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-The ABA's Congressional Relations team is hiring a Summer 2027 intern in Washington, DC.
-
-Key responsibilities: Monitor congressional hearings, markups and floor activity; research banking legislation; and support BankPAC initiatives.
-
-Qualifications: Rising junior or senior, graduating between December 2027 and May 2029. Political science, public policy, government or public administration majors are preferred.
-
-Logistics: June 7 - August 13, 2027, 37.5 hours per week at $25 per hour. Hybrid, with two days per week in the office. Apply through the ABA careers site.
-
-For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Government Relations</industry>
-      <job_function>Legislative, Lobbying, Research, Government - Federal</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11731271</recruiter_job_id>
-      <company>Virginia Farm Bureau</company>
-      <logo>https://www.google.com/s2/favicons?domain=vafb.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11731271</website>
-      <company_website>https://www.vafb.com</company_website>
-      <title>Virginia Farm Bureau Fellowship (Summer 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-Virginia Farm Bureau's summer fellowship is a rotational program at its corporate office in Richmond, VA, with exposure across insurance, IT, corporate real estate, marketing, government relations/public affairs, nonprofit management, HR and events. The Public Policy &amp; Political Action track focuses on Virginia AgPAC coordination, political interviews, endorsement materials and constituent engagement.
-
-Qualifications: Rising college juniors or seniors who are able to relocate to the Richmond area.
-
-Logistics: June 1 - August 7, 2027. Pay is $20 per hour. In-person at the corporate office four days per week. Apply through Handshake.
-
-For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Richmond, VA</location>
-      <email></email>
-      <industry>Nonprofit Organization Management</industry>
-      <job_function>Advocacy, Government - State/Local, Marketing, Operations, Human Resources</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>11893894</recruiter_job_id>
-      <company>Cornerstone Government Affairs</company>
-      <logo>https://www.google.com/s2/favicons?domain=cglobbying.com&amp;sz=128</logo>
-      <website>https://virginia.joinhandshake.com/public/jobs/11893894</website>
-      <company_website>https://www.cglobbying.com</company_website>
-      <title>Operations Internship Program</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-Cornerstone Government Affairs' Operations Internship is based in Washington, DC. Duties include day-of event coordination for political events, firm marketing research, work related to financial services, and general administrative support.
-
-Logistics: Full-time (35-40 hours) preferred; part-time accepted. Pay is $18.40 per hour. Apply through Handshake.
-
-For full position details and to apply, please visit the original posting.</description>
-      <employment_type>Internship/Fellowship</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Public Relations and Communications</industry>
-      <job_function>Operations, Administrative, Marketing, Support</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4490128340</recruiter_job_id>
-      <company>Alliance for American Leadership (A4AL)</company>
-      <logo>https://www.google.com/s2/favicons?domain=allianceforamericanleadership.org&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4490128340/</website>
-      <company_website>https://www.allianceforamericanleadership.org</company_website>
-      <title>Government Affairs Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-The Alliance for American Leadership (A4AL) is a nonpartisan coalition of young professionals and foreign policy experts committed to revitalizing U.S. global leadership through strategic investments in international development. It focuses on showing how effective foreign aid strengthens national security, helps prevent pandemics from reaching U.S. communities and supports economic growth, advances related policy changes and engages policymakers on Capitol Hill. It also supports congressional campaigns that share its vision. The Government Affairs Intern is a full-time, hybrid role based in the Washington DC-Baltimore area, with flexibility for some work from home.
-
-Key responsibilities: Support government relations by monitoring legislative developments and tracking foreign aid and national security policy; prepare concise briefs and memos for internal and external stakeholders; assist with policy research and help draft communications and advocacy materials; support planning and execution of meetings, briefings and events with congressional offices and partner organizations; maintain contact lists and engagement records; participate in coalition calls and strategy sessions; and contribute to social media or digital outreach on A4AL's policy priorities.
-
-Qualifications: Currently pursuing or recently completed a bachelor's degree in political science, international relations, public policy, economics or a related field (or equivalent experience). Strong policy research and analytical skills, with the ability to synthesize complex foreign policy and development issues; excellent written and verbal communication (memos, talking points, emails, social/web content); organizational and project management skills; collaboration skills, including professional engagement with congressional staff; demonstrated interest in U.S. foreign policy, international development, national security or government affairs; comfort with common office and collaboration tools (CRM or advocacy tools a plus). Must be able to work full time on a hybrid schedule in the DC-Baltimore area and handle confidential information.
-
-Logistics: Full-time; no start or end dates, pay, or application deadline were stated in the pasted text. Apply through the LinkedIn posting.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Non Governmental Organization (NGO)</industry>
-      <job_function>Advocacy, Legislative, Research, Government - Federal, Communications</job_function>
-    </item>
-    <item>
       <recruiter_job_id>4490189766</recruiter_job_id>
       <company>Southern Poverty Law Center</company>
       <logo>https://www.google.com/s2/favicons?domain=splcenter.org&amp;sz=128</logo>
@@ -787,78 +469,6 @@ Logistics: Interns are expected to begin June 7, 2027, with a minimum commitment
       <email></email>
       <industry>Nonprofit Organization Management</industry>
       <job_function>Research, Analyst, Advocacy, Quantitative/Data Analysis</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4483592006</recruiter_job_id>
-      <company>National Audubon Society</company>
-      <logo>https://www.google.com/s2/favicons?domain=audubon.org&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4483592006/</website>
-      <company_website>https://www.audubon.org</company_website>
-      <title>Government Affairs Intern</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-The National Audubon Society is a leading nonprofit conservation organization with 120 years of science-based, community-driven impact, protecting birds and the places they need through a collaborative, bipartisan approach. Audubon's Government Affairs team engages decisionmakers in Washington, DC and around the country. This paid internship is for someone interested in public policy and advocacy; the intern reports to the Government Affairs Project Manager and works with team members on research, outreach and creative projects, with exposure to staff from policy experts to state and regional teams.
-
-Key responsibilities: Create and design outreach materials, such as factsheets, to educate decision-makers and stakeholders about policy priorities; provide research assistance, including researching decisionmakers, attending briefings and hearings and reviewing proposed legislation; engage in a multi-team Capstone project that advances Audubon's policy priorities; and help with office tasks such as assembling briefing folders, preparing mailings and supporting off-site events.
-
-Qualifications: Bachelor's degree preferred (focus in political science, public policy, climate change, environmental studies, social sciences, communications and/or project management a bonus). Strong oral and written communication; strong organizational skills and attention to detail; genuine interest in conservation and Audubon's mission; adaptability in a fast-paced environment; proficiency with Excel, PowerPoint and Word. Bonuses: InDesign/Canva experience, Spanish or another language, and GIS or mapping software knowledge.
-
-Logistics: Washington, DC, hybrid (30 hours per week; in the office 2-3 days per week, with Mondays and Tuesdays in the office per Audubon's hybrid policy). Candidates must be within commuting distance. Projected dates 01/12/2027 to 06/30/2027 (about 5.5 months). Pay is $19.00 per hour. Apply through the LinkedIn posting.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Renewables &amp; Environment</industry>
-      <job_function>Advocacy, Government - Federal, Research, Legislative, Energy/Environment</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4483262885</recruiter_job_id>
-      <company>Elevance Health</company>
-      <logo>https://www.google.com/s2/favicons?domain=elevancehealth.com&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4483262885/</website>
-      <company_website>https://www.elevancehealth.com</company_website>
-      <title>Public Policy Intern – Summer 2027</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-Elevance Health's Public Policy Intern supports the company's public policy team by analyzing federal and state policy developments affecting healthcare and preparing policy summaries and other written materials, and contributes to the development of public policy positions and strategic initiatives. The 12-week, full-time program runs May 17 - August 6, 2027 in Washington, DC. IMPORTANT: the posting states the internship is offered in partnership with Indiana University's Capital Campus program, with recruitment focused on Indiana University students; other candidates who meet the minimum qualifications may be considered.
-
-Key responsibilities: Track federal and state legislation, regulations and other developments affecting healthcare; review policy proposals to identify key provisions, proposed changes and implications for the organization and the people it serves; draft issue briefs, policy summaries and presentations; attend policy briefings and write detailed summaries; and assist in developing and refining policy positions, recommendations and responses.
-
-Qualifications: Currently enrolled in a BA/BS or MA/MS program in public policy, health policy, public health, political science, health administration, business or a related major; other majors with demonstrated interest in or experience with public policy will be considered. Preferred: interest in public policy and healthcare, excellent written and verbal communication, strong problem-solving and analytical skills, familiarity with Microsoft Office including AI tools such as Copilot, and graduation in December 2027 or May 2028 with a 3.2 GPA or higher.
-
-Logistics: Work is in person full-time in Washington, DC; candidates not within reasonable commuting distance will not be considered unless accommodation is required by law. Salary range is $19.78 to $28.26 per hour. Roles in Government Business Divisions may require additional background checks or clearances. Apply through the LinkedIn posting.</description>
-      <employment_type>Internship/Fellowship, In-Person</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Hospital &amp; Health Care</industry>
-      <job_function>Research, Analyst, Healthcare Services, Government - Federal, Government - State/Local</job_function>
-    </item>
-    <item>
-      <recruiter_job_id>4478413050</recruiter_job_id>
-      <company>Natural Resources Defense Council (NRDC)</company>
-      <logo>https://www.google.com/s2/favicons?domain=nrdc.org&amp;sz=128</logo>
-      <website>https://www.linkedin.com/jobs/view/4478413050/</website>
-      <company_website>https://www.nrdc.org</company_website>
-      <title>Economics Research Graduate Intern (Summer 2027)</title>
-      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/01/2026.
-
-NRDC (the Natural Resources Defense Council) is an international nonprofit environmental organization combining more than 3 million members and online activists with some 800 policy advocates, lawyers, scientists and communication experts to confront the climate crisis, protect nature and ensure clean air, clean water and healthy communities. NRDC's Science Office is seeking a graduate intern to support economics projects and priorities, reporting to the Senior Advisor and Economist. As NRDC builds out its economics capacity, the intern will engage in broader economics strategy and multiple projects, with a key focus on the economics of AI and the data center build-out, producing written materials and likely presenting findings to inform NRDC's internal work and possible public-facing materials.
-
-Key responsibilities (NRDC interns may support): research, data collection and analysis; writing and developing materials for state and federal campaigns; designing equitable policy solutions; copywriting and editing social media posts and marketing campaigns; identifying process improvements, vendors and partnerships; and project management of team initiatives.
-
-Qualifications: Must be currently enrolled in a graduate program; strong written and verbal communication; research and/or data analysis skills; able to work independently and collaboratively; initiative and creativity; commitment to NRDC's mission, values and DEI principles. Excel experience preferred.
-
-Logistics: 10 weeks at 35 hours per week; choose Session 1 (May 24 - July 30, 2027) or Session 3 (June 21 - August 27, 2027). Hybrid, in the Washington, DC office 3 days per week; no relocation assistance. Paid stipend equivalent of $10,000, paid bi-weekly. To apply, use the 'Apply for this job online' link on NRDC's careers page (nrdc.org/careers) with a resume and a cover letter that notes which session(s) you can join. Applications are reviewed on a rolling basis, so apply early.</description>
-      <employment_type>Internship/Fellowship, Hybrid</employment_type>
-      <post_date>2026-11-17</post_date>
-      <end_date>2026-12-01</end_date>
-      <location>Washington, DC</location>
-      <email></email>
-      <industry>Renewables &amp; Environment</industry>
-      <job_function>Research, Quantitative/Data Analysis, Analyst, Energy/Environment</job_function>
     </item>
     <item>
       <recruiter_job_id>4491599452</recruiter_job_id>
@@ -1373,6 +983,528 @@ For full position details and to apply, please visit the original posting.</desc
       <email></email>
       <industry>Public Policy</industry>
       <job_function>Research, Legislative, Advocacy, Community Engagement, Administrative</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4496517954</recruiter_job_id>
+      <company>Novogradac</company>
+      <logo>https://www.google.com/s2/favicons?domain=novoco.com&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4496517954/</website>
+      <company_website>https://www.novoco.com</company_website>
+      <title>Public Policy Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+Novogradac, a national certified public accounting and consulting firm (headquartered in San Francisco), is hiring a Public Policy Intern for its Public Policy Department. The intern researches and analyzes legislation, regulations, guidance and other community-development-related policies; the information gathered feeds the firm's publications, most notably its online blog, and eventually the intern drafts blog posts. The position reports to the Tax Policy Manager.
+
+Responsibilities: Synthesize data sources into topics for firm publications; monitor, research, analyze and interpret federal and state legislation, policy proposals and literature and identify trends; identify opportunities to collect data from state and federal agencies; attend and report on briefings and hearings; participate in policy and advocacy meetings and calls; review and edit documents with attention to detail; assist with other assigned projects.
+
+Qualifications: Working toward a bachelor's or advanced degree, preferably in public policy, finance, business or a related discipline; GPA of 3.20 or higher; excellent written and verbal communication and strong analytical skills; strong Microsoft Office skills (Word and Excel). No accounting experience is required. Knowledge of and interest in federal tax policy (affordable housing, community development, historic preservation and renewable energy tax credits) and experience writing policy briefs are preferred.
+
+Compensation: $23 per hour. The posting notes flexible hours and remote and hybrid opportunities at the firm. Candidates MUST apply via the company website: https://www.novoco.com/careers.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location></location>
+      <email></email>
+      <industry>Accounting</industry>
+      <job_function>Research, Analyst, Legislative, Government - Federal, Communications</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4494443138</recruiter_job_id>
+      <company>U.S. Climate Alliance</company>
+      <logo>https://www.google.com/s2/favicons?domain=usclimatealliance.org&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4494443138/</website>
+      <company_website>https://usclimatealliance.org</company_website>
+      <title>Federal &amp; External Affairs Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+The U.S. Climate Alliance Secretariat (hosted by the United Nations Foundation / Better World Fund) is seeking a Federal and External Affairs Intern to contribute to its research, policy development, peer-to-peer learning and coordination work. The intern gains an in-depth understanding of the policies U.S. states are advancing to reduce greenhouse gas emissions across the economy, working with Alliance staff, consultants, external partners and member states.
+
+Responsibilities: Track and summarize state-level climate policy updates and help maintain the Alliance's policy database; monitor federal climate policy developments, funding opportunities and public comment periods; help prepare materials for Alliance meetings, workshops and peer-learning sessions with member states; support drafting content for newsletters, briefings and internal updates; contribute to coordination tasks and defined projects.
+
+Qualifications: Currently enrolled in an undergraduate or graduate program (recent college graduates are invited to apply); demonstrated interest in climate, environmental or public policy; exposure to or interest in state and federal climate policy preferred; strong research, analytical, writing and organizational skills.
+
+Logistics: Paid, remote. January 25 – April 23, 2027; $18.40 – $20.00 per hour; 20–29 hours per week on a fixed schedule.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Remote</location>
+      <email></email>
+      <industry>Renewables &amp; Environment</industry>
+      <job_function>Research, Analyst, Energy/Environment, Legislative, Government - State/Local</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4461515641</recruiter_job_id>
+      <company>Manatt Health (Manatt, Phelps &amp; Phillips, LLP)</company>
+      <logo>https://www.google.com/s2/favicons?domain=manatt.com&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4461515641/</website>
+      <company_website>https://www.manatt.com</company_website>
+      <title>Summer Consultant, Manatt Health</title>
+      <description>Manatt Health integrates consulting and legal expertise to serve clients across the health care system. Its Summer Consultant Program is a paid, full-time, ten-week internship and a pathway to consultant roles after graduation. Locations: Boston, Chicago, New York, San Francisco and Washington, D.C.
+
+Responsibilities: Work with clients including state Medicaid agencies, health plans, health systems and life sciences companies on payment and delivery system transformation, health care reform implementation, strategic planning, Medicaid policy, health care data strategy and market access strategies; contribute to strategies that advance clients' policy and business objectives; conduct qualitative and quantitative research on health care policy and business issues; develop and deliver presentations; monitor federal and state health policy trends. Includes orientation, mentoring and skill development.
+
+Eligibility: Graduate students pursuing an advanced degree with a focus on public health, business administration, public administration, public policy, health administration or health care management (or related), with an anticipated graduation in winter 2027/spring 2028. Two or more years of relevant work experience preferred. Must be authorized to work for any employer in the U.S.; no sponsorship.
+
+Compensation: $2,500 – $3,076 per week. To apply, use the online portal and upload a cover letter, unofficial transcript and a 2–3 page writing sample. Application deadline: December 31, 2026.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-31</end_date>
+      <location>Boston, MA; Chicago, IL; New York, NY; San Francisco, CA; Washington, DC</location>
+      <email></email>
+      <industry>Hospital &amp; Health Care</industry>
+      <job_function>Consulting, Healthcare Services, Analyst, Research, Government - State/Local</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4494894135</recruiter_job_id>
+      <company>Investment Company Institute (ICI)</company>
+      <logo>https://www.google.com/s2/favicons?domain=ici.org&amp;sz=128</logo>
+      <website>https://www.linkedin.com/jobs/view/4494894135/</website>
+      <company_website>https://www.ici.org</company_website>
+      <title>Global Affairs Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+The Investment Company Institute (ICI), a leading trade association representing regulated funds worldwide, is seeking a Global Affairs Intern to support its international policy and regulatory initiatives through research, communications and stakeholder engagement. The internship offers exposure to global financial markets and cross-border regulatory frameworks and runs from late May to the end of July.
+
+Responsibilities: Research international regulatory developments and help prepare briefing materials; support drafting of newsletters, policy updates and presentations for global audiences; assist in organizing and documenting meetings with international regulators, member firms and policy experts; maintain department databases and track global policy trends; shadow senior staff and attend team meetings; contribute to qualitative and quantitative special projects.
+
+Qualifications: Currently pursuing an undergraduate degree in International Relations, Political Science, Economics or a related field; strong interest in global financial regulation and international policy; excellent written and verbal communication; detail-oriented; familiar with Microsoft Office. Provide resume and transcript.
+
+Logistics: Washington, DC, hybrid. Pay not stated in the posting.</description>
+      <employment_type>Internship/Fellowship, Hybrid</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Financial Services</industry>
+      <job_function>Research, Analyst, Government - Federal, Communications, Finance</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>12092367</recruiter_job_id>
+      <company>Smithsonian National Air and Space Museum</company>
+      <logo>https://www.google.com/s2/favicons?domain=airandspace.si.edu&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/12092367</website>
+      <company_website>https://airandspace.si.edu</company_website>
+      <title>Summer Internship – Education Department (2027)</title>
+      <description>NOTE: Applications must be submitted through the Smithsonian Online Academic Appointment system (SOLAA, https://solaa.si.edu/solaa/#/public). Handshake applications will not be accepted.
+
+The National Air and Space Museum's summer internship program offers firsthand museum experience, professional development, enrichment activities and opportunities to collaborate with other interns. It is a 10-week, full-time internship with an $8,000 stipend, scheduled June 1 – August 6, 2027 (dates can be flexible). About 15 positions are available.
+
+2027 internship projects are in the Education Department: Bezos Learning Center; Teacher Innovator Institute; Aviation Explorers Camp; Family Programs; Digital Engagement &amp; Media Production; Early Childhood Education; Explainers Program; Astronomy Education; After-hours Programs; Accessibility Technology; Teaching Collection Inventory. Project descriptions: https://airandspace.si.edu/support/get-involved/internships/summer-internship-program.
+
+Eligibility: Undergraduate students, recent graduates or graduate students. A complete application includes the SOLAA internship application, unofficial transcript, two letters of recommendation and a statement of purpose; applicants may select up to three projects. The application closes January 31, 2027.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2027-01-31</end_date>
+      <location></location>
+      <email></email>
+      <industry>Museums and Institutions</industry>
+      <job_function>Education, Community Engagement, Media, Administrative</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11893477</recruiter_job_id>
+      <company>Smithsonian Institution</company>
+      <logo>https://www.google.com/s2/favicons?domain=si.edu&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11893477</website>
+      <company_website>https://www.si.edu</company_website>
+      <title>Summer Program Intern (2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+Join the Smithsonian's summer youth programs on the National Mall in Washington, D.C. As a Summer Program Intern you support and coordinate Smithsonian Summer Camp, Smithsonian Sleepovers and Discovery Theater programs — working with campers (K–9th grade), assisting Youth Teacher Assistants, and engaging in program planning and logistics while exploring arts administration, museum education and event production.
+
+Responsibilities: Assist with all aspects of daily running of youth and family programs; work with campers and the Youth Teacher Assistant program; manage program logistics, internal paperwork and communication with registrants; procure and organize program materials; oversee before/after camp and lunch hour; create social media content; support sleepovers (evening and weekend hours).
+
+Qualifications: Experience or strong interest in working with children and/or program administration in a museum or classroom setting; background or interest in program management, education and/or event planning; attention to detail; Microsoft Word and Excel; strong communication skills.
+
+Logistics: S. Dillon Ripley Center, Washington, D.C. Summer 2027 (June 1 – August 20), 40+ hours per week, Monday–Friday plus sleepover shifts. Compensation: $7,700 stipend (housing not provided).</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Nonprofit Organization Management</industry>
+      <job_function>Education, Operations, Administrative, Community Engagement</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11893801</recruiter_job_id>
+      <company>Cornerstone Government Affairs</company>
+      <logo>https://www.google.com/s2/favicons?domain=cglobbying.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11893801</website>
+      <company_website>https://www.cglobbying.com</company_website>
+      <title>Policy Internship Program</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+Cornerstone Government Affairs is a bipartisan, employee-owned consulting firm (founded 2002) specializing in federal and state government relations, public affairs and strategic communications, political consulting, grant consulting and business advisory services, with 250+ professionals nationwide.
+
+Its Policy Intern Program gives students and graduates first-hand exposure to the government relations and consulting environment in Washington, D.C. Interns range from second-year undergraduates to second-year law students and master's graduates. The program emphasizes effective communication, policy analysis, and research and writing skills, and prepares interns for entry-level policy positions. Ideal candidates are passionate about research and writing and able to work within tight deadlines.
+
+Logistics: Full-time (35–40 hours per week, preferred) or part-time (25–35 hours per week). Cornerstone pays interns $18.40 per hour on a biweekly basis, subject to required taxes, and also works with students who want credit hours. Washington, D.C.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Government Relations</industry>
+      <job_function>Lobbying, Research, Government - Federal, Analyst, Communications</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>12000931</recruiter_job_id>
+      <company>Negotiation Works</company>
+      <logo>https://www.google.com/s2/favicons?domain=negotiation-works.org&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/12000931</website>
+      <company_website>https://www.negotiation-works.org</company_website>
+      <title>2027 Summer Internship</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+Negotiation Works, a Washington, DC-based nonprofit, seeks college interns for Summer 2027 to assist with its negotiation programs for individuals experiencing homelessness, currently or formerly incarcerated, recovering from addiction, or living in domestic violence shelters. The organization teaches multi-week negotiation courses with community partners (e.g., Calvary Women's Services, Georgetown Pivot Program, Back on My Feet, DC Jail).
+
+Duties may include: data collection and management to assess program impact; contacting and interviewing former participants for long-term evaluation; collecting testimonials; at least one long-term research and writing project; assisting with Alumni Ambassador meetings; communications and social media, including drafting articles or blogs; supporting development and evaluation activities. Interns may observe negotiation courses at local service providers.
+
+Requirements: At least one year of college; strong interpersonal, organizational, written and verbal communication skills; proficiency with Google Sheets, Google Forms and Canva; commitment to the communities served.
+
+Logistics: This internship is UNPAID and can be done remotely if desired. 20–40 hours per week, minimum of 6 weeks. To apply, email a resume and a 250–300 word statement answering &quot;Why are you interested in interning at Negotiation Works?&quot; to melissa@negotiation-works.org. Applications are accepted on a rolling basis until positions are filled.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Non Governmental Organization (NGO)</industry>
+      <job_function>Research, Community Engagement, Communications, Fundraising &amp; Development, Quantitative/Data Analysis</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>12052933</recruiter_job_id>
+      <company>NBCUniversal</company>
+      <logo>https://www.google.com/s2/favicons?domain=nbcuniversal.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/12052933</website>
+      <company_website>https://www.nbcuniversal.com</company_website>
+      <title>Summer 2027 Global Intelligence Analysis Intern (Operations &amp; Technology)</title>
+      <description>NBCUniversal's Summer 2027 Internship Program (Operations &amp; Technology) includes a placement on the Global Intelligence Analysis team (GRIC), which reviews open and official sources and professional contacts to produce timely assessments of international security issues. The intern helps produce written and verbal analyses for NBCUniversal employees, correspondents, production staff and management, supporting the company's security and crisis management operations worldwide. All NBCUniversal internships are paid and include professional development and networking.
+
+Program: June 7 – August 13, 2027; 40 hours per week; New York, NY. Pay: $22.00 per hour (undergraduate) / $25.00 per hour (graduate).
+
+Basic requirements: Actively enrolled in a degree-granting program for the entire program (Spring 2027 graduates are not eligible); sophomore standing or above (30 credits); authorized to work in the U.S. without current or future visa sponsorship (F-1/J-1 etc. candidates are not eligible unless they can change status without sponsorship). Desired: junior or above, GPA 3.0+, study of political science, international relations, national security, history or regional studies; foreign-area knowledge; open-source research skills; Power BI; foreign language (Spanish, Arabic, Mandarin).
+
+To apply: one-page resume, cover letter and unofficial transcript. Applications open November 9 – December 4, 2026 (may close early due to volume).</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-04</end_date>
+      <location>New York, NY</location>
+      <email></email>
+      <industry>Broadcast Media</industry>
+      <job_function>Research, Analyst, Security, Government - Federal</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11848536</recruiter_job_id>
+      <company>Capstone</company>
+      <logo>https://www.google.com/s2/favicons?domain=capstonedc.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11848536</website>
+      <company_website>https://www.capstonedc.com</company_website>
+      <title>Summer PATHWAY Internship Program (2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+Capstone is a leading policy analysis and regulatory due diligence firm (offices in Washington, DC, New York, Houston, London, Paris, Brussels and Mumbai) that advises institutional investors and corporations on how changes in state, federal and international policy will affect investments. Capstone's rotational Summer PATHWAY Internship Program places interns with research teams to do actual client work: analyzing policies and regulations, interpreting company financial data, 10-Ks and 10-Qs, creating investment ideas, pitching to clients, writing research notes and interviewing stakeholders.
+
+Logistics: June 7 – August 6, 2027, based in the Washington, DC office; on-site Monday–Thursday with the option to work remotely on Fridays.
+
+Who can apply: Current undergraduate sophomores, juniors and graduate students with high academic achievement; any major, but must show an interest in policy and investments; must be eligible to work in the U.S. without employer sponsorship. Candidates should have analytical capability, strong written and verbal communication, work ethic and passion for how policy affects investments.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Financial Services</industry>
+      <job_function>Research, Analyst, Finance, Government - Federal, Consulting</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11855528</recruiter_job_id>
+      <company>National Security Institute (George Mason University)</company>
+      <logo>https://www.google.com/s2/favicons?domain=nationalsecurity.gmu.edu&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11855528</website>
+      <company_website>https://nationalsecurity.gmu.edu</company_website>
+      <title>Spring 2027 Undergraduate Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+The National Security Institute (NSI) works to strengthen American national security and U.S. global leadership by educating future leaders and advancing actionable solutions based on practical experience, drawing on 400+ experts from the intelligence, defense, technology and law sectors. NSI seeks undergraduate interns for spring 2027 to support policy programming, including events, publications, Congressional outreach and operational and logistical tasks.
+
+Responsibilities: Research timely national security, cyber, AI and tech topics for programming, events, publications and podcasts; communications, website and social media support; support NSI's expert network; donor and development research; event support and marketing; monitor Congressional policy and legislative developments; other logistical and administrative support.
+
+Requirements: Currently enrolled in an undergraduate degree program; minimum overall GPA 3.0; available at least 15 hours per week during regular business hours, Monday through Thursday; proficient in Microsoft Office and AI assistants; interest in national security, technology and foreign policy.
+
+This internship is UNPAID and in-person only. Submit all required documents at https://nationalsecurity.gmu.edu/spring-2027-internship-application/.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location></location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Research, Legislative, Communications, Administrative, Security</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>12084387</recruiter_job_id>
+      <company>Islamic Scholarship Fund (ISF)</company>
+      <logo></logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/12084387</website>
+      <company_website></company_website>
+      <title>Muslim Congressional Internship</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+ISF has provided scholarships, internships, fellowships and film grants since 2009 to students majoring in law, policy, film and media, with the goal of empowering future leaders who shape public policy and influence public opinion. This paid internship places interns in congressional offices so they become well-versed in policy creation and implementation, learn how to shape policies inclusively without undermining the needs of any marginalized group, and hear from practitioners about how policy can remedy injustice. The ideal candidate shows potential for impacting public policy and working for government, alignment with ISF's mission, and strong communication and leadership.
+
+Minimum requirements: Invested in amplifying Muslim voices and fostering community-led social change; enrolled at an accredited U.S. university or graduated within the last year; majoring in an ISF-supported major; minimum 3.0 GPA; U.S. citizen, U.S. green card holder or DACA recipient; coming junior or senior undergraduate, graduate student (excluding Ph.D.) or recent graduate; proven commitment to policy-making and public service.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location></location>
+      <email></email>
+      <industry>Civic &amp; Social Organization</industry>
+      <job_function>Legislative, Government - Federal, Advocacy, Research</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11893894</recruiter_job_id>
+      <company>Cornerstone Government Affairs</company>
+      <logo>https://www.google.com/s2/favicons?domain=cglobbying.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11893894</website>
+      <company_website>https://www.cglobbying.com</company_website>
+      <title>Operations Internship Program</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+Cornerstone Government Affairs is a bipartisan, employee-owned consulting firm (founded 2002) specializing in federal and state government relations, public affairs and strategic communications, political consulting, grant consulting and business advisory services, with 250+ professionals nationwide.
+
+Its Operations Intern Program offers exposure to the operations and business development side of the government relations industry in Washington, D.C. Interns work directly with the Operations team on day-of-event coordination for political events and client engagements, firm marketing research and bios, firm financial services and general administrative tasks. The program emphasizes communication, written and verbal skills, problem-solving and extreme attention to detail. The right candidate is comfortable working at a front desk, passionate about learning and able to work within tight deadlines.
+
+Logistics: Full-time (35–40 hours per week, preferred) or part-time (25–35 hours per week). Pay: $18.40 per hour, biweekly, subject to required taxes; credit hours can be arranged. Washington, D.C.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Government Relations</industry>
+      <job_function>Operations, Administrative, Marketing, Support</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11394756</recruiter_job_id>
+      <company>BerryDunn</company>
+      <logo>https://www.google.com/s2/favicons?domain=berrydunn.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11394756</website>
+      <company_website>https://www.berrydunn.com</company_website>
+      <title>Consulting Intern, Community Development &amp; Organizational Development (Summer 2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+BerryDunn's Local Government Practice Group serves the organization, information technology and management needs of local and state government agencies. The Consulting Intern, Community Development and Organizational Development, works within the Community Development Utility Operations and Organizational Development practices under close supervision, learning the firm's systems, operations and client relationships. Based in the Portland, Maine office; summer session May 25 – August 6, 2027.
+
+Responsibilities: Learn the consulting process in local government; assist on consulting engagements of all sizes; assist with project management (tracking progress, conducting research, maintaining document repositories, quality assurance); use sound data collection, fact-finding and analysis practices; provide ad hoc assessments and briefings; participate in team meetings and training.
+
+Qualifications: Currently enrolled in a BA/BS/MS program in Political Science, Communications, Business Administration and/or Computer Science; legally authorized to work in the U.S. without sponsorship now or in the future; strong organizational and Microsoft Office skills; strong writing and communication; government or public administration experience a plus; willingness to travel. Include an unofficial transcript.
+
+Compensation: $30 per hour.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Portland, ME</location>
+      <email></email>
+      <industry>Management Consulting</industry>
+      <job_function>Consulting, Government - State/Local, Project Management, Research, Analyst</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11370471</recruiter_job_id>
+      <company>Institute for Defense Analyses (IDA)</company>
+      <logo>https://www.google.com/s2/favicons?domain=ida.org&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11370471</website>
+      <company_website>https://www.ida.org</company_website>
+      <title>2027 Summer Associate Program</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+The Institute for Defense Analyses (IDA), a not-for-profit corporation operating Federally Funded Research and Development Centers, is accepting applications for its 2027 Summer Associate Program at two centers: the Systems and Analyses Center (SAC) in Alexandria, Virginia, which provides objective analysis of national security issues, and the Science and Technology Policy Institute (STPI), which supports the White House Office of Science and Technology Policy and other agencies on federal S&amp;T policy.
+
+Paid student associates work at least 10 weeks in Virginia (8-week core period from early June to end of July, plus two or more additional weeks). Responsibilities vary by division and assignment. SAC seeks many disciplines including economics, international relations, policy studies, finance, social and behavioral sciences and technical fields; STPI seeks social sciences, economics, sciences, engineering and statistics.
+
+Eligibility: Graduate students preferred; rising-senior undergraduates considered; must be returning to school in the fall. U.S. citizenship is required, and applicants must be able to obtain and maintain a security clearance and pass a criminal background check. Submit resume and transcripts (undergraduate and graduate if applicable).
+
+Pay: $20.50 – $42.00 per hour; associates are responsible for living expenses.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Alexandria, VA</location>
+      <email></email>
+      <industry>Defense &amp; Space</industry>
+      <job_function>Research, Analyst, Quantitative/Data Analysis, Government - Federal</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11478930</recruiter_job_id>
+      <company>BerryDunn</company>
+      <logo>https://www.google.com/s2/favicons?domain=berrydunn.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11478930</website>
+      <company_website>https://www.berrydunn.com</company_website>
+      <title>Consulting Intern, Government Procurement &amp; Contracting Analyst (Summer 2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+BerryDunn's Local Government Practice Group serves cities, towns, counties and school districts, including software system planning and developing competitive RFPs for large-scale systems (ERP, permitting, utility billing, public safety and others). As a Consulting Intern serving as a Government Procurement and Contracting Analyst, you work primarily alongside a Manager who supports procurement planning across project teams, within the Enterprise Digital Transformation Practice. Based in the Portland, Maine office; May 25 – August 6, 2027.
+
+Responsibilities: Learn the consulting process in local government; assist on engagements; assist with project management and quality assurance; assist with preparing solicitation documents (RFPs, scoring tools and templates); follow sound data collection and analysis practices; provide ad hoc briefings; participate in team meetings and training.
+
+Qualifications: Currently enrolled in a BA/BS/MS program in Political Science, Business Administration, or Public Policy/Administration, or hold a relevant undergraduate degree with 12+ months in government procurement; legally authorized to work in the U.S. without sponsorship; strong organizational, attention-to-detail, writing and Microsoft Office skills; willingness to travel. Provide resume and unofficial transcript.
+
+Compensation: $30 per hour.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Portland, ME</location>
+      <email></email>
+      <industry>Management Consulting</industry>
+      <job_function>Consulting, Government - State/Local, Project Management, Analyst, Operations</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11596769</recruiter_job_id>
+      <company>GMG Management Consulting Inc. (U.S. DOT Summer Internship – DOTSI)</company>
+      <logo>https://www.google.com/s2/favicons?domain=gmgedu.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11596769</website>
+      <company_website>https://gmgedu.com</company_website>
+      <title>2027 Department of Transportation Summer Internship (DOTSI)</title>
+      <description>The Department of Transportation Summer Internship (DOTSI), administered by GMG Management Consulting Inc., is a paid, 10-week summer internship for undergraduate, graduate and law students supporting the work of the U.S. Department of Transportation. The program provides meaningful projects, mentorship and professional development, including field trips to transportation projects and facilities, conferences, workshops and special events aligned with the assignment.
+
+Interns build research, writing, analytical and presentation skills and gain exposure to transportation careers. Internship compensation is taxable; housing and airfare expenses are covered under the program.
+
+Program dates: June 1 – August 10, 2027. Application period: October 1 – January 31, 2027. Submit the application and required documents at https://gmgedu.com/apply-now/. Review the website for complete eligibility requirements.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2027-01-31</end_date>
+      <location></location>
+      <email></email>
+      <industry>Government – Federal</industry>
+      <job_function>Government - Federal, Research, Analyst, Education</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11312808</recruiter_job_id>
+      <company>Alvarez &amp; Marsal</company>
+      <logo>https://www.google.com/s2/favicons?domain=alvarezandmarsal.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11312808</website>
+      <company_website>https://www.alvarezandmarsal.com</company_website>
+      <title>2027 Summer Associate Intern (Graduate), Public Sector Services</title>
+      <description>Alvarez &amp; Marsal (A&amp;M) is hiring graduate students for its 2027 Summer Associate Internship in Public Sector Services. This is a 7-week, engagement-based internship for graduate students (MBA, MPP/MPA and other master's programs) completing their degree within one year. It is the primary pathway to a full-time Associate offer. Hiring into Washington, DC only.
+
+Responsibilities: Own a defined workstream within a client engagement, from problem structuring through analysis to recommendation; direct AI-augmented analysis and quality-check output; lead interviews and working sessions with client stakeholders, including senior stakeholders; develop client deliverables and present findings; guide junior team members; contribute to a practice-development or business-development initiative; receive a dedicated mentor and formal mid-point and final evaluations.
+
+Qualifications: Enrolled in an MBA, MPP, MPA or other relevant graduate program, graduating within about 12 months; typically 2–5 years of professional experience; record of academic and professional excellence; demonstrated experience applying generative AI tools; authorization to work in the U.S. (some engagements may require ability to obtain a public trust or security clearance); exceptional communication skills. Expect periodic client-site travel and peak periods of 40–50+ hours.
+
+Compensation: $65 per hour. Applications accepted until December 15, 2026 at midnight EST.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-15</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Management Consulting</industry>
+      <job_function>Consulting, Analyst, Government - Federal, Quantitative/Data Analysis, Finance</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>12064062</recruiter_job_id>
+      <company>Nebraska Department of Health and Human Services (DHHS)</company>
+      <logo>https://www.google.com/s2/favicons?domain=dhhs.ne.gov&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/12064062</website>
+      <company_website>https://dhhs.ne.gov</company_website>
+      <title>Public Health Internship Program</title>
+      <description>The Nebraska Department of Health and Human Services (DHHS) is seeking service-oriented students for its Public Health Internship Program, offering hands-on experience in a professional public health environment. Interns are placed in one primary area of public health and also learn about the broader system through cross-program collaboration, staff meetings and exposure to department initiatives.
+
+Potential placement areas (subject to availability each semester): Epidemiology; Health Promotion; Lifespan Health Services (maternal and child health, aging services, health equity); Organizational Advancement (strategic planning, process evaluation, policy development); Health Data and Statistics; Occupational Licensure; Health Services and Systems.
+
+Qualifications: Currently enrolled in an undergraduate or graduate program at an accredited two- or four-year institution, or graduated within the past year. Preferred: pursuing a degree in public health, epidemiology, health promotion, statistics or related field; strong analytical and communication skills; Microsoft Office and data analysis software.
+
+Location: Nebraska State Office Building, Lincoln, NE (format — in-person, hybrid or remote — may vary by project). Application review: March 1, 2027. Application deadline: March 26, 2027. Pay not stated.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2027-03-26</end_date>
+      <location>Lincoln, NE</location>
+      <email></email>
+      <industry>Government Administration</industry>
+      <job_function>Healthcare Services, Government - State/Local, Research, Quantitative/Data Analysis</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11489993</recruiter_job_id>
+      <company>American Institute for Economic Research (AIER)</company>
+      <logo>https://www.google.com/s2/favicons?domain=aier.org&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11489993</website>
+      <company_website>https://www.aier.org</company_website>
+      <title>AIER Internships (Spring, Summer and Fall 2027)</title>
+      <description>AIER's internships offer undergraduates and recent graduates considering careers in economic research, academia or the private sector the chance to work closely with staff on projects tied to their interests and AIER's mission, including scholarly research, policy analysis and editorial writing. Each intern develops a self-directed research project into the foundation of a conference presentation and/or journal article and learns to communicate results to the public, presenting the final product to AIER staff and visiting scholars.
+
+The program includes a reading-and-discussion curriculum (public choice, the Great Enrichment, U.S. debt and monetary policy, property rights) and workshops on academic and popular writing, research methods, econometrics, economic analysis with AIER indicators and Bloomberg terminal data, and blockchain/cryptocurrency.
+
+Compensation: Massachusetts minimum wage. Housing is provided in AIER's manor or cottages on campus in Great Barrington, MA, and AIER covers travel to and from campus.
+
+Dates: Spring 2027 (Jan 31 – Apr 9; applications due Dec 4, 2026); Summer 2027 (May 30 – Aug 6; due Mar 5, 2027); Fall 2027 (Aug 29 – Nov 5; due Jun 11, 2027).</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2027-06-11</end_date>
+      <location>Great Barrington, MA</location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Research, Education, Quantitative/Data Analysis, Communications</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>12047771</recruiter_job_id>
+      <company>SAS Institute</company>
+      <logo>https://www.google.com/s2/favicons?domain=sas.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/12047771</website>
+      <company_website>https://www.sas.com</company_website>
+      <title>AI Governance &amp; Policy Intern (Summer 2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+SAS's AI Governance Advisory team, part of the Ethics, Governance and Social Impact division, helps businesses and governments manage and govern AI responsibly. The AI Governance &amp; Policy Intern helps track AI regulations and turn them into practical guidance for customers, works alongside governance, legal and technical professionals, and finishes the summer with a capstone project and final presentation.
+
+Responsibilities: Research and summarize emerging AI laws, regulations and standards (e.g., the EU AI Act, NIST AI RMF, ISO/IEC 42001); map requirements from source regulations to governance controls with clear references; review AI-assisted policy content for accuracy and completeness; prepare briefs, slides and other materials for internal and customer conversations.
+
+Qualifications: Undergraduate pursuing a degree in Public Policy, Political Science, Pre-Law, Computer Science, Data Science or related field, not graduating before December 2027; strong interest in AI, technology policy or responsible innovation; strong research and writing skills; coursework in technology law, privacy, ethics or machine learning and generative AI experience preferred. Must be legally authorized to work in the U.S. without sponsorship.
+
+Logistics: Cary, NC headquarters (hybrid); May 18 – August 6, 2027. Hourly rates for SAS bachelor's-level internships range from $15 to $30.</description>
+      <employment_type>Internship/Fellowship, Hybrid</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Cary, NC</location>
+      <email></email>
+      <industry>Information Technology and Services</industry>
+      <job_function>Research, Analyst, Legislative, Legal, Information Technology</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11895500</recruiter_job_id>
+      <company>The Volcker Alliance</company>
+      <logo>https://www.google.com/s2/favicons?domain=volckeralliance.org&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11895500</website>
+      <company_website>https://www.volckeralliance.org</company_website>
+      <title>NextGen Service Summer Policy Academy 2027</title>
+      <description>The NextGen Service Summer Policy Academy 2027, from the Volcker Alliance, is a fully funded three-week opportunity for CURRENT JUNIORS to explore impactful public service careers, June 14 – July 3, 2027. Participants explore Washington, DC, connect with public servants, and visit historical sites and local organizations, then take part in a two-week residential program at one of three universities with a curriculum built around a policy topic: UC Berkeley (Democracy and Law), University of Minnesota (Global Policy) or University of Washington (Social Policy). Participants also connect with peers from across the country.
+
+The application closes December 15, 2026. See the program's FAQ for eligibility requirements, or email nextgen@volckeralliance.org.
+
+Note: this is an educational program rather than a conventional internship or job.</description>
+      <employment_type>Certification/Educational Opportunity</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-15</end_date>
+      <location>Washington, DC (plus residential program at UC Berkeley, U. of Minnesota or U. of Washington)</location>
+      <email></email>
+      <industry>Public Policy</industry>
+      <job_function>Education, Government - Federal, Government - State/Local, Community Engagement</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>11394595</recruiter_job_id>
+      <company>BerryDunn</company>
+      <logo>https://www.google.com/s2/favicons?domain=berrydunn.com&amp;sz=128</logo>
+      <website>https://virginia.joinhandshake.com/public/jobs/11394595</website>
+      <company_website>https://www.berrydunn.com</company_website>
+      <title>Consulting Intern, Medicaid / Health Policy (Summer 2027)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/16/2026.
+
+BerryDunn is seeking a Consulting Intern for its Medicaid Practice Group, supporting clients at the intersection of health policy and Medicaid. As a partner to state Medicaid agencies, the team interprets ambiguous policy language while keeping clients' goals at the forefront. Interns partner with their supervisor and experienced team members to learn about consulting, BerryDunn's systems, operations and client relationships. In-person at the Portland, ME headquarters; May 25 – August 6, 2027. Depending on business need, successful interns may be offered ongoing employment with remote or hybrid options.
+
+Responsibilities: Support one or more client projects (written communication, analysis, client meetings, action items, progress tracking); develop skills through learning objectives aligned to BerryDunn's consulting competencies; participate in new business development (research, proposal content, marketing materials).
+
+Qualifications: Currently enrolled in a BA/BS/MS program in Public Policy, Health Management or Public Health; legally authorized to work in the U.S. without sponsorship now or in the future; relevant work experience a plus; relationship-building and teamwork; excellent writing, communication and computer skills; willingness to travel. Include an unofficial transcript.
+
+Compensation: $30 per hour.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-02</post_date>
+      <end_date>2026-12-16</end_date>
+      <location>Portland, ME</location>
+      <email></email>
+      <industry>Management Consulting</industry>
+      <job_function>Consulting, Healthcare Services, Government - State/Local, Analyst, Research</job_function>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
-  Last updated: 2026-12-07
-  Jobs in feed: 54
+  Last updated: 2026-12-08
+  Jobs in feed: 55
 -->
 <rss version="2.0">
   <channel>
@@ -10,8 +10,8 @@
     <link>https://batten.uva.edu</link>
     <description>Curated internship listings for UVA Batten Internship Board powered by Graduway</description>
     <language>en-us</language>
-    <pubDate>2026-12-07</pubDate>
-    <lastBuildDate>2026-12-07</lastBuildDate>
+    <pubDate>2026-12-08</pubDate>
+    <lastBuildDate>2026-12-08</lastBuildDate>
     <item>
       <recruiter_job_id>BATTEN-CDC-20261026</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
@@ -1269,6 +1269,30 @@ For full position details and to apply, please visit the original posting.</desc
       <email></email>
       <industry>Nonprofit Organization Management</industry>
       <job_function>Lobbying, Legislative, Research, Government - Federal, Analyst</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-ROOSEVELT-20261208</recruiter_job_id>
+      <company>Roosevelt Institute</company>
+      <logo>https://www.google.com/s2/favicons?domain=rooseveltinstitute.org&amp;sz=128</logo>
+      <website>https://rooseveltinstitute.org/roosevelt-network/undergraduate-fellowships/emerging-fellowship/</website>
+      <company_website>https://rooseveltinstitute.org</company_website>
+      <title>Emerging Fellowship (Roosevelt Network, 2027)</title>
+      <description>The Roosevelt Network has always championed new paradigms and invested in the people pushing them forward. The Emerging Fellowship was created to give Network students the opportunity to have their work published by the Roosevelt Institute.
+
+The Emerging Fellowship is a yearlong, policy writing-focused fellowship designed for students in the last one to two years of their undergraduate degree program. This rigorous and advanced fellowship offers progressive-minded students the opportunity to dive deeper into policy research and writing.
+
+Emerging Fellows will: receive training across key skill areas needed to understand the progressive policy landscape; engage with local advocates and policy experts; and produce a short policy brief at the end of the fellowship.
+
+How to apply: Submit the 2027 Emerging Fellowship application at https://formstack.io/7E206. Applications will be reviewed on a rolling basis beginning in late January 2027. Final deadline: May 16, 2027 at 11:59 PM in your local time zone. Pay, location and start date are not stated.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-08</post_date>
+      <end_date>2027-05-16</end_date>
+      <location></location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Research, Education, Advocacy, Community Engagement</job_function>
     </item>
   </channel>
 </rss>

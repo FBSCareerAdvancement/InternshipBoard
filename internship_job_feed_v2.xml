@@ -2,7 +2,7 @@
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
   Last updated: 2026-12-08
-  Jobs in feed: 63
+  Jobs in feed: 64
 -->
 <rss version="2.0">
   <channel>
@@ -1469,6 +1469,30 @@ About the namesake: Anne Ramsay Somers was an author, professor and health care 
       <email></email>
       <industry>Think Tanks</industry>
       <job_function>Research, Analyst, Healthcare Services, Government - Federal, Quantitative/Data Analysis</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>1849</recruiter_job_id>
+      <company>American Petroleum Institute (API)</company>
+      <logo>https://www.google.com/s2/favicons?domain=api.org&amp;sz=128</logo>
+      <website>https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a24f36f-f740-4396-81f5-7319e3dee147&amp;ccId=19000101_000001&amp;type=JS&amp;lang=en_US&amp;jobId=673102</website>
+      <company_website>https://www.api.org</company_website>
+      <title>Public Health Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/22/2026.
+
+The Public Health Intern gains experience at the intersection of environmental and public health science, risk assessment and energy policy, working within API's Corporate Policy team on projects involving chemical risk and exposure assessment, cumulative impacts, environmental health research and emerging regulatory issues affecting the natural gas and oil industry. The role examines how scientific evidence, exposure data and risk assessment methods inform regulatory requirements and policy development.
+
+Projects and tasks: Conduct literature reviews and synthesize scientific findings on environmental exposures and health risks; support research on chemical uses, exposure scenarios and risk management approaches, including work related to the Toxic Substances Control Act (TSCA); help evaluate health assessment methodologies, benchmarks and tools used to characterize health risks and cumulative impacts; review and compare federal and state environmental health regulations and guidance; organize, validate and analyze environmental and health data, including comparative tables, charts and GIS-based visualizations; prepare technical summaries, briefings, presentations and reports for technical and policy audiences.
+
+Preferred majors: public health, environmental health or environmental science; toxicology, biology, chemistry or related sciences; environmental engineering or risk assessment; public policy or policy studies with an environmental or health focus. Preferred skills: strong research and analytical skills, Excel proficiency, familiarity with GIS, statistical software or AI-assisted tools (a plus), and strong written communication.
+
+Logistics: Washington, DC. Pay: $20.00 – $25.00 per hour. Travel up to 25%. Requisition ID 1849.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-08</post_date>
+      <end_date>2026-12-22</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Energy</industry>
+      <job_function>Research, Healthcare Services, Energy/Environment, Analyst, Quantitative/Data Analysis</job_function>
     </item>
   </channel>
 </rss>

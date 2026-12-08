@@ -2,7 +2,7 @@
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
   Last updated: 2026-12-08
-  Jobs in feed: 64
+  Jobs in feed: 65
 -->
 <rss version="2.0">
   <channel>
@@ -1493,6 +1493,30 @@ Logistics: Washington, DC. Pay: $20.00 – $25.00 per hour. Travel up to 25%. Re
       <email></email>
       <industry>Energy</industry>
       <job_function>Research, Healthcare Services, Energy/Environment, Analyst, Quantitative/Data Analysis</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>1848</recruiter_job_id>
+      <company>American Petroleum Institute (API)</company>
+      <logo>https://www.google.com/s2/favicons?domain=api.org&amp;sz=128</logo>
+      <website>https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a24f36f-f740-4396-81f5-7319e3dee147&amp;ccId=19000101_000001&amp;type=JS&amp;lang=en_US&amp;jobId=673101</website>
+      <company_website>https://www.api.org</company_website>
+      <title>Policy Analysis Intern</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/22/2026.
+
+The Policy Analysis Intern assists the policy analysis division in providing economic and data analysis to the American Petroleum Institute's Policy, Economics &amp; Regulatory Affairs Division, which represents all segments of the oil and natural gas industry (upstream, midstream and downstream). The intern works closely with API's economists and other subject matter experts and takes part in a summer internship program.
+
+Projects and tasks: Help analyze proposed legislation and federal regulations, including evaluating federal regulatory impact analyses and estimating a regulation's impact on the oil and natural gas industry; analyze and track industry data (emission estimates, scenario forecasts, employment trends) and build databases using best practices (Excel proficiency required); prepare quick-response primers, memos and slide decks for internal and external stakeholders; support advocacy and communications efforts by developing materials, generating graphics and data, and fact-checking external communications.
+
+Qualifications: Graduate or undergraduate student pursuing an economics degree, preferably with a background in energy issues; understanding of economic concepts and knowledge of statistical programs; attention to detail and a desire to learn about the industry and the U.S. legislative and regulatory process.
+
+Logistics: Washington, DC. Pay: $20.00 – $25.00 per hour. Travel up to 25%. Requisition ID 1848.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-08</post_date>
+      <end_date>2026-12-22</end_date>
+      <location>Washington, DC</location>
+      <email></email>
+      <industry>Energy</industry>
+      <job_function>Analyst, Research, Quantitative/Data Analysis, Energy/Environment, Advocacy</job_function>
     </item>
   </channel>
 </rss>

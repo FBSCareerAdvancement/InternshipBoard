@@ -2,7 +2,7 @@
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
   Last updated: 2026-12-08
-  Jobs in feed: 55
+  Jobs in feed: 57
 -->
 <rss version="2.0">
   <channel>
@@ -1293,6 +1293,50 @@ For full position details and to apply, please visit the original posting.</desc
       <email></email>
       <industry>Think Tanks</industry>
       <job_function>Research, Education, Advocacy, Community Engagement</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>JFP-2027-Onsite</recruiter_job_id>
+      <company>Library of Congress</company>
+      <logo>https://www.google.com/s2/favicons?domain=loc.gov&amp;sz=128</logo>
+      <website>https://www.loc.gov/item/careers/2027-junior-fellows-program-onsite-internship-vacancy-jfp-2027-onsite/</website>
+      <company_website>https://www.loc.gov</company_website>
+      <title>2027 Junior Fellows Program (Onsite Internship) – Vacancy JFP 2027 Onsite</title>
+      <description>The Library of Congress Junior Fellows Program (JFP) is a paid, 10-week annual summer internship program that enables undergraduate students, graduate students and recent graduates to gain career experience by working with analog and digital collections and supporting the services of the world's largest library. Working with curators and specialists in various divisions, Junior Fellows explore collections, resources and initiatives and produce products that position the Library as a dynamic center for fostering innovation, sparking creativity and building lifelong connections. With guidance from mentors, they are exposed to a broad spectrum of library work, including reference, access, public programming, copyright, preservation and information technology. JFP projects increase access to the Library's collections and promote awareness of its resources to Congress and people across America.
+
+Vacancy details: Opening date December 1, 2026; closing date January 4, 2027. GS-03, Series 0303; full-time, flexitime. Availability: U.S. citizens only. Position is non-sensitive/low risk.
+
+This posting is for the onsite project track: interns must commute to a Library of Congress facility in Washington, DC (or Culpeper, VA, for projects 20 and 21) — no exceptions. Pay: $17.78 per hour.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, In-Person</employment_type>
+      <post_date>2026-12-08</post_date>
+      <end_date>2027-01-04</end_date>
+      <location>Washington, DC (some projects in Culpeper, VA)</location>
+      <email></email>
+      <industry>Government – Federal</industry>
+      <job_function>Research, Education, Administrative, Information Technology, Government - Federal</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>JFP-2027-Remote</recruiter_job_id>
+      <company>Library of Congress</company>
+      <logo>https://www.google.com/s2/favicons?domain=loc.gov&amp;sz=128</logo>
+      <website>https://www.loc.gov/item/careers/2027-junior-fellows-program-remote-internship-vacancy-jfp-2027-remote/</website>
+      <company_website>https://www.loc.gov</company_website>
+      <title>2027 Junior Fellows Program (Remote Internship) – Vacancy JFP 2027 Remote</title>
+      <description>The Library of Congress Junior Fellows Program (JFP) is a paid, 10-week annual summer internship program that enables undergraduate students, graduate students and recent graduates to gain career experience by working with analog and digital collections and supporting the services of the world's largest library. Working with curators and specialists in various divisions, Junior Fellows explore collections, resources and initiatives and produce products that position the Library as a dynamic center for fostering innovation, sparking creativity and building lifelong connections. With guidance from mentors, they are exposed to a broad spectrum of library work, including reference, access, public programming, copyright, preservation and information technology. JFP projects increase access to the Library's collections and promote awareness of its resources to Congress and people across America.
+
+Vacancy details: Opening date December 1, 2026; closing date January 4, 2027. GS-03, Series 0303; full-time, flexitime. Availability: U.S. citizens only. Position is non-sensitive/low risk.
+
+This posting is for the remote project track: interns complete all work remotely from a location within the United States or its territories for the entire internship — no exceptions. Pay: $17.47 – $18.79 per hour.
+
+For full position details and to apply, please visit the original posting.</description>
+      <employment_type>Internship/Fellowship, Remote</employment_type>
+      <post_date>2026-12-08</post_date>
+      <end_date>2027-01-04</end_date>
+      <location>Remote (anywhere in the U.S.)</location>
+      <email></email>
+      <industry>Government – Federal</industry>
+      <job_function>Research, Education, Administrative, Information Technology, Government - Federal</job_function>
     </item>
   </channel>
 </rss>

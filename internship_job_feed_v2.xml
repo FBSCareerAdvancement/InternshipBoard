@@ -2,7 +2,7 @@
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
   Last updated: 2026-12-09
-  Jobs in feed: 67
+  Jobs in feed: 68
 -->
 <rss version="2.0">
   <channel>
@@ -1565,6 +1565,30 @@ To apply, submit a resume and cover letter via the Carnegie website. The Center 
       <email></email>
       <industry>Think Tanks</industry>
       <job_function>Research, Analyst, Education, Government - Federal</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-EDUPIONEERS-20261209</recruiter_job_id>
+      <company>Education Pioneers</company>
+      <logo>https://www.google.com/s2/favicons?domain=educationpioneers.org&amp;sz=128</logo>
+      <website>https://educationpioneers.org/summer-fellowship/</website>
+      <company_website>https://educationpioneers.org</company_website>
+      <title>Summer Fellowship (2027)</title>
+      <description>Education Pioneers' 10-week Summer Fellowship is designed for talented graduate students and emerging professionals pursuing non-instructional careers in education. Fellows lead critical short-term projects in school districts, charter schools, government education agencies or nonprofits, and gain exposure to the issues and policies that shape a lasting, impactful career in education.
+
+The fellowship experience: High-impact placement applying your skills to strategic education initiatives with the support of Education Pioneers (EP) and the partner organization; leadership growth through on-the-job learning, in-person convenings, site visits and communities of practice, with mentoring from experienced education professionals and EP alumni; and a nationwide network of 4,900+ diverse peers.
+
+Projects fall primarily within four priority areas: project/program management, data and analytics, operations, and strategy.
+
+Locations: Most 2027 Summer Fellows live and work in one of EP's primary regions: Bay Area, CA; Boston, MA; Chicago, IL; Memphis, TN; New York, NY; Texas (Austin, Dallas, Houston, San Antonio); and Washington, DC. Additional national opportunities with social impact-focused organizations will be available in other cities.
+
+Stipend: $10,000. Fellowship programming begins in June 2027. Priority application deadline: December 15, 2026. Apply at https://educationpioneers.org/summer-fellowship/.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-09</post_date>
+      <end_date>2026-12-15</end_date>
+      <location>Multiple locations: Bay Area, Boston, Chicago, Memphis, New York, Texas, Washington, DC</location>
+      <email></email>
+      <industry>Education Management</industry>
+      <job_function>Education, Project Management, Quantitative/Data Analysis, Operations, Consulting</job_function>
     </item>
   </channel>
 </rss>

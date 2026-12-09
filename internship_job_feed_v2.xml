@@ -2,7 +2,7 @@
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
   Last updated: 2026-12-09
-  Jobs in feed: 66
+  Jobs in feed: 67
 -->
 <rss version="2.0">
   <channel>
@@ -1541,6 +1541,30 @@ To apply, email the following to PDPHPFI@phila.gov: a cover letter describing wh
       <email></email>
       <industry>Government Administration</industry>
       <job_function>Healthcare Services, Government - State/Local, Research, Quantitative/Data Analysis, Community Engagement</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>4147004</recruiter_job_id>
+      <company>Carnegie Endowment for International Peace – Malcolm H. Kerr Carnegie Middle East Center</company>
+      <logo>https://www.google.com/s2/favicons?domain=carnegieendowment.org&amp;sz=128</logo>
+      <website>https://carnegieendowment.applicantpro.com/jobs/4147004</website>
+      <company_website>https://carnegieendowment.org</company_website>
+      <title>Research Intern – Carnegie Middle East Center</title>
+      <description>The Malcolm H. Kerr Carnegie Middle East Center (MKCMEC), the Beirut center of the Carnegie Endowment for International Peace, encourages graduate and post-graduate students to apply to be Research Interns in Beirut. Research interns are selected for a period of three to six months on a full-time basis.
+
+The research interns assist the Center's scholars in their research on political, economic, security and education reform topics related to the MENA region. Interns benefit directly from working at an international think tank, with exposure to its inner workings and the opportunity to contribute to scholars' work. Successful applicants also have access to all Carnegie meetings, symposia and other events.
+
+Compensation: a small monthly stipend (amount not stated).
+
+Requirements: BA or MA in International Relations, Political Science, Economics, Middle East Studies, Education, Sociology or a related field; excellent Microsoft Office skills; good command of Arabic and English (French is a plus). Previous research experience is welcomed.
+
+To apply, submit a resume and cover letter via the Carnegie website. The Center is not responsible for arranging accommodations or facilitating visa applications, and will contact only those candidates who are extended an interview. Application deadline: December 31, 2026 (EST).</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-09</post_date>
+      <end_date>2026-12-31</end_date>
+      <location>Beirut, Lebanon</location>
+      <email></email>
+      <industry>Think Tanks</industry>
+      <job_function>Research, Analyst, Education, Government - Federal</job_function>
     </item>
   </channel>
 </rss>

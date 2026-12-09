@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
-  Last updated: 2026-12-08
-  Jobs in feed: 65
+  Last updated: 2026-12-09
+  Jobs in feed: 66
 -->
 <rss version="2.0">
   <channel>
@@ -10,8 +10,8 @@
     <link>https://batten.uva.edu</link>
     <description>Curated internship listings for UVA Batten Internship Board powered by Graduway</description>
     <language>en-us</language>
-    <pubDate>2026-12-08</pubDate>
-    <lastBuildDate>2026-12-08</lastBuildDate>
+    <pubDate>2026-12-09</pubDate>
+    <lastBuildDate>2026-12-09</lastBuildDate>
     <item>
       <recruiter_job_id>BATTEN-CDC-20261026</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
@@ -1517,6 +1517,30 @@ Logistics: Washington, DC. Pay: $20.00 – $25.00 per hour. Travel up to 25%. Re
       <email></email>
       <industry>Energy</industry>
       <job_function>Analyst, Research, Quantitative/Data Analysis, Energy/Environment, Advocacy</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-PDPH-20261209</recruiter_job_id>
+      <company>Philadelphia Department of Public Health (PDPH)</company>
+      <logo>https://www.google.com/s2/favicons?domain=phila.gov&amp;sz=128</logo>
+      <website>https://www.phila.gov/media/20261112104018/Philly-Forward-2027-internship-application-instructions.pdf</website>
+      <company_website>https://www.phila.gov</company_website>
+      <title>Philly Forward Summer Internship (2027)</title>
+      <description>The Philadelphia Department of Public Health (PDPH) is accepting applications for its Philly Forward summer internship program. This eight-week paid internship provides pre-professional training to those interested in pursuing careers in public health. Each Philly Forward intern works directly with PDPH leaders on a specific project or projects involving data collection, data analysis, program implementation, preparation of reports and/or community engagement. Interns also learn about the Department's multiple functions through staff presentations and field trips.
+
+Pay: $18 per hour. The internship begins June 7 and concludes July 30, 2027.
+
+About PDPH: With some 900 staff and a $350 million budget, PDPH promotes and protects the health of all Philadelphians and provides a safety net for the most vulnerable. The agency leads programs to prevent communicable and chronic diseases, promote healthy behaviors, prevent environmental health risks, investigate outbreaks, respond to public health emergencies, and promote the health of women, children and families, and operates eight primary care clinics. PDPH has proposed policy solutions to problems such as smoking, gun violence and opioid overdose deaths.
+
+Eligibility: You must be enrolled at a college or university at the time of the internship and working toward a baccalaureate degree. This opportunity excludes those with advanced degrees. Candidates from Philadelphia are highly encouraged to apply, as PDPH intends to give preference to local applicants.
+
+To apply, email the following to PDPHPFI@phila.gov: a cover letter describing why you are interested; a resume summarizing your education, work experience and skills; a short writing sample (1–3 pages, e.g., a class paper or school-publication article); a recent undergraduate transcript (unofficial is fine); and names and contact information for two references, one of whom is a faculty member (no formal recommendation letter needed). Application deadline: Friday, December 18, 2026.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-09</post_date>
+      <end_date>2026-12-18</end_date>
+      <location>Philadelphia, PA</location>
+      <email></email>
+      <industry>Government Administration</industry>
+      <job_function>Healthcare Services, Government - State/Local, Research, Quantitative/Data Analysis, Community Engagement</job_function>
     </item>
   </channel>
 </rss>

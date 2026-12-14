@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
-  Last updated: 2026-12-11
-  Jobs in feed: 81
+  Last updated: 2026-12-14
+  Jobs in feed: 83
 -->
 <rss version="2.0">
   <channel>
@@ -10,8 +10,8 @@
     <link>https://batten.uva.edu</link>
     <description>Curated internship listings for UVA Batten Internship Board powered by Graduway</description>
     <language>en-us</language>
-    <pubDate>2026-12-11</pubDate>
-    <lastBuildDate>2026-12-11</lastBuildDate>
+    <pubDate>2026-12-14</pubDate>
+    <lastBuildDate>2026-12-14</lastBuildDate>
     <item>
       <recruiter_job_id>BATTEN-CDC-20261026</recruiter_job_id>
       <company>Centers for Disease Control and Prevention (CDC)</company>
@@ -1899,6 +1899,56 @@ Pay not stated. Job reference JR211401. The posting is anticipated to close 12/3
       <email></email>
       <industry>Hospital &amp; Health Care</industry>
       <job_function>Finance, Analyst, Quantitative/Data Analysis, Healthcare Services</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-LIBRARYFUTURES-20261214</recruiter_job_id>
+      <company>Library Futures (NYU Engelberg Center on Innovation Law &amp; Policy)</company>
+      <logo>https://www.google.com/s2/favicons?domain=libraryfutures.net&amp;sz=128</logo>
+      <website>https://www.libraryfutures.net/opportunities</website>
+      <company_website>https://www.libraryfutures.net</company_website>
+      <title>Paid Student Intern (Summer and Fall Semesters)</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/28/2026.
+
+Work mode: Remote (within three hours of Eastern Time; headquarters at NYU in New York City).
+
+Library Futures, a project of the Engelberg Center on Innovation Law &amp; Policy at the New York University School of Law, is looking for paid student interns. The internship program is offered over two twelve-week semesters, summer and fall, with a brief break between them.
+
+About Library Futures: a nonprofit uncovering and confronting the fundamental policy issues that threaten libraries in the digital age, through fresh research, policy and advocacy initiatives, and education programs.
+
+What you'll do: Student interns collaborate with Library Futures and the Engelberg community (Directors, Communications Manager and contracted staff) on projects in advocacy, law, policy, research and outreach on issues facing public institutions, libraries, museums and archives, including copyright, antitrust, mergers, digital ownership, censorship, licensing and contracts. Work includes conducting research and creating accessible guidelines and educational tools for information professionals on technology policy and access to collections. Some interns may support human subjects research projects under university standards; others may work on outreach and advocacy. Interns may also produce independent research or creative work such as videos or podcasts, interactive maps or timelines, and infographics. Each intern is paired with a mentor from the Library Futures community (academics, technology workers, librarians and lawyers), meets one-on-one with the mentor, and joins regular supervisor and cohort meetings. Travel support for professional development and conference presentations may be provided in some circumstances.
+
+Logistics: paid student intern, $17.00 per hour, 5–15 hours per week. How to apply: applications are accepted on a rolling basis and new interns are accepted as space allows, though cohorts typically begin together each summer. Submit a resume or CV, a brief paragraph explaining your interest and availability, and contact information for two professional references. The posting does not state a student level.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-14</post_date>
+      <end_date>2026-12-28</end_date>
+      <location>Remote (within three hours of Eastern Time)</location>
+      <email></email>
+      <industry>Nonprofit Organization Management</industry>
+      <job_function>Research, Advocacy, Legal, Education, Communications</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-VDH-20261214</recruiter_job_id>
+      <company>Virginia Department of Health (VDH)</company>
+      <logo>https://www.google.com/s2/favicons?domain=vdh.virginia.gov&amp;sz=128</logo>
+      <website>https://www.vdh.virginia.gov/human-resources/internships/vdh-internship-academy/</website>
+      <company_website>https://www.vdh.virginia.gov</company_website>
+      <title>VDH Internship Academy</title>
+      <description>This position was posted with no close date and applications may be reviewed or closed on a rolling basis — interested applicants should apply ASAP! The posting will be removed from Batten Connect on 12/28/2026.
+
+Work mode: Placements are at local health departments across Virginia or at VDH Central Office locations, mostly in downtown Richmond, with two in-person events (kick-off and closing) at the Central Office in Richmond; the posting does not otherwise state in-person, hybrid or remote arrangements.
+
+The VDH Internship Academy is a structured program that lets current or recent students explore what it is like to work at the Virginia Department of Health. Interns work directly within a program area or at a local health department on projects, immersed as part of the team. The program welcomes students from a broad range of backgrounds, from accounting to graphic design and public health, and places interns with public health programs as well as other critical areas such as finance/accounting, human resources, communications and technology.
+
+The Academy includes: a two-day in-person kick-off event at the Central Office in Richmond; an assigned mentor throughout the program; weekly video meetings with speakers on public health and other skills; introductions and networking with key VDH personnel; and a two-day in-person closing event and ceremony in Richmond. All interns are expected to attend both in-person events; hotel and meals are provided.
+
+Pay: this is a paid experiential learning opportunity. Interns earn $20 per hour as part-time wage VDH employees and work a normal 40-hour week; as wage employees they are not paid for state holidays during the internship (Memorial Day, Juneteenth and Independence Day). Specific dates, eligibility details and the application deadline are not stated in the posting; visit the original page for current information.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-14</post_date>
+      <end_date>2026-12-28</end_date>
+      <location>Richmond, VA and local health departments across Virginia</location>
+      <email></email>
+      <industry>Government Administration</industry>
+      <job_function>Healthcare Services, Government - State/Local, Research, Communications, Operations</job_function>
     </item>
   </channel>
 </rss>

@@ -2,7 +2,7 @@
 <!--
   UVA BATTEN INTERNSHIP BOARD / GRADUWAY - INTERNSHIP RSS FEED
   Last updated: 2026-12-22
-  Jobs in feed: 85
+  Jobs in feed: 86
 -->
 <rss version="2.0">
   <channel>
@@ -1729,6 +1729,22 @@ For full position details and to apply, please visit the original posting.</desc
       <email></email>
       <industry>Nonprofit Organization Management</industry>
       <job_function>Education, Security, Research</job_function>
+    </item>
+    <item>
+      <recruiter_job_id>BATTEN-VCN-20261222</recruiter_job_id>
+      <company>Virginia Conservation Network (VCN)</company>
+      <logo>https://www.google.com/s2/favicons?domain=vcnva.org&amp;sz=128</logo>
+      <website>https://vcnva.org/fellowship/</website>
+      <company_website>https://vcnva.org</company_website>
+      <title>Environmental Leadership Fellowship (Summer 2027)</title>
+      <description>Work mode: Remote from anywhere in Virginia, or in person at VCN's downtown Richmond office for fellows based in or near Richmond; fellows not based in Richmond must be able to travel to the Richmond office at least once during the summer (travel costs covered). Fellows must be based in Virginia during the summer and have high-speed wireless internet and a quiet place to work. Virginia Conservation Network (VCN) is hiring up to six full-time, paid fellows for its 2027 Environmental Leadership Fellowship, May 31 – August 6, 2027. The fellowship aims to build the next generation of environmental leaders, with a focus on increasing the racial diversity of experienced candidates looking to break into the nonprofit environmental field. VCN highly encourages current students and recent graduates of color to apply. Eligibility: open to undergraduate students with at least 2 years of study completed (rising juniors and above), master's students, and recent graduates within the past two years. VCN encourages applicants who show commitment to advancing climate and environmental justice policy, express interest in outreach within the environmental and conservation sphere, seek professional and networking support from Virginia's environmental leaders, and aim to launch a career in the environmental movement with a passion for inclusivity and justice. Applicants whose backgrounds are not directly related to the environment are also encouraged to apply. Schedule: 10 weeks during May–August, 30 hours per week, during standard office hours (9am–5pm) with limited flexibility. Compensation and benefits: short-term hourly position at $20 per hour; paid time off and sick days; a VCN-provided work laptop if needed; travel reimbursement for work-related events around the state under VCN's standard policy; and a 4% employer match toward a 403(b) retirement savings account. VCN is a participant in the InternshipsVA program. How to apply: complete the application and attach a resume and cover letter by February 10, 2027 at 11:59 PM EST. Interviews will occur in February and March, and offers will be sent in April. Questions: fellowship@vcnva.org.</description>
+      <employment_type>Internship/Fellowship</employment_type>
+      <post_date>2026-12-22</post_date>
+      <end_date>2027-02-10</end_date>
+      <location>Virginia</location>
+      <email></email>
+      <industry>Nonprofit Organization Management</industry>
+      <job_function>Advocacy, Community Engagement, Energy/Environment, Research</job_function>
     </item>
   </channel>
 </rss>
